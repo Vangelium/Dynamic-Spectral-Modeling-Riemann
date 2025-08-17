@@ -1,0 +1,33 @@
+{
+  "timestamp": "20250816_232020",
+  "script": "pipeline_ab_testing.py",
+  "input_files": [
+    "psi_theoretically_correct_20250816_010408.csv",
+    "psi_theoretically_correct_20250816_010408.csv",
+    "psi_spec_hybrid_20250816_225734.csv",
+    "psi_spec_adaptive_bw_20250816_231009.csv"
+  ],
+  "output_files": [
+    "ab_testing_summary_20250816_232020.json",
+    "ab_testing_comparison_20250816_232020.csv",
+    "ab_testing_analysis_20250816_232020.png"
+  ],
+  "approaches_tested": [
+    "fejer_pure",
+    "hybrid_lowx",
+    "adaptive_bw"
+  ],
+  "parameters": {
+    "max_zeros": 50000,
+    "bands_analyzed": 5,
+    "statistical_tests": [
+      "fejer_pure_vs_hybrid_lowx",
+      "fejer_pure_vs_adaptive_bw",
+      "hybrid_lowx_vs_adaptive_bw"
+    ]
+  },
+  "checksums": {
+    "ab_testing_summary_20250816_232020.json": "b196a1071a7b769a980567ba5a4f2da7",
+    "ab_testing_comparison_20250816_232020.csv": "e1c2968e1053930e9c19c192fd2d354b"
+  }
+}

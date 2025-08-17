@@ -1,0 +1,29 @@
+{
+  "timestamp": "20250817_004245",
+  "correccion": "Bandwidth Plan C: Tc/10 vs Tc/2",
+  "configuracion": {
+    "Tc": 9877.782654004,
+    "bandwidth_corrected": 987.7782654004001,
+    "bandwidth_incorrect": 4938.891327002,
+    "factor_diferencia": 5.0
+  },
+  "metricas_corrected": {
+    "median_rel_pct": 13.54354460524309,
+    "p95_rel_pct": 14.322827048839141,
+    "k_empirico": 0.8807193781732491
+  },
+  "metricas_incorrect": {
+    "median_rel_pct": 13.500914461412306,
+    "p95_rel_pct": 15.578156885395817,
+    "k_empirico": 0.8810501701644691
+  },
+  "mejora": {
+    "factor_k_mejora": 0.9972267750942777,
+    "mediana_mejora": 0.9968523643497079
+  },
+  "criterios_spec_plus": {
+    "criterios": {
+      "median_rel_pass": false,
+      "p95_rel_pass": false,
+      "k_pass": false,
+      "signo_pass": 

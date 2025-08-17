@@ -1,0 +1,38 @@
+{
+  "timestamp": "20250816_231009",
+  "script": "plan_f_bw_adaptativo.py",
+  "method": "adaptive_bandwidth_hybrid",
+  "input_files": {
+    "config": "config_operativa.json",
+    "baseline": "psi_theoretically_correct_20250816_010408.csv",
+    "zeros": "zeros_catalog.csv"
+  },
+  "output_files": {
+    "csv": "psi_spec_adaptive_bw_20250816_231009.csv",
+    "profile": "adaptive_bw_profile_20250816_231009.json",
+    "summary": "compare_summary_adaptive_bw_20250816_231009.json",
+    "plot": "compare_adaptive_bw_20250816_231009.png"
+  },
+  "parameters": {
+    "beta_optimal": 0.45,
+    "c_factor": 0.1,
+    "transition_type": "logistic",
+    "max_zeros": 50000,
+    "beta_range": [
+      0.45,
+      0.55
+    ]
+  },
+  "results_summary": {
+    "k_median": 0.876592310167853,
+    "median_error_pct": 14.078116862478716,
+    "p95_error_pct": 14.430637668461705,
+    "acceptance_passed": false,
+    "spec_plus_achieved": false
+  },
+  "file_hashes": {
+    "psi_spec_adaptive_bw_20250816_231009.csv": "36642c03a665fa95cadb2bd0e38f4f5d",
+    "adaptive_bw_profile_20250816_231009.json": "e896972b91487175535e46e7ced8bfc5",
+    "compare_summary_adaptive_bw_20250816_231009.json": "79b50d54b0f8eddb8c7e1593f9f40d01"
+  }
+}

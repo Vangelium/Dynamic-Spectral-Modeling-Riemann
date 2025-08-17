@@ -1,0 +1,16 @@
+{
+  "timestamp": "20250817_031511",
+  "method": "selective_p95_optimization",
+  "artifacts": {
+    "report": {
+      "file": "spec_plus_selective_p95_20250817_031511_report.json",
+      "md5": "a7992bb332ed54b0b0ba8286ee5d2e68"
+    },
+    "data": {
+      "file": "spec_plus_selective_p95_20250817_031511_data.csv",
+      "md5": "3dadaa939a806a92d26f68f3f3c696dc"
+    }
+  },
+  "input_data": "psi_ref_corrected_20250817_004936.csv",
+  "optimization_goal": "Ultra-conservative P95 reduction: 0.507% \u2192 \u22640.30%"
+}

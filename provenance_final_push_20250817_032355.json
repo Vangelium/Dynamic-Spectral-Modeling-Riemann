@@ -1,0 +1,16 @@
+{
+  "timestamp": "20250817_032355",
+  "method": "final_push_p95_optimization",
+  "artifacts": {
+    "report": {
+      "file": "spec_plus_final_push_20250817_032355_report.json",
+      "md5": "11fe8f5bce41ea7a50092935b59d5c0e"
+    },
+    "data": {
+      "file": "spec_plus_final_push_20250817_032355_data.csv",
+      "md5": "55dcdf333ad0a99fb32f5fd6b3ceb533"
+    }
+  },
+  "input_data": "psi_ref_corrected_20250817_004936.csv",
+  "optimization_goal": "Final push: P95 0.398% \u2192 \u22640.30% (\u00faltimos 0.098%)"
+}

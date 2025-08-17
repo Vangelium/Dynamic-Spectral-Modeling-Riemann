@@ -1,0 +1,15 @@
+{
+  "timestamp": "20250816_230925",
+  "method": "adaptive_bandwidth",
+  "beta_optimal": 0.45,
+  "c_factor": 0.1,
+  "transition_type": "logistic",
+  "max_zeros": 50000,
+  "Tc_ref": 9877.782654004,
+  "optimization_results": [
+    {
+      "beta": 0.45,
+      "k_median": 0.876592310167853,
+      "median_error": 0.14078116862478715,
+      "p95_error": 0.14430637668461704,
+      "acceptance_passed": 

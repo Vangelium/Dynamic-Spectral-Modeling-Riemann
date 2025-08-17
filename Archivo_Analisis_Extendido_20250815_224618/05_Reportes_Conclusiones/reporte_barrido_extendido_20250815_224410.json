@@ -1,0 +1,7 @@
+{
+  "timestamp_reporte": "2025-08-15 22:44:10",
+  "titulo": "Análisis del Barrido Extendido - Primera Transición Real",
+  "resumen_ejecutivo": {
+    "primera_transicion_escalon": 25000,
+    "primer_fallo_zero": 10002.0,
+    "limite_practico_certificacion": 

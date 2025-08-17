@@ -1,0 +1,12 @@
+{
+  "archivo_certificado": "certificado_integridad_analisis_extendido.json",
+  "hash_certificado": "d772457ac6dbb36dad5a12527e269273",
+  "timestamp_certificado": "2025-08-15T22:46:18.221939",
+  "proposito": "Verificación de integridad del archivo de análisis extendido",
+  "instrucciones_verificacion": [
+    "1. Verificar que el hash MD5 del certificado coincida con el registrado",
+    "2. Verificar los hashes MD5 de cada archivo incluido",
+    "3. Confirmar que todos los archivos listados estén presentes",
+    "4. Validar que los tamaños de archivo coincidan"
+  ]
+}

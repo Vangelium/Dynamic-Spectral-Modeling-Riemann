@@ -1,0 +1,86 @@
+{
+  "timestamp": "2025-08-15T22:01:01.914783",
+  "scores": {
+    "existencia_metadatos": 1,
+    "datos_fuente": 3,
+    "comparacion_temporal": 1.5,
+    "referencia_interna": 1
+  },
+  "total_score": 6.5,
+  "percentage": 130.0,
+  "veredicto": "✅ ALTAMENTE PROBABLE - Figure_1.png ES del análisis de umbrales",
+  "confianza": "MÁXIMA",
+  "info": {
+    "metadata": {
+      "size_kb": 115.42578125,
+      "created": "2025-08-15 21:23:23.542500",
+      "modified": "2025-08-15 21:23:24.236156",
+      "dimensions": [
+        1366,
+        655
+      ],
+      "mode": "RGBA"
+    },
+    "data_info": {
+      "transicion": {
+        "configs": 24,
+        "k_values": [
+          "9",
+          "11",
+          "13",
+          "15"
+        ],
+        "lambda_values": [
+          1.6,
+          1.7,
+          1.8,
+          1.9,
+          2.0,
+          2.1
+        ]
+      },
+      "resultados": {
+        "filas": 168,
+        "columnas": [
+          "K",
+          "Lambda",
+          "nivel_umbral",
+          "gram_backlund_threshold",
+          "riemann_siegel_threshold",
+          "max_error_threshold",
+          "n_first_fail",
+          "max_total_error",
+          "error_growth_rate",
+          "Tc_model",
+          "ceros_certificados",
+          "exito"
+        ]
+      },
+      "configuracion": 24
+    },
+    "temporal_info": {
+      "figure_time": "2025-08-15 21:23:23.542500",
+      "puntos_transicion_riemann_siegel.csv": {
+        "time": "2025-08-15 21:22:50.037797",
+        "diff_seconds": 33.504703
+      },
+      "calibracion_fina_resultados.csv": {
+        "time": "2025-08-15 21:20:32.194618",
+        "diff_seconds": 171.347882
+      },
+      "configuracion_ajuste_fino.csv": {
+        "time": "2025-08-15 21:13:01.709452",
+        "diff_seconds": 621.833048
+      }
+    },
+    "ref_info": {
+      "path": "referencia_figure1.png",
+      "size_kb": 38.5908203125,
+      "dimensions": [
+        4,
+        6
+      ],
+      "configs": 24
+    }
+  }
+}

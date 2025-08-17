@@ -1,0 +1,16 @@
+{
+  "timestamp_utc": "2025-08-16T03:07:08Z",
+  "operation": "compute_tc_canonico",
+  "inputs_md5": {
+    "calibracion_fina_resultados.csv": "c25512303355c3c13701b44762dc8a59",
+    "sweep_results.csv": "60a1ec132d65ed6725d0a9cb7a274592",
+    "puntos_transicion_riemann_siegel.csv": "2db53a01b5f33b68279f680cdf58d4ae",
+    "resultados_barrido_extendido_20250815_223454.csv": "8dcc324051f3b7ec30476be1cc829b52"
+  },
+  "outputs_md5": {
+    "Tc_canonico_global.csv": "379cf94ba9727b52acf0cb430f161d43",
+    "Tc_canonico_global_report.json": "84b01a45268c74c0b9f383c5e855f716"
+  },
+  "tc_ref_computed": 9877.782654004,
+  "validation_passed": true
+}

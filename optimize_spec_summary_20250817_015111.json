@@ -1,0 +1,19 @@
+{
+  "timestamp": "20250817_015111",
+  "objetivo": "Optimización Spec+ - Resolver P95≤0.30% y pendiente≤-0.5",
+  "configuracion": {
+    "Tc_canonico": 9877.782654004,
+    "referencia": "psi_ref_corrected_20250817_004936.csv",
+    "n_puntos": 988,
+    "n_zeros": 2001052
+  },
+  "implementaciones": [
+    {
+      "nombre": "Lanczos n=3",
+      "k_empirico": 1.0001064588143407,
+      "mediana_pct": 0.08931865776041353,
+      "p95_pct": 0.3413303726984784,
+      "sesgo": 0.00013391772084373607,
+      "pendiente": -0.41212029723639004,
+      "criterios": {
+        "mediana_ok": 

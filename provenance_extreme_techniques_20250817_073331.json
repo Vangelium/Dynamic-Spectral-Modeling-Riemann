@@ -1,0 +1,16 @@
+{
+  "timestamp": "20250817_073331",
+  "method": "extreme_p95_techniques",
+  "artifacts": {
+    "report": {
+      "file": "spec_plus_extreme_techniques_20250817_073331_report.json",
+      "md5": "15e77aac32422586c7932572ecf486a0"
+    },
+    "data": {
+      "file": "spec_plus_extreme_techniques_20250817_073331_data.csv",
+      "md5": "6b3003dc1698d85b12e976326f38c7ea"
+    }
+  },
+  "input_data": "psi_ref_corrected_20250817_004936.csv",
+  "optimization_goal": "T\u00e9cnicas extremas: P95 0.405% \u2192 \u22640.30% (\u00faltimos 0.105%)"
+}

@@ -1,0 +1,123 @@
+{
+  "timestamp": "20250816_002322",
+  "analysis_type": "direct_robust_psi_correction",
+  "Tc_ref": 9877.78,
+  "scale_factor_analysis": {
+    "k_selected": 0.8803925929099281,
+    "selection_method": "median_robust_iqr_filter",
+    "statistics": {
+      "k_median": 0.8799040892066872,
+      "k_mean": 0.8738894439734505,
+      "k_trimmed_mean": 0.8769609321961779,
+      "k_median_robust": 0.8803925929099281,
+      "k_least_squares": 0.8932023205833274,
+      "n_points": 988,
+      "ratio_std": 0.01790892532938046,
+      "ratio_iqr": 0.015574358222286366,
+      "ls_r_squared": 0.9999171930419865,
+      "ls_p_value": 0.0
+    }
+  },
+  "metrics_comparison": {
+    "before_correction": {
+      "median_abs": 1152.3944185931596,
+      "median_rel": 0.13648750174996577,
+      "mean_abs": 1177.8189006791906,
+      "mean_rel": 0.14481615465331943,
+      "p95_abs": 2035.9263152029714,
+      "p95_rel": 0.19393098553941812,
+      "max_abs": 2127.511503946451,
+      "max_rel": 0.34051176808142974,
+      "std_rel": 0.024749142774136347,
+      "iqr_rel": 0.020278667589113536,
+      "bias": 1.0,
+      "convergence_slope": -0.15832249973216522,
+      "convergence_r2": 0.9048347160135063,
+      "convergence_p_value": 0.0
+    },
+    "after_correction": {
+      "median_abs": 42.50962041287039,
+      "median_rel": 0.007738030191523344,
+      "mean_abs": 64.0504114040633,
+      "mean_rel": 0.013337036312138494,
+      "p95_abs": 207.8943889195172,
+      "p95_rel": 0.05112799611455421,
+      "max_abs": 233.03503517297577,
+      "max_rel": 0.1801766313274821,
+      "std_rel": 0.018949869418904933,
+      "iqr_rel": 0.010795963777570748,
+      "bias": 0.07186234817813765,
+      "convergence_slope": -1.0305248031350354,
+      "convergence_r2": 0.33316418074540993,
+      "convergence_p_value": 7.65622169639641e-89
+    },
+    "final_interpolated": {
+      "median_abs": 1095.746652578629,
+      "median_rel": 0.11960740698258754,
+      "mean_abs": 1070.3403648753595,
+      "mean_rel": 0.11326358275240944,
+      "p95_abs": 2191.405673184307,
+      "p95_rel": 0.1310339357524264,
+      "max_abs": 2319.7305936787016,
+      "max_rel": 0.1317409158996496,
+      "std_rel": 0.018523136103322305,
+      "iqr_rel": 0.015709093777298636,
+      "bias": -0.9959514170040485,
+      "convergence_slope": 0.23417580156086393,
+      "convergence_r2": 0.6996918034601617,
+      "convergence_p_value": 8.372830124387745e-260
+    }
+  },
+  "evaluation_results": {
+    "go_standard": {
+      "criteria": {
+        "median_rel_threshold": 0.002,
+        "p95_rel_threshold": 0.006,
+        "slope_threshold": -0.3,
+        "bias_threshold": 0.15
+      },
+      "results": {
+        "median_rel_pass": false,
+        "p95_rel_pass": false,
+        "slope_pass": false,
+        "bias_pass": false
+      },
+      "decision": "NO-GO",
+      "passed_tests": 0,
+      "total_tests": 4
+    },
+    "spec_plus_strict": {
+      "criteria": {
+        "median_rel_threshold": 0.001,
+        "p95_rel_threshold": 0.003,
+        "slope_threshold": -0.5,
+        "bias_threshold": 0.1
+      },
+      "results": {
+        "median_rel_pass": false,
+        "p95_rel_pass": false,
+        "slope_pass": false,
+        "bias_pass": false
+      },
+      "decision": "NO-SPEC+",
+      "passed_tests": 0,
+      "total_tests": 4
+    }
+  },
+  "improvement_summary": {
+    "median_rel_improvement_factor": 1.1411291758029303,
+    "p95_rel_improvement_factor": 1.4800058048002809,
+    "bias_improvement": 0.004048582995951455,
+    "slope_improvement": 0.39249830129302915
+  },
+  "output_files": {
+    "corrected_operational": "psi_fejer_operativo_corrected_direct_20250816_002322.csv",
+    "comparison_table": "compare_psi_table_corrected_direct_20250816_002322.csv"
+  },
+  "provenance": {
+    "input_comparison_file": "compare_psi_table_20250816_000240.csv",
+    "input_operational_file": "psi_fejer_operativo.csv",
+    "input_comparison_md5": "829846573de6bb0cdd22a1706375706c",
+    "input_operational_md5": "cf6244a4436521b29cea7c2e285ec316"
+  }
+}

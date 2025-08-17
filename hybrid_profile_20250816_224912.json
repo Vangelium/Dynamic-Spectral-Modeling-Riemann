@@ -1,0 +1,8 @@
+{
+  "transition_type": "logistic",
+  "transition_parameters": {
+    "x0": 120,
+    "w": 25
+  },
+  "acceptance_check": {
+    "passed": 

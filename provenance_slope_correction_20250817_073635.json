@@ -1,0 +1,17 @@
+{
+  "timestamp": "20250817_073635",
+  "script": "spec_plus_slope_correction.py",
+  "method": "slope_correction_final",
+  "input_data": "optimized_extreme_techniques_data",
+  "output_files": {
+    "data": {
+      "file": "spec_plus_slope_corrected_20250817_073635_data.csv",
+      "md5": "b16cf180"
+    },
+    "report": {
+      "file": "spec_plus_slope_corrected_20250817_073635_report.json",
+      "md5": "15c16a52"
+    }
+  },
+  "final_spec_plus_status": "1/5 criterios cumplidos"
+}

@@ -1,0 +1,6 @@
+criterion,value,target,passed,description
+median_le_015,62.200700706407915,0.15,False,Median |error| <= 0.15%
+p95_le_030,95.68913847810614,0.3,False,P95 |error| <= 0.30%
+slope_le_minus05,-0.15199341316646506,-0.5,False,Slope <= -0.5
+k_factor_acceptable,1.035200997750528,1.0,True,K-factor = 1.0 +/- 0.05
+bias_le_005,3.058969205948474,0.05,False,|Bias| <= 0.05%

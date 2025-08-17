@@ -1,0 +1,21 @@
+{
+  "timestamp": "20250816_011655",
+  "plan": "D",
+  "input_files": [
+    "config_operativa.json",
+    "psi_reference_real.csv",
+    "psi_theoretically_correct_20250816_010408.csv"
+  ],
+  "output_files": [
+    "kernel_dc_audit_20250816_011655.json",
+    "k_estimate_post_norm_20250816_011655.json",
+    "psi_spec_dc_norm_20250816_011655.csv",
+    "plan_d_summary_20250816_011655.json"
+  ],
+  "checksums": {
+    "kernel_dc_audit_20250816_011655.json": "04ebb05ce1e2046cba1d61b1398a59d9",
+    "k_estimate_post_norm_20250816_011655.json": "66c363f3e8116bc9cbe9482380188f65",
+    "psi_spec_dc_norm_20250816_011655.csv": "7b12869ab7fb38f051013216dc68dd47",
+    "plan_d_summary_20250816_011655.json": "05abab5c69a2e066cf0bd4df34e5dbe1"
+  }
+}

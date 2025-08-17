@@ -1,0 +1,23 @@
+{
+  "timestamp": "20250817_024423",
+  "module": "spec_plus_final_fixed",
+  "objective": "Final Spec+ evaluation with fixed column interpretation",
+  "data_source": "psi_ref_corrected_20250817_004936.csv",
+  "optimization_pipeline": {
+    "windowing": "Kaiser (β=8.0)",
+    "normalization": "DC/MAD with scale restoration",
+    "asymptotic_correction": "Polynomial 1/x (order 2)",
+    "smoothing": "Gaussian (σ=0.8)",
+    "outlier_filtering": "Modified Z-score (threshold=2.5)",
+    "k_factor_method": "Robust median with IQR filtering"
+  },
+  "files_generated": [
+    "spec_plus_fixed_20250817_024423_report.json",
+    "spec_plus_fixed_20250817_024423_details.csv"
+  ],
+  "execution_time": 0.0093231201171875,
+  "md5_checksums": {
+    "spec_plus_fixed_20250817_024423_report.json": "d10bf47701201887fff7bb14ad29b223",
+    "spec_plus_fixed_20250817_024423_details.csv": "eb33a3398bd12f86a46f2452fe794875"
+  }
+}

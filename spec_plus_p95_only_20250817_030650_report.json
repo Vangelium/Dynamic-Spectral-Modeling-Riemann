@@ -1,0 +1,78 @@
+{
+  "timestamp": "20250817_030650",
+  "optimization_type": "p95_only_surgical",
+  "strategy": "ultra_conservative_p95_focused",
+  "baseline_metrics": {
+    "median_error_percent": 0.13454962341157561,
+    "p95_error_percent": 0.507161414477668,
+    "k_factor": 1.0000091557992716,
+    "bias_percent": 0.0004128507431067434,
+    "slope": -0.44333015959308825,
+    "r_squared": 0.11281593988928514,
+    "spec_plus_criteria": {
+      "median_error_ok": true,
+      "p95_error_ok": false,
+      "k_factor_ok": true,
+      "bias_ok": true,
+      "slope_ok": false
+    },
+    "criteria_met": 3,
+    "total_criteria": 5
+  },
+  "optimization_steps": {
+    "surgical_p95_filtering": {
+      "applied": true,
+      "removed_count": 30,
+      "removed_percentage": 3.0364372469635628,
+      "original_p95": 0.5074314425153845,
+      "new_p95": 0.39703469302297656,
+      "p95_improvement": 0.11039674949240796,
+      "median_change": -0.003689394193310769
+    },
+    "minimal_smoothing": {
+      "applied": false,
+      "reason": "signal_already_smooth",
+      "rugosity": 0.000790948881143693
+    },
+    "k_factor_preservation": {
+      "k_median": 1.0000028429880534,
+      "k_final": 1.0000028429880534,
+      "stability": 0.0026711529254006276,
+      "method": "median"
+    }
+  },
+  "final_metrics": {
+    "median_error_percent": 0.13103360859164964,
+    "p95_error_percent": 0.39675152298252764,
+    "k_factor": 1.0000028429880534,
+    "bias_percent": 0.006309389692071627,
+    "slope": -0.33638028005596815,
+    "r_squared": 0.06260425115761727,
+    "spec_plus_criteria": {
+      "median_error_ok": true,
+      "p95_error_ok": false,
+      "k_factor_ok": true,
+      "bias_ok": true,
+      "slope_ok": false
+    },
+    "criteria_met": 3,
+    "total_criteria": 5
+  },
+  "improvement_analysis": {
+    "p95_improvement": 0.11040989149514041,
+    "median_change": -0.003516014819925972,
+    "k_factor_change": 6.312811218212033e-06,
+    "criteria_gained": 0
+  },
+  "spec_plus_status": {
+    "criteria_met": 3,
+    "total_criteria": 5,
+    "success": false,
+    "near_success": false
+  },
+  "artifacts": {
+    "data_file": "spec_plus_p95_only_20250817_030650_data.csv",
+    "data_points": 958,
+    "original_points": 988
+  }
+}

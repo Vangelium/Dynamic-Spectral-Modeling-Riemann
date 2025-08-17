@@ -1,0 +1,109 @@
+{
+  "timestamp": "20250816_001048",
+  "comparaciones": {
+    "psi": {
+      "metricas": {
+        "n_puntos": 988,
+        "rango_x": [
+          217.62764603412217,
+          19735.79006745945
+        ],
+        "residual_abs": {
+          "media": 65.93947801531176,
+          "mediana": 45.53049116125402,
+          "iqr": 55.326084799044565,
+          "p95": 217.0586601803021,
+          "maximo": 242.6760411448231
+        },
+        "residual_rel": {
+          "media": 0.013308698702887206,
+          "mediana": 0.007712347448810802,
+          "iqr": 0.010435194777058968,
+          "p95": 0.050544756406704076,
+          "maximo": 0.17952178636453633
+        },
+        "sesgo": 0.0,
+        "sesgo_abs": 0.0,
+        "convergencia": {
+          "pendiente": 0.016644329511731944,
+          "r_squared": 0.00013940386116328092,
+          "p_value": 0.7108875060990469
+        }
+      },
+      "evaluacion": {
+        "criterios": {
+          "mediana_rel_ok": false,
+          "p95_rel_ok": false,
+          "sesgo_ok": true,
+          "convergencia_ok": false
+        },
+        "decision_global": "FAIL",
+        "umbrales": {
+          "mediana_rel_max": 0.002,
+          "p95_rel_max": 0.006,
+          "sesgo_abs_max": 0.15,
+          "convergencia_min": -0.3
+        }
+      },
+      "archivos": {
+        "grafica": "psi_comparison_20250816_001048.png",
+        "tabla": "compare_psi_table_20250816_001048.csv"
+      }
+    },
+    "pi": {
+      "metricas": {
+        "n_puntos": 988,
+        "rango_x": [
+          217.62764603412217,
+          19735.79006745945
+        ],
+        "residual_abs": {
+          "media": 7634.184887919763,
+          "mediana": 7613.176019300128,
+          "iqr": 7582.334050126525,
+          "p95": 14474.135482282776,
+          "maximo": 15239.447553089798
+        },
+        "residual_rel": {
+          "media": 6.282509636242081,
+          "mediana": 6.532836588650142,
+          "iqr": 0.9955728924823255,
+          "p95": 7.120433481592872,
+          "maximo": 7.167612909935944
+        },
+        "sesgo": 1.0,
+        "sesgo_abs": 1.0,
+        "convergencia": {
+          "pendiente": 1.026102528327411,
+          "r_squared": 0.9999697664747241,
+          "p_value": 0.0
+        }
+      },
+      "evaluacion": {
+        "criterios": {
+          "mediana_rel_ok": false,
+          "p95_rel_ok": false,
+          "sesgo_ok": false,
+          "convergencia_ok": false
+        },
+        "decision_global": "FAIL",
+        "umbrales": {
+          "mediana_rel_max": 0.002,
+          "p95_rel_max": 0.006,
+          "sesgo_abs_max": 0.15,
+          "convergencia_min": -0.3
+        }
+      },
+      "archivos": {
+        "grafica": "pi_comparison_20250816_001048.png",
+        "tabla": "compare_pi_table_20250816_001048.csv"
+      }
+    }
+  },
+  "archivos_generados": [
+    "psi_comparison_20250816_001048.png",
+    "compare_psi_table_20250816_001048.csv",
+    "pi_comparison_20250816_001048.png",
+    "compare_pi_table_20250816_001048.csv"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "transition_type": "logistic",
+  "transition_parameters": {
+    "x0": 120,
+    "w": 25
+  },
+  "acceptance_check": {
+    "passed": true,
+    "max_difference_pct": 0.1266717911633253,
+    "threshold_pct": 0.15
+  },
+  "lambda_statistics": {
+    "min": 0.9802587428232911,
+    "max": 1.0,
+    "transition_start_x": 217.62764603412217,
+    "transition_end_x": 237.40288658267872
+  }
+}

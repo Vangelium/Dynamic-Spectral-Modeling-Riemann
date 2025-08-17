@@ -1,0 +1,102 @@
+{
+  "timestamp": "20250816_005701",
+  "plan": "B - Afinado Espectral Optimizado",
+  "configuracion": {
+    "bandwidth_adaptativo": {
+      "c": 1.7857142857142856,
+      "beta": 0.4,
+      "enabled": true
+    },
+    "kernel_hibrido": {
+      "enabled": false
+    },
+    "profundidad_espectral": {
+      "enabled": false,
+      "tau": 0.0
+    }
+  },
+  "optimizacion_bandwidth": {
+    "c_optimal": 1.7857142857142856,
+    "beta_optimal": 0.4,
+    "p95_optimal_pct": 100.14478799931632,
+    "slope": 0.00018197155518477344,
+    "r_squared": 0.002429629806949683,
+    "band_metrics": {
+      "band_1_200_1000": {
+        "median_rel_pct": 99.97805452354626,
+        "p95_rel_pct": 100.57394290902803,
+        "n_points": 40
+      },
+      "band_2_1000_5000": {
+        "median_rel_pct": 100.00192387643368,
+        "p95_rel_pct": 100.08979550541075,
+        "n_points": 202
+      },
+      "band_3_5000_10000": {
+        "median_rel_pct": 99.99853230691419,
+        "p95_rel_pct": 100.03753136285461,
+        "n_points": 253
+      }
+    },
+    "stability_test": {
+      "slope_target": -0.5,
+      "slope_pass": false
+    }
+  },
+  "evaluacion_hibrido": {
+    "diferencia_hibrido_fejer": {
+      "p95_pct": 0.0016873882994580982,
+      "aceptable": true
+    },
+    "rendimiento_x_bajo": {
+      "fejer_p95_pct": 0.0,
+      "hibrido_p95_pct": 0.0,
+      "mejora_factor": 1.0,
+      "mejora_clara": false
+    },
+    "aceptacion_hibrido": {
+      "aceptado": false
+    }
+  },
+  "optimizacion_damping": {
+    "enabled": false,
+    "tau_optimal": 0.05,
+    "p95_baseline_pct": 100.05922908252805,
+    "p95_optimized_pct": 100.01605582482485,
+    "mejora_factor": 1.0004316632699335,
+    "mejora_suficiente": false
+  },
+  "evaluacion_final": {
+    "spec_plus_pass": false,
+    "tests_passed": "0/4",
+    "criterios": {
+      "median_rel_pass": false,
+      "p95_rel_pass": false,
+      "signo_pass": false,
+      "slope_pass": false
+    },
+    "metricas": {
+      "median_rel_pct": 99.99882070723687,
+      "p95_rel_pct": 100.05943747759001,
+      "signo_medio": 1.0,
+      "slope": 0.0002409907212903801,
+      "r_squared": 0.0033626861568249074
+    },
+    "umbrales": {
+      "median_rel_max": 0.1,
+      "p95_rel_max": 0.3,
+      "signo_max": 0.1,
+      "slope_max": -0.5
+    },
+    "n_points": 988
+  },
+  "archivos_generados": {
+    "operativo": "psi_spectral_optimized_20250816_005701.csv",
+    "compare": "compare_psi_table_plan_b_optimized_20250816_005701.csv"
+  },
+  "provenance": {
+    "input_compare": "compare_psi_table_plan_a_20250816_003209.csv",
+    "md5_compare": "d0616840f91aa00193a947f16e5d97d9",
+    "md5_operativo": "260fb72da3938d7f782bfd6c8b9cf3a5"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "timestamp": "20250816_001612",
+  "analysis_type": "rigorous_scale_analysis",
+  "input_files": {
+    "comparison_base": "compare_psi_table_20250816_000240.csv",
+    "operational_data": "psi_fejer_operativo.csv"
+  },
+  "scale_analysis": {
+    "robust_estimator": {
+      "k_median": 0.8803925929099281,
+      "k_mean": 0.8777260285962762,
+      "k_std": 0.01046300481013246,
+      "outliers_removed": 71,
+      "outlier_fraction": 0.07186234817813765
+    },
+    "least_squares": {
+      "k_ls": 0.8846700261187431,
+      "r_squared": 0.9997967901459404
+    },
+    "final_selection": {
+      "k_final": 0.8803925929099281,
+      "method": "median_robust",
+      "estimator_agreement_percent": 0.48585520178866803
+    },
+    "consistency_analysis": {
+      "bands": [
+        {
+          "band_id": 1,
+          "x_range": [
+            217.6276460341221,
+            536.0708041191725
+          ],
+          "n_points": 17,
+          "k_median": 0.7968725666440238,
+          "k_std": 0.020671574734305125,
+          "cv_percent": 2.5940878880248186
+        },
+        {
+          "band_id": 2,
+          "x_range": [
+            536.0708041191725,
+            1320.4751890020375
+          ],
+          "n_points": 39,
+          "k_median": 0.8356376528145456,
+          "k_std": 0.014070427366061278,
+          "cv_percent": 1.6837952812047294
+        },
+        {
+          "band_id": 3,
+          "x_range": [
+            1320.4751890020375,
+            3252.657506007996
+          ],
+          "n_points": 98,
+          "k_median": 0.8553261354280732,
+          "k_std": 0.010005368322546468,
+          "cv_percent": 1.169772313520969
+        },
+        {
+          "band_id": 4,
+          "x_range": [
+            3252.657506007996,
+            8012.101203799166
+          ],
+          "n_points": 241,
+          "k_median": 0.8706708323601648,
+          "k_std": 0.003517555195460685,
+          "cv_percent": 0.40400517218723137
+        },
+        {
+          "band_id": 5,
+          "x_range": [
+            8012.101203799166,
+            19735.79006745943
+          ],
+          "n_points": 592,
+          "k_median": 0.8834275625468442,
+          "k_std": 0.004252954252154868,
+          "cv_percent": 0.48141516435076737
+        }
+      ],
+      "global_k_median": 0.8553261354280732,
+      "max_deviation_percent": 6.834067890933156,
+      "is_consistent": false
+    }
+  },
+  "residual_metrics": {
+    "median_abs": 1095.746652578629,
+    "median_rel": 0.11960740698258754,
+    "p95_abs": 2191.405673184307,
+    "p95_rel": 0.1310339357524264,
+    "max_abs": 2319.7305936787016,
+    "max_rel": 0.1317409158996496,
+    "iqr_rel": 0.015709093777298636,
+    "bias": -0.9959514170040485,
+    "convergence_slope": 0.23417580156086393,
+    "convergence_r2": 0.6996918034601617,
+    "convergence_p_value": 8.372830124387745e-260
+  },
+  "go_evaluation": {
+    "criteria": {
+      "median_rel_threshold": 0.002,
+      "p95_rel_threshold": 0.006,
+      "slope_threshold": -0.3,
+      "bias_threshold": 0.15
+    },
+    "results": {
+      "median_rel_pass": false,
+      "p95_rel_pass": false,
+      "slope_pass": false,
+      "bias_pass": false
+    },
+    "decision": "NO-GO",
+    "passed_tests": 0,
+    "total_tests": 4
+  },
+  "output_files": {
+    "scaled_operational": "psi_fejer_operativo_scaled_20250816_001612.csv",
+    "comparison_table": "compare_psi_table_scaled_20250816_001612.csv"
+  }
+}

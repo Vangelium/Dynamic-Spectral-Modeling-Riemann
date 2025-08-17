@@ -1,0 +1,43 @@
+{
+  "timestamp": "20250817_004633",
+  "implementacion": "Plan C EXACTO: ψ(x) = x - log(2π) + (1/2)log(1-x^{-2}) - 2*Re(∑_{ρ} x^ρ/ρ)",
+  "configuracion": {
+    "Tc": 9877.782654004,
+    "bandwidth": 987.7782654004001,
+    "formula_exacta": "x^ρ/ρ donde ρ = 1/2 + iγ"
+  },
+  "metricas_exacto": {
+    "median_rel_pct": 13.542000695776487,
+    "p95_rel_pct": 13.93038537063212,
+    "k_empirico": 0.8807313539249526
+  },
+  "metricas_anterior": {
+    "median_rel_pct": 13.54354460524309,
+    "p95_rel_pct": 14.322827048839141,
+    "k_empirico": 0.8807193781732491
+  },
+  "mejora": {
+    "factor_k_mejora": 1.0001004098905926,
+    "mediana_mejora": 1.000114008963763
+  },
+  "criterios_spec_plus": {
+    "criterios": {
+      "median_rel_pass": false,
+      "p95_rel_pass": false,
+      "k_pass": false,
+      "signo_pass": false,
+      "slope_pass": false
+    },
+    "tests_passed": "0/5",
+    "spec_plus_pass": false
+  },
+  "conclusion": {
+    "problema_resuelto": false,
+    "causa_identificada": "Fórmula incorrecta: cos(γ log x) en lugar de Re(x^ρ/ρ)",
+    "solucion_aplicada": "Implementación exacta con x^ρ/ρ donde ρ = 1/2 + iγ"
+  },
+  "archivos_generados": {
+    "datos_exactos": "psi_plan_c_exacto_20250817_004633.csv",
+    "grafico": "plan_c_exacto_20250817_004633.png"
+  }
+}

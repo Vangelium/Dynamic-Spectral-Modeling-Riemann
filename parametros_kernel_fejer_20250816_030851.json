@@ -1,0 +1,21 @@
+{
+  "tc_referencia": 9877.782654004,
+  "factor_suavizado": 1.0,
+  "ventana_espectral": {
+    "tipo": "fejer",
+    "ancho_banda": 987.7782654004001,
+    "factor_normalizacion": 0.0001012372953554152
+  },
+  "parametros_psi": {
+    "dominio_x": [
+      0,
+      19755.565308008
+    ],
+    "resolucion": 1000,
+    "metodo_interpolacion": "cubic_spline"
+  },
+  "configuracion_numerica": {
+    "precision": 12,
+    "tolerancia": 1e-10
+  }
+}

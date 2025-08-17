@@ -1,0 +1,21 @@
+{
+  "timestamp": "20250817_030312",
+  "script": "spec_plus_aggressive_final.py",
+  "input_file": "psi_ref_corrected_20250817_004936.csv",
+  "artifacts": {
+    "spec_plus_aggressive_final_20250817_030312_data.csv": {
+      "md5": "26fe467eda71da5e44f310a02c9daf85",
+      "rows": 690
+    },
+    "spec_plus_aggressive_final_20250817_030312_report.json": {
+      "md5": "66905b90de2566ccbe3359a9144a1e63",
+      "size_bytes": 2160
+    }
+  },
+  "optimization_summary": {
+    "baseline_criteria": 3,
+    "final_criteria": 1,
+    "improvement": -2,
+    "p95_reduction": -16.414019248540995
+  }
+}

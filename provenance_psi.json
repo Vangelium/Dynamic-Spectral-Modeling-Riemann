@@ -1,0 +1,21 @@
+{
+  "timestamp_utc": "2025-08-16T03:20:50Z",
+  "operation": "compute_psi_fejer",
+  "outputs_md5": {
+    "psi_fejer.csv": "9f4629374e59ada5f6aa8a30fdac6684",
+    "psi_run_report.json": "1a3c49747ceb7c09a915e505b8d95d49",
+    "run_lock.json": "a58e451f74e7144fa29bdf217bcf51c2",
+    "psi_vs_x.png": "d5b0982266dd78fa30ea1ece47d68bc8",
+    "psi_residual_scaled.png": "8998a007f6dfa14992effa03066d0251",
+    "psi_bw_sensitivity.png": "46e2b1248675ab4037032bcfa1b3b2fa"
+  },
+  "validation_summary": {
+    "monotonia_passed": true,
+    "escalado_passed": true,
+    "suavidad_passed": true,
+    "estabilidad_passed": true,
+    "estabilidad_scope": "x >= 200",
+    "decision_final": "OPERATIVO"
+  },
+  "revalidation_timestamp": "2025-08-16T03:36:39.884815Z"
+}

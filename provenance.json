@@ -1,0 +1,99 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generado_en": "2025-08-15T22:19:23.070202",
+    "generado_por": "crear_provenance.py",
+    "proposito": "Trazabilidad y verificación de integridad para análisis de transición Riemann-Siegel",
+    "descripcion": "Archivo de procedencia con hashes MD5 para validación de integridad de datos"
+  },
+  "archivos_principales": {
+    "configuracion_ajuste_fino.csv": {
+      "existe": true,
+      "tamaño_bytes": 196,
+      "tamaño_kb": 0.19,
+      "fecha_modificacion": "2025-08-15T22:18:32.900558",
+      "fecha_acceso": "2025-08-15T22:18:40.105562",
+      "timestamp_modificacion": 1755310712.9005575,
+      "md5_hash": "c76bb0e93fd462dad794b250db837f61"
+    },
+    "puntos_transicion_riemann_siegel.csv": {
+      "existe": true,
+      "tamaño_bytes": 1070,
+      "tamaño_kb": 1.04,
+      "fecha_modificacion": "2025-08-15T22:18:32.900558",
+      "fecha_acceso": "2025-08-15T22:18:38.230464",
+      "timestamp_modificacion": 1755310712.9005575,
+      "md5_hash": "2db53a01b5f33b68279f680cdf58d4ae"
+    },
+    "calibracion_fina_resultados.csv": {
+      "existe": true,
+      "tamaño_bytes": 12011,
+      "tamaño_kb": 11.73,
+      "fecha_modificacion": "2025-08-15T22:18:32.900558",
+      "fecha_acceso": "2025-08-15T22:18:40.074619",
+      "timestamp_modificacion": 1755310712.9005575,
+      "md5_hash": "c25512303355c3c13701b44762dc8a59"
+    },
+    "Figure_1.png": {
+      "existe": true,
+      "tamaño_bytes": 51838,
+      "tamaño_kb": 50.62,
+      "fecha_modificacion": "2025-08-15T22:18:09.548345",
+      "fecha_acceso": "2025-08-15T22:18:10.641352",
+      "timestamp_modificacion": 1755310689.5483446,
+      "md5_hash": "bce5814c1827514d3d72341fb3a30d03"
+    }
+  },
+  "archivos_secundarios": {
+    "referencia_figure1.png": {
+      "existe": true,
+      "tamaño_bytes": 39517,
+      "tamaño_kb": 38.59,
+      "fecha_modificacion": "2025-08-15T22:01:01.904724",
+      "fecha_acceso": "2025-08-15T22:01:13.014057",
+      "timestamp_modificacion": 1755309661.904724,
+      "md5_hash": "70d6fd9de6a688496851532bc3119c38"
+    },
+    "referencia_estructura_figure1.png": {
+      "existe": true,
+      "tamaño_bytes": 49691,
+      "tamaño_kb": 48.53,
+      "fecha_modificacion": "2025-08-15T22:05:33.035608",
+      "fecha_acceso": "2025-08-15T22:05:34.094900",
+      "timestamp_modificacion": 1755309933.0356076,
+      "md5_hash": "0da83c0ec34e89fdb891d0ce7433c98c"
+    },
+    "validacion_Figure_1.log": {
+      "existe": true,
+      "tamaño_bytes": 2472,
+      "tamaño_kb": 2.41,
+      "fecha_modificacion": "2025-08-15T22:05:33.068088",
+      "fecha_acceso": "2025-08-15T22:05:41.999593",
+      "timestamp_modificacion": 1755309933.0680876,
+      "md5_hash": "17ae00e37d53578cfe8dbac8390a796d"
+    },
+    "validacion_figure1_log.json": {
+      "existe": true,
+      "tamaño_bytes": 2056,
+      "tamaño_kb": 2.01,
+      "fecha_modificacion": "2025-08-15T22:01:01.915311",
+      "fecha_acceso": "2025-08-15T22:18:35.053735",
+      "timestamp_modificacion": 1755309661.915311,
+      "md5_hash": "987ae3c551f98bf9d5a13a5b196a750c"
+    }
+  },
+  "sincronizacion_temporal": {
+    "diferencia_maxima_segundos": 23.4,
+    "dentro_rango_60s": true,
+    "tiempo_minimo": "2025-08-15T22:18:09.548345",
+    "tiempo_maximo": "2025-08-15T22:18:32.900558",
+    "estado": "SINCRONIZADO"
+  },
+  "resumen_integridad": {
+    "archivos_principales_existentes": 4,
+    "total_archivos_principales": 4,
+    "porcentaje_completitud": 100.0,
+    "archivos_secundarios_encontrados": 4,
+    "estado_general": "COMPLETO"
+  }
+}

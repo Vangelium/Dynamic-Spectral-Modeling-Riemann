@@ -1,0 +1,33 @@
+{
+  "timestamp": "20250817_004045",
+  "diagnostico": "Ceros simulados vs reales en Plan C",
+  "configuracion": {
+    "Tc": 9877.782654004,
+    "bandwidth": 4938.891327002,
+    "n_zeros_simulados": 500,
+    "n_zeros_reales_filtrados": 10000
+  },
+  "metricas_plan_c_simulados": {
+    "median_rel_pct": 13.525189859156638,
+    "p95_rel_pct": 13.816233748377474,
+    "k_empirico": 0.8808617728285741
+  },
+  "metricas_plan_c_reales": {
+    "median_rel_pct": 13.500914461412306,
+    "p95_rel_pct": 15.578156885395817,
+    "k_empirico": 0.8810501701644691
+  },
+  "diferencia_enfoques": {
+    "diferencia_absoluta_media": 41.908736459262116,
+    "diferencia_relativa_media_pct": 1.1030589123262797,
+    "diferencia_maxima": 256.49460566906055
+  },
+  "conclusion": {
+    "problema_identificado": true,
+    "causa_probable": "Diferencia en conjunto de ceros utilizados",
+    "recomendacion": "Usar ceros simulados como en Plan C original"
+  },
+  "archivos_generados": {
+    "grafico": "diagnose_zeros_difference_20250817_004045.png"
+  }
+}

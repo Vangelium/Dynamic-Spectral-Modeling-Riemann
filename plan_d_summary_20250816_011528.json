@@ -1,0 +1,47 @@
+{
+  "timestamp": "20250816_011528",
+  "plan": "D - Normalizaci\u00f3n DC",
+  "objective": "Corregir k=0.8807 \u2192 1\u00b10.5% mediante normalizaci\u00f3n DC rigurosa",
+  "dc_normalization": {
+    "dc_correction_factor": 1.0206410961552796,
+    "kernel_audit": {
+      "theoretical_dc_gain": 9877.782654004,
+      "effective_dc_gain": 9678.017758851052,
+      "correction_factor": 1.0206410961552796,
+      "integration_domain": [
+        -49388.91327002,
+        49388.91327002
+      ],
+      "relative_error": 0.02022365769224256
+    },
+    "domain_recommendation": {
+      "optimal_range_in_Tc": 5.0,
+      "dc_correction_factor": 1.0206410961552796
+    }
+  },
+  "k_factor_analysis": {
+    "k_median": 1.03405195613288,
+    "k_mean": 1.031291385715732,
+    "k_std": 0.007951829830714243,
+    "k_cv": 0.007710555853422116,
+    "n_samples": 19,
+    "n_outliers_removed": 0,
+    "target_range": [
+      0.995,
+      1.005
+    ],
+    "meets_target": false
+  },
+  "spec_plus_evaluation": {},
+  "output_files": {
+    "kernel_audit": "kernel_dc_audit_20250816_011528.json",
+    "k_estimate": "k_estimate_post_norm_20250816_011528.json",
+    "psi_data": "psi_spec_dc_norm_20250816_011528.csv",
+    "summary": "plan_d_summary_20250816_011528.json"
+  },
+  "next_steps": {
+    "k_in_target": false,
+    "proceed_to_hybrid": false,
+    "revert_to_theory": true
+  }
+}

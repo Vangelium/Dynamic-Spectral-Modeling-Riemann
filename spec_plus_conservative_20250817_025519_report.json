@@ -1,0 +1,72 @@
+{
+  "timestamp": "20250817_025519",
+  "objective": "Conservative Spec+ Evaluation - Scale Preserving",
+  "data_source": "Corrected A/B Testing Pipeline (psi_ref_corrected_20250817_004936.csv)",
+  "approach": "Conservative optimizations preserving k≈1.0",
+  "baseline_k_factor": 1.000009,
+  "execution_time": 0.008492231369018555,
+  "k_factor": 1.035200997750528,
+  "spec_plus_status": {
+    "achieved": false,
+    "passed_criteria": 1,
+    "total_criteria": 5,
+    "success_rate": 0.2
+  },
+  "criteria_details": {
+    "median_le_015": {
+      "value": 62.200700706407915,
+      "target": 0.15,
+      "passed": "False",
+      "description": "Median |error| <= 0.15%"
+    },
+    "p95_le_030": {
+      "value": 95.68913847810614,
+      "target": 0.3,
+      "passed": "False",
+      "description": "P95 |error| <= 0.30%"
+    },
+    "slope_le_minus05": {
+      "value": -0.15199341316646506,
+      "target": -0.5,
+      "passed": "False",
+      "description": "Slope <= -0.5"
+    },
+    "k_factor_acceptable": {
+      "value": 1.035200997750528,
+      "target": 1.0,
+      "tolerance": 0.05,
+      "passed": "True",
+      "description": "K-factor = 1.0 +/- 0.05"
+    },
+    "bias_le_005": {
+      "value": 3.058969205948474,
+      "target": 0.05,
+      "passed": "False",
+      "description": "|Bias| <= 0.05%"
+    }
+  },
+  "optimization_pipeline": {
+    "approach": "Conservative (scale-preserving)",
+    "windowing": "Light Kaiser (β=6.0, normalized)",
+    "smoothing": "Minimal Gaussian (σ=0.5)",
+    "k_factor_method": "Robust median (no filtering)",
+    "slope_correction": "Minimal (only if slope > -0.4)",
+    "outlier_filtering": "Light (P97.5 threshold only)"
+  },
+  "performance_metrics": {
+    "median_error": 62.200700706407915,
+    "p95_error": 95.68913847810614,
+    "slope": -0.15199341316646506,
+    "r_squared": 0.021774194862352624,
+    "bias": 3.058969205948474,
+    "bias_correction": 7.074073667620723
+  },
+  "recommendations": [
+    "✅ K-factor preservado exitosamente: 1.035201",
+    "📊 Spec+ Status: 1/5 criterios cumplidos",
+    "  📊 Mediana alta: 62.201% → Revisar datos base",
+    "  📊 P95 alta: 95.689% → Aumentar β Kaiser a 8",
+    "  📉 Pendiente cerca: -0.152 → Aumentar correction_strength",
+    "  📊 Bias: 3.059% → Aplicar corrección adicional"
+  ]
+}

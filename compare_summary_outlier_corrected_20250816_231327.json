@@ -1,0 +1,36 @@
+{
+  "timestamp": "20250816_231327",
+  "method": "outlier_analysis_correction",
+  "baseline_file": "psi_theoretically_correct_20250816_010408.csv",
+  "plan_f_file": "psi_spec_adaptive_bw_20250816_231009.csv",
+  "outlier_analysis": {
+    "iqr_outliers": 158,
+    "prime_outliers": 360,
+    "significant_outliers": 964,
+    "outlier_threshold_used": 0.3
+  },
+  "corrections_applied": [
+    "winsorization"
+  ],
+  "k_factor_correction": {
+    "original_k_plan_f": 0.876592,
+    "corrected_k": 0.8763059143839055,
+    "correction_method": "robust"
+  },
+  "final_metrics": {
+    "median_abs_error": 0.0017651070707999325,
+    "p95_abs_error": 0.06175026705452096,
+    "mean_sign": -0.10222672064777327,
+    "std_error": 0.31769327748522486
+  },
+  "spec_plus_evaluation": {
+    "criteria_met": 0,
+    "total_criteria": 4,
+    "details": {
+      "median_ok": false,
+      "p95_ok": false,
+      "bias_ok": false,
+      "k_ok": false
+    }
+  }
+}

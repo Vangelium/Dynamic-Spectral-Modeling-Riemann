@@ -1,0 +1,43 @@
+{
+  "timestamp": "20250817_004936",
+  "verificacion": "Problema del factor k en datos de referencia",
+  "hipotesis": {
+    "descripcion": "Los datos de referencia tienen factor k ya aplicado",
+    "confirmada": true,
+    "evidencia": {
+      "k_vs_ref_con_k": 0.8807313539249526,
+      "k_vs_ref_sin_k": 1.0000091557992716,
+      "k_aplicado_plan_c": 0.8807232901992936
+    }
+  },
+  "metricas_con_k": {
+    "median_rel_pct": 13.542000695776487,
+    "p95_rel_pct": 13.93038537063212,
+    "k_empirico": 0.8807313539249526
+  },
+  "metricas_sin_k": {
+    "median_rel_pct": 0.1347676985769315,
+    "p95_rel_pct": 0.5074314425153846,
+    "k_empirico": 1.0000091557992716
+  },
+  "criterios_spec_plus": {
+    "criterios": {
+      "median_rel_pass": false,
+      "p95_rel_pass": false,
+      "k_pass": true,
+      "signo_pass": true,
+      "slope_pass": false
+    },
+    "tests_passed": "2/5",
+    "spec_plus_pass": false
+  },
+  "conclusion": {
+    "problema_identificado": true,
+    "causa": "Datos de referencia pre-escalados con factor k≈0.88",
+    "solucion": "Usar datos de referencia sin factor k aplicado"
+  },
+  "archivos_generados": {
+    "datos_corregidos": "psi_ref_corrected_20250817_004936.csv",
+    "grafico": "verify_k_factor_20250817_004936.png"
+  }
+}

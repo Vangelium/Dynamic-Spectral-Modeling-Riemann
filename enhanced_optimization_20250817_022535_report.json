@@ -1,0 +1,351 @@
+{
+  "timestamp": "20250817_022535",
+  "objective": "Enhanced Inverse Spectral Optimization",
+  "best_configuration": {
+    "window_name": "kaiser_10",
+    "method": "enhanced_fft",
+    "metrics": {
+      "estimates": 15,
+      "matched": 15,
+      "hit_rate": 1.0,
+      "median_rel_error": 0.7112402600765371,
+      "execution_time": 0.010297775268554688
+    },
+    "window_params": {
+      "window_type": "kaiser",
+      "beta": 10.0
+    }
+  },
+  "window_comparison": {
+    "fejer": {
+      "window_params": {
+        "window_type": "triangular",
+        "beta": null
+      },
+      "signal_params": {
+        "x_range": [
+          100.0,
+          300000.0
+        ],
+        "m_samples": 16384,
+        "window_type": "triangular",
+        "beta": 8.0,
+        "dt": 0.0004886997233504392,
+        "delta_t": 8.006367567650246
+      },
+      "methods": {
+        "enhanced_fft": {
+          "estimates": 15,
+          "execution_time": 0.06116032600402832
+        },
+        "enhanced_esprit": {
+          "estimates": 2,
+          "matched": 1,
+          "hit_rate": 0.5,
+          "median_rel_error": 5.701553647662996,
+          "execution_time": 0.037091970443725586
+        }
+      }
+    },
+    "hann": {
+      "window_params": {
+        "window_type": "hann",
+        "beta": null
+      },
+      "signal_params": {
+        "x_range": [
+          100.0,
+          300000.0
+        ],
+        "m_samples": 16384,
+        "window_type": "hann",
+        "beta": 8.0,
+        "dt": 0.0004886997233504392,
+        "delta_t": 8.006367567650246
+      },
+      "methods": {
+        "enhanced_fft": {
+          "estimates": 15,
+          "matched": 15,
+          "hit_rate": 1.0,
+          "median_rel_error": 2.1123591037130454,
+          "execution_time": 0.013137102127075195
+        },
+        "enhanced_esprit": {
+          "estimates": 7,
+          "execution_time": 0.02927374839782715
+        }
+      }
+    },
+    "kaiser_6": {
+      "window_params": {
+        "window_type": "kaiser",
+        "beta": 6.0
+      },
+      "signal_params": {
+        "x_range": [
+          100.0,
+          300000.0
+        ],
+        "m_samples": 16384,
+        "window_type": "kaiser",
+        "beta": 6.0,
+        "dt": 0.0004886997233504392,
+        "delta_t": 8.006367567650246
+      },
+      "methods": {
+        "enhanced_fft": {
+          "estimates": 15,
+          "execution_time": 0.01849675178527832
+        },
+        "enhanced_esprit": {
+          "estimates": 1,
+          "execution_time": 0.01697373390197754
+        }
+      }
+    },
+    "kaiser_8": {
+      "window_params": {
+        "window_type": "kaiser",
+        "beta": 8.0
+      },
+      "signal_params": {
+        "x_range": [
+          100.0,
+          300000.0
+        ],
+        "m_samples": 16384,
+        "window_type": "kaiser",
+        "beta": 8.0,
+        "dt": 0.0004886997233504392,
+        "delta_t": 8.006367567650246
+      },
+      "methods": {
+        "enhanced_fft": {
+          "estimates": 15,
+          "matched": 4,
+          "hit_rate": 0.26666666666666666,
+          "median_rel_error": 0.2019016373247231,
+          "execution_time": 0.010890960693359375
+        },
+        "enhanced_esprit": {
+          "estimates": 1,
+          "execution_time": 0.031219482421875
+        }
+      }
+    },
+    "kaiser_10": {
+      "window_params": {
+        "window_type": "kaiser",
+        "beta": 10.0
+      },
+      "signal_params": {
+        "x_range": [
+          100.0,
+          300000.0
+        ],
+        "m_samples": 16384,
+        "window_type": "kaiser",
+        "beta": 10.0,
+        "dt": 0.0004886997233504392,
+        "delta_t": 8.006367567650246
+      },
+      "methods": {
+        "enhanced_fft": {
+          "estimates": 15,
+          "matched": 15,
+          "hit_rate": 1.0,
+          "median_rel_error": 0.7112402600765371,
+          "execution_time": 0.010297775268554688
+        },
+        "enhanced_esprit": {
+          "estimates": 2,
+          "matched": 1,
+          "hit_rate": 0.5,
+          "median_rel_error": 0.8026965872500504,
+          "execution_time": 0.03207111358642578
+        }
+      }
+    }
+  },
+  "stability_analysis": {
+    "stability_summary": {
+      "jaccard_scores": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "jaccard_mean": 0.25,
+      "jaccard_min": 0.0,
+      "peak_count_variation": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "peak_variation_mean": 0.0,
+      "stability_passed": false
+    },
+    "detailed_results": {
+      "gamma_-0.2_window_fejer": {
+        "peak_frequencies": [
+          196.87,
+          165.39,
+          201.61,
+          170.22,
+          204.76,
+          176.41,
+          182.65,
+          151.31,
+          185.1,
+          159.11
+        ],
+        "num_peaks": 10,
+        "jaccard_vs_baseline": 1.0
+      },
+      "gamma_-0.2_window_hann": {
+        "peak_frequencies": [
+          65.81,
+          67.49,
+          38.3,
+          40.66,
+          50.1,
+          52.46,
+          54.15,
+          57.19,
+          60.34,
+          61.93
+        ],
+        "num_peaks": 10,
+        "jaccard_vs_baseline": 0.0
+      },
+      "gamma_-0.2_window_kaiser": {
+        "peak_frequencies": [
+          130.13,
+          167.02,
+          139.49,
+          141.1,
+          174.11,
+          143.44,
+          146.63,
+          148.17,
+          155.98,
+          157.62
+        ],
+        "num_peaks": 10,
+        "jaccard_vs_baseline": 0.0
+      },
+      "gamma_+0.0_window_fejer": {
+        "peak_frequencies": [
+          196.87,
+          165.39,
+          201.61,
+          170.22,
+          204.76,
+          176.41,
+          182.65,
+          151.31,
+          185.1,
+          159.11
+        ],
+        "num_peaks": 10
+      },
+      "gamma_+0.0_window_hann": {
+        "peak_frequencies": [
+          65.81,
+          67.49,
+          38.3,
+          40.66,
+          50.1,
+          52.46,
+          54.15,
+          57.19,
+          60.34,
+          61.93
+        ],
+        "num_peaks": 10,
+        "jaccard_vs_baseline": 0.0
+      },
+      "gamma_+0.0_window_kaiser": {
+        "peak_frequencies": [
+          130.13,
+          167.02,
+          139.49,
+          141.1,
+          174.11,
+          143.44,
+          146.63,
+          148.17,
+          155.98,
+          157.62
+        ],
+        "num_peaks": 10,
+        "jaccard_vs_baseline": 0.0
+      },
+      "gamma_+0.2_window_fejer": {
+        "peak_frequencies": [
+          196.87,
+          165.39,
+          201.61,
+          170.22,
+          204.76,
+          176.41,
+          182.65,
+          151.31,
+          185.1,
+          159.11
+        ],
+        "num_peaks": 10,
+        "jaccard_vs_baseline": 1.0
+      },
+      "gamma_+0.2_window_hann": {
+        "peak_frequencies": [
+          65.81,
+          67.49,
+          38.3,
+          40.66,
+          50.1,
+          52.46,
+          54.15,
+          57.19,
+          60.34,
+          61.93
+        ],
+        "num_peaks": 10,
+        "jaccard_vs_baseline": 0.0
+      },
+      "gamma_+0.2_window_kaiser": {
+        "peak_frequencies": [
+          130.13,
+          167.02,
+          139.49,
+          141.1,
+          174.11,
+          143.44,
+          146.63,
+          148.17,
+          155.98,
+          157.62
+        ],
+        "num_peaks": 10,
+        "jaccard_vs_baseline": 0.0
+      }
+    }
+  },
+  "recommendations": [
+    "Best window: kaiser_10 with enhanced_fft",
+    "Achieved 0.71% median error",
+    "Stability needs improvement: Jaccard=0.250"
+  ],
+  "total_execution_time": 59.68282723426819
+}

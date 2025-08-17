@@ -1,0 +1,78 @@
+{
+  "timestamp_utc": "2025-08-16T03:07:08Z",
+  "inputs": [
+    {
+      "path": "calibracion_fina_resultados.csv",
+      "exists": true,
+      "md5": "c25512303355c3c13701b44762dc8a59"
+    },
+    {
+      "path": "sweep_results.csv",
+      "exists": true,
+      "md5": "60a1ec132d65ed6725d0a9cb7a274592"
+    },
+    {
+      "path": "puntos_transicion_riemann_siegel.csv",
+      "exists": true,
+      "md5": "2db53a01b5f33b68279f680cdf58d4ae"
+    },
+    {
+      "path": "resultados_barrido_extendido_20250815_223454.csv",
+      "exists": true,
+      "md5": "8dcc324051f3b7ec30476be1cc829b52"
+    }
+  ],
+  "tc_columns_detected": [
+    {
+      "file": "calibracion_fina_resultados.csv",
+      "tc_column": "Tc_model"
+    },
+    {
+      "file": "sweep_results.csv",
+      "tc_column": "Tc_model"
+    },
+    {
+      "file": "resultados_barrido_extendido_20250815_223454.csv",
+      "tc_column": "Tc_estimado"
+    }
+  ],
+  "stats": {
+    "Tc_ref_median": 9877.782654004,
+    "n_samples": 381,
+    "mean": 9877.782654003999,
+    "std": 1.8213812381142983e-12,
+    "q1": 9877.782654004,
+    "q3": 9877.782654004,
+    "min": 9877.782654004,
+    "max": 9877.782654004,
+    "iqr": 0.0
+  },
+  "records_example": [
+    {
+      "Tc_used": 9877.782654004,
+      "source": "calibracion_fina_resultados.csv"
+    },
+    {
+      "Tc_used": 9877.782654004,
+      "source": "calibracion_fina_resultados.csv"
+    },
+    {
+      "Tc_used": 9877.782654004,
+      "source": "calibracion_fina_resultados.csv"
+    },
+    {
+      "Tc_used": 9877.782654004,
+      "source": "calibracion_fina_resultados.csv"
+    },
+    {
+      "Tc_used": 9877.782654004,
+      "source": "calibracion_fina_resultados.csv"
+    }
+  ],
+  "output_csv": "Tc_canonico_global.csv",
+  "validation": {
+    "n_samples_positive": true,
+    "tc_ref_finite_positive": true,
+    "iqr_reasonable": true
+  }
+}

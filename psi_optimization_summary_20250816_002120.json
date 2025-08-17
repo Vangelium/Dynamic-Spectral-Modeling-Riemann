@@ -1,0 +1,106 @@
+{
+  "timestamp": "20250816_002120",
+  "analysis_type": "advanced_psi_optimization",
+  "Tc_ref": 9877.78,
+  "optimization_stages": {
+    "A_immediate_correction": {
+      "scale_factor_k": 1.136488,
+      "bias_term": {
+        "b_optimal": -99.99999512347526,
+        "alpha": 1.0,
+        "improvement_stats": {
+          "b_optimal": -99.99999512347526,
+          "alpha": 1.0,
+          "p95_before": 0.45263522161335035,
+          "p95_after": 0.4518161654942755,
+          "improvement_factor": 1.0018128083535454,
+          "n_points_affected": 40
+        }
+      },
+      "metrics_after_bias": {
+        "median_abs": 2514.0953959758417,
+        "median_rel": 0.29160440788881503,
+        "p95_abs": 4596.4249307581185,
+        "p95_rel": 0.35679015921020485,
+        "max_abs": 4821.2098615131,
+        "max_rel": 0.5206452292191582,
+        "iqr_rel": 0.023046462371016485,
+        "bias": 1.0,
+        "convergence_slope": -0.09055424446710084,
+        "convergence_r2": 0.893339463171849,
+        "convergence_p_value": 0.0
+      }
+    },
+    "B_spectral_tuning": {
+      "adaptive_bandwidth": {
+        "c_optimal": 0.2,
+        "beta_optimal": 0.6,
+        "optimization_success": true,
+        "final_p95": 0.3633461105404577
+      },
+      "stability_test": {
+        "bw_results": {
+          "bw_0.08": {
+            "median_rel": 0.27868836380992684,
+            "p95_rel": 0.3432222576181028
+          },
+          "bw_0.10": {
+            "median_rel": 0.29160440788881503,
+            "p95_rel": 0.35679015921020485
+          },
+          "bw_0.12": {
+            "median_rel": 0.30452045196770317,
+            "p95_rel": 0.3703580608023069
+          }
+        },
+        "stability_metrics": {
+          "max_median_diff_percent": 2.583208815777632,
+          "max_p95_diff_percent": 2.7135803184204055,
+          "stability_pass": false
+        }
+      }
+    }
+  },
+  "final_metrics": {
+    "median_abs": 1152.3987937222928,
+    "median_rel": 0.13648800013875023,
+    "p95_abs": 2035.9345420547322,
+    "p95_rel": 0.19383343043562487,
+    "max_abs": 2127.520158767409,
+    "max_rel": 0.33768204687768955,
+    "iqr_rel": 0.020278676482005736,
+    "bias": 1.0,
+    "convergence_slope": -0.1579434406432596,
+    "convergence_r2": 0.9049432816017721,
+    "convergence_p_value": 0.0
+  },
+  "spec_plus_evaluation": {
+    "criteria": {
+      "median_rel_threshold": 0.001,
+      "p95_rel_threshold": 0.003,
+      "slope_threshold": -0.5,
+      "bias_threshold": 0.1
+    },
+    "results": {
+      "median_rel_pass": false,
+      "p95_rel_pass": false,
+      "slope_pass": false,
+      "bias_pass": false
+    },
+    "decision": "NO-SPEC+",
+    "passed_tests": 0,
+    "total_tests": 4
+  },
+  "improvement_summary": {
+    "median_rel_initial_percent": 29.160440788881502,
+    "median_rel_final_percent": 13.648800013875023,
+    "p95_rel_initial_percent": 35.688823789372215,
+    "p95_rel_final_percent": 19.383343043562487,
+    "improvement_factor_median": 2.1364838490737457,
+    "improvement_factor_p95": 1.841210967022793
+  },
+  "output_files": {
+    "optimized_operational": "psi_fejer_operativo_optimized_20250816_002120.csv",
+    "comparison_table": "compare_psi_table_optimized_20250816_002120.csv"
+  }
+}

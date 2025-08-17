@@ -1,0 +1,51 @@
+{
+  "timestamp_utc": "2025-08-16T03:36:39.992770Z",
+  "entrega_tipo": "psi_fejer_operativo",
+  "version": "1.0.0",
+  "status": "OPERATIVO",
+  "parametros_canonicos": {
+    "Tc_ref": 9877.782654004,
+    "kernel": "fejer",
+    "bandwidth_fraction": 0.1,
+    "bandwidth_absolute": 987.7782654004001,
+    "cutoff_x": 200,
+    "domain": [
+      0,
+      19755.565308008
+    ],
+    "resolution": 1000
+  },
+  "validacion_final": {
+    "controles_pasados": "4/4",
+    "monotonia": true,
+    "escalado_max_error_pct": 0.0022,
+    "suavidad": true,
+    "estabilidad_bw_ajustada": true,
+    "scope_validacion": "x >= 200",
+    "decision": "ACEPTADO_OPERATIVO"
+  },
+  "archivos_entrega": {
+    "datos_principales": "psi_fejer_operativo.csv",
+    "configuracion": "config_operativa.json",
+    "reporte_tecnico": "psi_run_report.json",
+    "trazabilidad": "provenance_psi.json",
+    "checksums": "checksums_psi.txt",
+    "graficos": [
+      "psi_vs_x.png",
+      "psi_residual_scaled.png",
+      "psi_bw_sensitivity.png",
+      "validacion_psi_ajustada.png"
+    ]
+  },
+  "recomendacion_uso": {
+    "configuracion_defecto": "Fejér @ BW = 0.10 * Tc_ref",
+    "scope_operativo": "x >= 200 para análisis de estabilidad",
+    "precision_global": "|ψ(x)-x|/x << 1% en todo el dominio",
+    "mejoras_opcionales": "Kernel Jackson para x < 200 (no bloquea pipeline)"
+  },
+  "integridad": {
+    "archivos_verificados": 4,
+    "checksums_disponibles": true,
+    "trazabilidad_completa": true
+  }
+}

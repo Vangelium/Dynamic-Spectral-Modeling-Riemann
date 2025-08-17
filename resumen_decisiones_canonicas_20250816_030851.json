@@ -1,0 +1,3105 @@
+{
+  "timestamp_utc": "2025-08-16T03:08:51Z",
+  "tc_ref_canonico": 9877.782654004,
+  "criterios_aplicados": {
+    "metodo": "basado_en_tc_ref",
+    "umbral_tc_factor": 0.95,
+    "umbral_tc_absoluto": 9383.893321,
+    "descripcion": "Usar RS puro si Tc < umbral_tc_absoluto, h\u00c3\u00adbrido en caso contrario"
+  },
+  "estadisticas_globales": {
+    "total_configuraciones_evaluadas": 381,
+    "riemann_siegel_recomendadas": 0,
+    "hibrido_recomendadas": 381,
+    "porcentaje_rs": 0.0,
+    "porcentaje_hibrido": 100.0
+  },
+  "decisiones_por_archivo": [
+    {
+      "archivo": "calibracion_fina_resultados.csv",
+      "tc_column": "Tc_model",
+      "total_configuraciones": 168,
+      "rs_recomendadas": 0,
+      "hibrido_recomendadas": 168,
+      "tc_promedio": 9877.782654003999,
+      "tc_std": 1.82442735111454e-12,
+      "configuraciones": [
+        {
+          "K": 9,
+          "Lambda": 1.6,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9,
+          "Lambda": 1.6,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9,
+          "Lambda": 1.6,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9,
+          "Lambda": 1.6,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9,
+          "Lambda": 1.6,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9,
+          "Lambda": 1.6,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9,
+          "Lambda": 1.6,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9,
+          "Lambda": 1.7,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9,
+          "Lambda": 1.7,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9,
+          "Lambda": 1.7,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9,
+          "Lambda": 1.7,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9,
+          "Lambda": 1.7,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9,
+          "Lambda": 1.7,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9,
+          "Lambda": 1.7,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9,
+          "Lambda": 1.8,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9,
+          "Lambda": 1.8,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9,
+          "Lambda": 1.8,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9,
+          "Lambda": 1.8,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9,
+          "Lambda": 1.8,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9,
+          "Lambda": 1.8,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9,
+          "Lambda": 1.8,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9,
+          "Lambda": 1.9,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9,
+          "Lambda": 1.9,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9,
+          "Lambda": 1.9,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9,
+          "Lambda": 1.9,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9,
+          "Lambda": 1.9,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9,
+          "Lambda": 1.9,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9,
+          "Lambda": 1.9,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9,
+          "Lambda": 2.0,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9,
+          "Lambda": 2.0,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9,
+          "Lambda": 2.0,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9,
+          "Lambda": 2.0,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9,
+          "Lambda": 2.0,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9,
+          "Lambda": 2.0,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9,
+          "Lambda": 2.0,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9,
+          "Lambda": 2.1,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9,
+          "Lambda": 2.1,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9,
+          "Lambda": 2.1,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9,
+          "Lambda": 2.1,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9,
+          "Lambda": 2.1,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9,
+          "Lambda": 2.1,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9,
+          "Lambda": 2.1,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11,
+          "Lambda": 1.6,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11,
+          "Lambda": 1.6,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11,
+          "Lambda": 1.6,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11,
+          "Lambda": 1.6,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11,
+          "Lambda": 1.6,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11,
+          "Lambda": 1.6,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11,
+          "Lambda": 1.6,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11,
+          "Lambda": 1.7,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11,
+          "Lambda": 1.7,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11,
+          "Lambda": 1.7,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11,
+          "Lambda": 1.7,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11,
+          "Lambda": 1.7,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11,
+          "Lambda": 1.7,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11,
+          "Lambda": 1.7,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11,
+          "Lambda": 1.8,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11,
+          "Lambda": 1.8,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11,
+          "Lambda": 1.8,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11,
+          "Lambda": 1.8,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11,
+          "Lambda": 1.8,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11,
+          "Lambda": 1.8,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11,
+          "Lambda": 1.8,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11,
+          "Lambda": 1.9,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11,
+          "Lambda": 1.9,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11,
+          "Lambda": 1.9,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11,
+          "Lambda": 1.9,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11,
+          "Lambda": 1.9,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11,
+          "Lambda": 1.9,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11,
+          "Lambda": 1.9,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11,
+          "Lambda": 2.0,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11,
+          "Lambda": 2.0,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11,
+          "Lambda": 2.0,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11,
+          "Lambda": 2.0,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11,
+          "Lambda": 2.0,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11,
+          "Lambda": 2.0,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11,
+          "Lambda": 2.0,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11,
+          "Lambda": 2.1,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11,
+          "Lambda": 2.1,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11,
+          "Lambda": 2.1,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11,
+          "Lambda": 2.1,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11,
+          "Lambda": 2.1,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11,
+          "Lambda": 2.1,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11,
+          "Lambda": 2.1,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13,
+          "Lambda": 1.6,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13,
+          "Lambda": 1.6,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13,
+          "Lambda": 1.6,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13,
+          "Lambda": 1.6,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13,
+          "Lambda": 1.6,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13,
+          "Lambda": 1.6,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13,
+          "Lambda": 1.6,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13,
+          "Lambda": 1.7,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13,
+          "Lambda": 1.7,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13,
+          "Lambda": 1.7,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13,
+          "Lambda": 1.7,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13,
+          "Lambda": 1.7,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13,
+          "Lambda": 1.7,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13,
+          "Lambda": 1.7,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13,
+          "Lambda": 1.8,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13,
+          "Lambda": 1.8,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13,
+          "Lambda": 1.8,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13,
+          "Lambda": 1.8,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13,
+          "Lambda": 1.8,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13,
+          "Lambda": 1.8,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13,
+          "Lambda": 1.8,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13,
+          "Lambda": 1.9,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13,
+          "Lambda": 1.9,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13,
+          "Lambda": 1.9,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13,
+          "Lambda": 1.9,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13,
+          "Lambda": 1.9,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13,
+          "Lambda": 1.9,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13,
+          "Lambda": 1.9,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13,
+          "Lambda": 2.0,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13,
+          "Lambda": 2.0,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13,
+          "Lambda": 2.0,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13,
+          "Lambda": 2.0,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13,
+          "Lambda": 2.0,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13,
+          "Lambda": 2.0,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13,
+          "Lambda": 2.0,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13,
+          "Lambda": 2.1,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13,
+          "Lambda": 2.1,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13,
+          "Lambda": 2.1,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13,
+          "Lambda": 2.1,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13,
+          "Lambda": 2.1,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13,
+          "Lambda": 2.1,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13,
+          "Lambda": 2.1,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15,
+          "Lambda": 1.6,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15,
+          "Lambda": 1.6,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15,
+          "Lambda": 1.6,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15,
+          "Lambda": 1.6,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15,
+          "Lambda": 1.6,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15,
+          "Lambda": 1.6,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15,
+          "Lambda": 1.6,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15,
+          "Lambda": 1.7,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15,
+          "Lambda": 1.7,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15,
+          "Lambda": 1.7,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15,
+          "Lambda": 1.7,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15,
+          "Lambda": 1.7,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15,
+          "Lambda": 1.7,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15,
+          "Lambda": 1.7,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15,
+          "Lambda": 1.8,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15,
+          "Lambda": 1.8,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15,
+          "Lambda": 1.8,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15,
+          "Lambda": 1.8,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15,
+          "Lambda": 1.8,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15,
+          "Lambda": 1.8,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15,
+          "Lambda": 1.8,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15,
+          "Lambda": 1.9,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15,
+          "Lambda": 1.9,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15,
+          "Lambda": 1.9,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15,
+          "Lambda": 1.9,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15,
+          "Lambda": 1.9,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15,
+          "Lambda": 1.9,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15,
+          "Lambda": 1.9,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15,
+          "Lambda": 2.0,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15,
+          "Lambda": 2.0,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15,
+          "Lambda": 2.0,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15,
+          "Lambda": 2.0,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15,
+          "Lambda": 2.0,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15,
+          "Lambda": 2.0,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15,
+          "Lambda": 2.0,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15,
+          "Lambda": 2.1,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15,
+          "Lambda": 2.1,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15,
+          "Lambda": 2.1,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15,
+          "Lambda": 2.1,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15,
+          "Lambda": 2.1,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15,
+          "Lambda": 2.1,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15,
+          "Lambda": 2.1,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        }
+      ]
+    },
+    {
+      "archivo": "sweep_results.csv",
+      "tc_column": "Tc_model",
+      "total_configuraciones": 21,
+      "rs_recomendadas": 0,
+      "hibrido_recomendadas": 21,
+      "tc_promedio": 9877.782654004,
+      "tc_std": 0.0,
+      "configuraciones": [
+        {
+          "K": 9,
+          "Lambda": 1.8,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9,
+          "Lambda": 1.9,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9,
+          "Lambda": 2.0,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9,
+          "Lambda": 2.1,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9,
+          "Lambda": 2.2,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9,
+          "Lambda": 2.3,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9,
+          "Lambda": 2.4,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11,
+          "Lambda": 1.8,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11,
+          "Lambda": 1.9,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11,
+          "Lambda": 2.0,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11,
+          "Lambda": 2.1,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11,
+          "Lambda": 2.2,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11,
+          "Lambda": 2.3,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11,
+          "Lambda": 2.4,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13,
+          "Lambda": 1.8,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13,
+          "Lambda": 1.9,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13,
+          "Lambda": 2.0,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13,
+          "Lambda": 2.1,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13,
+          "Lambda": 2.2,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13,
+          "Lambda": 2.3,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13,
+          "Lambda": 2.4,
+          "Tc_model": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        }
+      ]
+    },
+    {
+      "archivo": "resultados_barrido_extendido_20250815_223454.csv",
+      "tc_column": "Tc_estimado",
+      "total_configuraciones": 192,
+      "rs_recomendadas": 0,
+      "hibrido_recomendadas": 192,
+      "tc_promedio": 9877.782654003999,
+      "tc_std": 1.8237449395136655e-12,
+      "configuraciones": [
+        {
+          "K": 9.0,
+          "Lambda": 1.6,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9.0,
+          "Lambda": 1.7,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9.0,
+          "Lambda": 1.8,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9.0,
+          "Lambda": 1.9,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9.0,
+          "Lambda": 2.0,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9.0,
+          "Lambda": 2.1,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11.0,
+          "Lambda": 1.6,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11.0,
+          "Lambda": 1.7,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11.0,
+          "Lambda": 1.8,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11.0,
+          "Lambda": 1.9,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11.0,
+          "Lambda": 2.0,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11.0,
+          "Lambda": 2.1,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13.0,
+          "Lambda": 1.6,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13.0,
+          "Lambda": 1.7,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13.0,
+          "Lambda": 1.8,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13.0,
+          "Lambda": 1.9,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13.0,
+          "Lambda": 2.0,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13.0,
+          "Lambda": 2.1,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15.0,
+          "Lambda": 1.6,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15.0,
+          "Lambda": 1.7,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15.0,
+          "Lambda": 1.8,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15.0,
+          "Lambda": 1.9,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15.0,
+          "Lambda": 2.0,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15.0,
+          "Lambda": 2.1,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9.0,
+          "Lambda": 1.6,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9.0,
+          "Lambda": 1.7,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9.0,
+          "Lambda": 1.8,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9.0,
+          "Lambda": 1.9,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9.0,
+          "Lambda": 2.0,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9.0,
+          "Lambda": 2.1,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11.0,
+          "Lambda": 1.6,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11.0,
+          "Lambda": 1.7,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11.0,
+          "Lambda": 1.8,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11.0,
+          "Lambda": 1.9,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11.0,
+          "Lambda": 2.0,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11.0,
+          "Lambda": 2.1,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13.0,
+          "Lambda": 1.6,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13.0,
+          "Lambda": 1.7,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13.0,
+          "Lambda": 1.8,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13.0,
+          "Lambda": 1.9,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13.0,
+          "Lambda": 2.0,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13.0,
+          "Lambda": 2.1,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15.0,
+          "Lambda": 1.6,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15.0,
+          "Lambda": 1.7,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15.0,
+          "Lambda": 1.8,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15.0,
+          "Lambda": 1.9,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15.0,
+          "Lambda": 2.0,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15.0,
+          "Lambda": 2.1,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9.0,
+          "Lambda": 1.6,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9.0,
+          "Lambda": 1.7,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9.0,
+          "Lambda": 1.8,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9.0,
+          "Lambda": 1.9,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9.0,
+          "Lambda": 2.0,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9.0,
+          "Lambda": 2.1,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11.0,
+          "Lambda": 1.6,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11.0,
+          "Lambda": 1.7,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11.0,
+          "Lambda": 1.8,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11.0,
+          "Lambda": 1.9,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11.0,
+          "Lambda": 2.0,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11.0,
+          "Lambda": 2.1,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13.0,
+          "Lambda": 1.6,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13.0,
+          "Lambda": 1.7,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13.0,
+          "Lambda": 1.8,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13.0,
+          "Lambda": 1.9,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13.0,
+          "Lambda": 2.0,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13.0,
+          "Lambda": 2.1,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15.0,
+          "Lambda": 1.6,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15.0,
+          "Lambda": 1.7,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15.0,
+          "Lambda": 1.8,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15.0,
+          "Lambda": 1.9,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15.0,
+          "Lambda": 2.0,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15.0,
+          "Lambda": 2.1,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9.0,
+          "Lambda": 1.6,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9.0,
+          "Lambda": 1.7,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9.0,
+          "Lambda": 1.8,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9.0,
+          "Lambda": 1.9,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9.0,
+          "Lambda": 2.0,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9.0,
+          "Lambda": 2.1,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11.0,
+          "Lambda": 1.6,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11.0,
+          "Lambda": 1.7,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11.0,
+          "Lambda": 1.8,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11.0,
+          "Lambda": 1.9,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11.0,
+          "Lambda": 2.0,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11.0,
+          "Lambda": 2.1,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13.0,
+          "Lambda": 1.6,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13.0,
+          "Lambda": 1.7,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13.0,
+          "Lambda": 1.8,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13.0,
+          "Lambda": 1.9,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13.0,
+          "Lambda": 2.0,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13.0,
+          "Lambda": 2.1,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15.0,
+          "Lambda": 1.6,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15.0,
+          "Lambda": 1.7,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15.0,
+          "Lambda": 1.8,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15.0,
+          "Lambda": 1.9,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15.0,
+          "Lambda": 2.0,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15.0,
+          "Lambda": 2.1,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9.0,
+          "Lambda": 1.6,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9.0,
+          "Lambda": 1.7,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9.0,
+          "Lambda": 1.8,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9.0,
+          "Lambda": 1.9,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9.0,
+          "Lambda": 2.0,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9.0,
+          "Lambda": 2.1,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11.0,
+          "Lambda": 1.6,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11.0,
+          "Lambda": 1.7,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11.0,
+          "Lambda": 1.8,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11.0,
+          "Lambda": 1.9,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11.0,
+          "Lambda": 2.0,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11.0,
+          "Lambda": 2.1,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13.0,
+          "Lambda": 1.6,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13.0,
+          "Lambda": 1.7,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13.0,
+          "Lambda": 1.8,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13.0,
+          "Lambda": 1.9,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13.0,
+          "Lambda": 2.0,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13.0,
+          "Lambda": 2.1,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15.0,
+          "Lambda": 1.6,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15.0,
+          "Lambda": 1.7,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15.0,
+          "Lambda": 1.8,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15.0,
+          "Lambda": 1.9,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15.0,
+          "Lambda": 2.0,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15.0,
+          "Lambda": 2.1,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9.0,
+          "Lambda": 1.6,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9.0,
+          "Lambda": 1.7,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9.0,
+          "Lambda": 1.8,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9.0,
+          "Lambda": 1.9,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9.0,
+          "Lambda": 2.0,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9.0,
+          "Lambda": 2.1,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11.0,
+          "Lambda": 1.6,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11.0,
+          "Lambda": 1.7,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11.0,
+          "Lambda": 1.8,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11.0,
+          "Lambda": 1.9,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11.0,
+          "Lambda": 2.0,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11.0,
+          "Lambda": 2.1,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13.0,
+          "Lambda": 1.6,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13.0,
+          "Lambda": 1.7,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13.0,
+          "Lambda": 1.8,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13.0,
+          "Lambda": 1.9,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13.0,
+          "Lambda": 2.0,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13.0,
+          "Lambda": 2.1,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15.0,
+          "Lambda": 1.6,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15.0,
+          "Lambda": 1.7,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15.0,
+          "Lambda": 1.8,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15.0,
+          "Lambda": 1.9,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15.0,
+          "Lambda": 2.0,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15.0,
+          "Lambda": 2.1,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9.0,
+          "Lambda": 1.6,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9.0,
+          "Lambda": 1.7,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9.0,
+          "Lambda": 1.8,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9.0,
+          "Lambda": 1.9,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9.0,
+          "Lambda": 2.0,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9.0,
+          "Lambda": 2.1,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11.0,
+          "Lambda": 1.6,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11.0,
+          "Lambda": 1.7,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11.0,
+          "Lambda": 1.8,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11.0,
+          "Lambda": 1.9,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11.0,
+          "Lambda": 2.0,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11.0,
+          "Lambda": 2.1,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13.0,
+          "Lambda": 1.6,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13.0,
+          "Lambda": 1.7,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13.0,
+          "Lambda": 1.8,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13.0,
+          "Lambda": 1.9,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13.0,
+          "Lambda": 2.0,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13.0,
+          "Lambda": 2.1,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15.0,
+          "Lambda": 1.6,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15.0,
+          "Lambda": 1.7,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15.0,
+          "Lambda": 1.8,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15.0,
+          "Lambda": 1.9,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15.0,
+          "Lambda": 2.0,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15.0,
+          "Lambda": 2.1,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9.0,
+          "Lambda": 1.6,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9.0,
+          "Lambda": 1.7,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9.0,
+          "Lambda": 1.8,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9.0,
+          "Lambda": 1.9,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9.0,
+          "Lambda": 2.0,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 9.0,
+          "Lambda": 2.1,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11.0,
+          "Lambda": 1.6,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11.0,
+          "Lambda": 1.7,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11.0,
+          "Lambda": 1.8,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11.0,
+          "Lambda": 1.9,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11.0,
+          "Lambda": 2.0,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 11.0,
+          "Lambda": 2.1,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13.0,
+          "Lambda": 1.6,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13.0,
+          "Lambda": 1.7,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13.0,
+          "Lambda": 1.8,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13.0,
+          "Lambda": 1.9,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13.0,
+          "Lambda": 2.0,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 13.0,
+          "Lambda": 2.1,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15.0,
+          "Lambda": 1.6,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15.0,
+          "Lambda": 1.7,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15.0,
+          "Lambda": 1.8,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15.0,
+          "Lambda": 1.9,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15.0,
+          "Lambda": 2.0,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        },
+        {
+          "K": 15.0,
+          "Lambda": 2.1,
+          "Tc_estimado": 9877.782654004,
+          "metodo_recomendado": "hibrido",
+          "diferencia_tc_ref": 0.0,
+          "factor_tc_ref": 1.0
+        }
+      ]
+    }
+  ],
+  "validacion": {
+    "total_archivos_procesados": 3,
+    "configuraciones_clasificadas": 381,
+    "criterios_aplicados_correctamente": true
+  }
+}

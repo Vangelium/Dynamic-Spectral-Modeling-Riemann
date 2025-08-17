@@ -1,0 +1,24 @@
+{
+  "timestamp": "20250817_025519",
+  "module": "spec_plus_conservative",
+  "objective": "Conservative Spec+ evaluation preserving k≈1.0",
+  "data_source": "psi_ref_corrected_20250817_004936.csv",
+  "baseline_k_factor": 1.000009,
+  "optimization_pipeline": {
+    "approach": "Conservative (scale-preserving)",
+    "windowing": "Light Kaiser (β=6.0, normalized)",
+    "smoothing": "Minimal Gaussian (σ=0.5)",
+    "k_factor_method": "Robust median (no filtering)",
+    "slope_correction": "Minimal (only if slope > -0.4)",
+    "outlier_filtering": "Light (P97.5 threshold only)"
+  },
+  "files_generated": [
+    "spec_plus_conservative_20250817_025519_report.json",
+    "spec_plus_conservative_20250817_025519_details.csv"
+  ],
+  "execution_time": 0.008492231369018555,
+  "md5_checksums": {
+    "spec_plus_conservative_20250817_025519_report.json": "4ef24cee9c17bb4ae1189845d68ac3c1",
+    "spec_plus_conservative_20250817_025519_details.csv": "7f97ac2b408c6faf48c6c3857fbcec7a"
+  }
+}

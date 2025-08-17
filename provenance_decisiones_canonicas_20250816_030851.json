@@ -1,0 +1,12 @@
+{
+  "timestamp_utc": "2025-08-16T03:08:51Z",
+  "operation": "consolidar_decisiones_canonicas",
+  "tc_ref_usado": 9877.782654004,
+  "archivos_procesados": 3,
+  "configuraciones_clasificadas": 381,
+  "outputs": {
+    "resumen_decisiones_canonicas_20250816_030851.json": "329f79c82e17d886ee0e7a040fcd244c",
+    "parametros_kernel_fejer_20250816_030851.json": "37dc3012348898fab008212d29059a05"
+  },
+  "config_source_md5": "218e32f4cee6f914ca21c5b375f2a63a"
+}

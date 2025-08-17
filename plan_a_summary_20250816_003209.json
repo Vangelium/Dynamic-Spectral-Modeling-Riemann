@@ -1,0 +1,77 @@
+{
+  "timestamp": "20250816_003209",
+  "plan": "A - Corrección Rápida",
+  "factor_k": {
+    "value": 0.8799040892066872,
+    "method": "robust_median_by_segments",
+    "stability": {
+      "estable": false,
+      "variacion_pct": 2.064261401765105,
+      "criterio_pct": 0.5
+    }
+  },
+  "sesgo_bajo_x": {
+    "enabled": true,
+    "b": 617.5321919779999,
+    "alpha": 0.8,
+    "x_threshold": 1000,
+    "banda_usada": [
+      217.62764603412217,
+      988.862027427828
+    ],
+    "n_points": 40,
+    "metricas": {
+      "p95_before_pct": 12.467502659354897,
+      "p95_after_pct": 15.386307657300982,
+      "mejora_factor": 0.8102985418622461,
+      "mejora_suficiente": false,
+      "criterio_minimo": 2.0
+    },
+    "ajuste": {
+      "mse": 136.89668263707486,
+      "alpha_range": [
+        0.8,
+        1.2
+      ],
+      "alpha_optimal": 0.8
+    }
+  },
+  "evaluacion_final": {
+    "spec_plus_pass": false,
+    "tests_passed": "1/4",
+    "criterios": {
+      "median_rel_pass": false,
+      "p95_rel_pass": false,
+      "signo_pass": true,
+      "slope_pass": false
+    },
+    "metricas": {
+      "median_rel_pct": 13.648750174996561,
+      "p95_rel_pct": 19.393098553941808,
+      "signo_medio": 0.0,
+      "slope": -0.15832249973216528,
+      "r_squared": 0.904834716013507
+    },
+    "umbrales": {
+      "median_rel_max": 0.1,
+      "p95_rel_max": 0.3,
+      "signo_max": 0.1,
+      "slope_max": -0.5
+    },
+    "n_points": 988
+  },
+  "archivos_generados": {
+    "k_estimate": "k_estimate_20250816_003209.json",
+    "psi_spec_k": "psi_spec_k_20250816_003209.csv",
+    "compare_final": "compare_psi_table_plan_a_20250816_003209.csv",
+    "psi_spec_kbx": "psi_spec_kbx_20250816_003209.csv",
+    "lowx_bias_fit": "lowx_bias_fit_20250816_003209.json"
+  },
+  "provenance": {
+    "input_compare": "compare_psi_table_final_k_corrected_20250816_002510.csv",
+    "input_operativo": "psi_fejer_operativo.csv",
+    "md5_compare": "99b1119531f879b34913bf5e6f52c739",
+    "md5_operativo": "cf6244a4436521b29cea7c2e285ec316",
+    "md5_psi_spec_kbx": "9618e2f50cd6b8b550f4be91f49fc9a6"
+  }
+}

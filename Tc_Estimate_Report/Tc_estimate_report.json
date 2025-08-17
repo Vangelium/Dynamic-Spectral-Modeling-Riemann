@@ -1,0 +1,27 @@
+{
+  "Tc_estimates": {
+    "median": 9877.782654004,
+    "mean": 9877.782654003999,
+    "std": 1.823820725212113e-12,
+    "samples": 189
+  },
+  "consistency_checks": {
+    "calibracion_fina": {
+      "n_first_fail_unique": [
+        10001
+      ],
+      "ceros_certificados_unique": [
+        10000
+      ]
+    },
+    "sweep_results": {
+      "n_c_unique": [
+        10000
+      ],
+      "n_first_fail_unique": [
+        10001
+      ]
+    }
+  },
+  "timestamp": "2025-08-16 02:59:43"
+}

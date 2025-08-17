@@ -1,0 +1,21 @@
+{
+  "timestamp": "20250817_074949",
+  "method": "hybrid_best_of_both_final",
+  "input_data": "extreme_techniques_optimized_4_of_5_criteria",
+  "processing_steps": [
+    "load_extreme_optimized_data_4_of_5_criteria",
+    "minimal_smoothing_sigma_0.05_blend_0.05",
+    "ultra_conservative_slope_correction_p99_only",
+    "iterative_optimization_max_3_iterations",
+    "preservation_check_degradation_threshold_1.5x"
+  ],
+  "output_files": {
+    "file": "spec_plus_hybrid_final_20250817_074949_data.csv",
+    "md5": "0676fd3e",
+    "size_bytes": 96
+  },
+  "report_files": {
+    "file": "spec_plus_hybrid_final_20250817_074949_report.json",
+    "md5": "441457aa"
+  }
+}

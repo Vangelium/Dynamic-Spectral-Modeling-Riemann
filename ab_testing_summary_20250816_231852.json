@@ -1,0 +1,89 @@
+{
+  "timestamp": "20250816_231852",
+  "method": "ab_testing_pipeline",
+  "baseline_file": "psi_theoretically_correct_20250816_010408.csv",
+  "approaches_analyzed": 1,
+  "total_samples": 988,
+  "bands_analyzed": 5,
+  "results_by_approach": {
+    "adaptive_bw": {
+      "name": "H\u00edbrido + BW Adaptativo",
+      "description": "H\u00edbrido + bandwidth adaptativo \u03b2=0.45",
+      "k_factor": 0.87616018278479,
+      "k_stats": {
+        "k_factor": 0.87616018278479,
+        "median_error": 0.0016775984403290946,
+        "p95_error": 0.0690186194609537,
+        "mean_sign": -0.12854251012145748,
+        "r_squared": 0.9999882415580257,
+        "n_samples": 988,
+        "n_robust_samples": 829
+      },
+      "global_metrics": {
+        "median_abs": 0.0016775984403290946,
+        "p95_abs": 0.0690186194609537,
+        "mean_sign": -0.12854251012145748,
+        "std_error": 0.02725404085608401
+      },
+      "band_metrics": {
+        "200-400": {
+          "n_samples": 10,
+          "median_abs": 0.08841967865992675,
+          "p95_abs": 0.10420170004681058,
+          "mean_sign": 1.0,
+          "std_error": 0.00809075532724071,
+          "max_abs": 0.10422974473327651,
+          "q75_abs": 0.093043313551116
+        },
+        "400-800": {
+          "n_samples": 20,
+          "median_abs": 0.14015342094128874,
+          "p95_abs": 0.17735553485831304,
+          "mean_sign": -0.4,
+          "std_error": 0.1045724338971065,
+          "max_abs": 0.1916953474767035,
+          "q75_abs": 0.16294352070038504
+        },
+        "800-1600": {
+          "n_samples": 40,
+          "median_abs": 0.07425823424913718,
+          "p95_abs": 0.1111438245712459,
+          "mean_sign": -1.0,
+          "std_error": 0.02027689101299426,
+          "max_abs": 0.1169538870311436,
+          "q75_abs": 0.09455923777010598
+        },
+        "1600-3200": {
+          "n_samples": 81,
+          "median_abs": 0.027687056139258485,
+          "p95_abs": 0.04915492441570562,
+          "mean_sign": -1.0,
+          "std_error": 0.009778158525646103,
+          "max_abs": 0.052588656831981204,
+          "q75_abs": 0.035771759124815665
+        },
+        "3200+": {
+          "n_samples": 837,
+          "median_abs": 0.0012064176445418934,
+          "p95_abs": 0.012233306047522133,
+          "mean_sign": -0.009557945041816009,
+          "std_error": 0.004193501366386339,
+          "max_abs": 0.01677614992540511,
+          "q75_abs": 0.0037120277249086684
+        }
+      },
+      "spec_criteria": {
+        "median_ok": false,
+        "p95_ok": false,
+        "bias_ok": false,
+        "k_ok": false
+      },
+      "spec_score": 0
+    }
+  },
+  "statistical_tests": {},
+  "ranking": [
+    [
+      "adaptive_bw",
+      "H\u00edbrido + BW Adaptativo",
+      

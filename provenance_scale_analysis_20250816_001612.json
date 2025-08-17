@@ -1,0 +1,32 @@
+{
+  "timestamp": "20250816_001612",
+  "analysis_type": "rigorous_scale_analysis_psi",
+  "input_files_md5": {
+    "compare_psi_table_20250816_000240.csv": "829846573de6bb0cdd22a1706375706c",
+    "psi_fejer_operativo.csv": "cf6244a4436521b29cea7c2e285ec316"
+  },
+  "output_files_md5": {
+    "psi_fejer_operativo_scaled_20250816_001612.csv": "0480969926d7b33dd8d10091a44d8e15",
+    "compare_psi_table_scaled_20250816_001612.csv": "b9ffbd0e5901636ed95d1e32b1dc0d30",
+    "compare_psi_summary_scaled_20250816_001612.json": "486f0b5d9d978f76945a0bf7b143bc63",
+    "psi_comparison_scaled_20250816_001612.png": "7dea8afbcde9e5e994413569eb889d96"
+  },
+  "parameters": {
+    "cutoff_x": 200,
+    "iqr_multiplier": 1.5,
+    "n_consistency_bands": 5,
+    "go_criteria": {
+      "median_rel_threshold": 0.002,
+      "p95_rel_threshold": 0.006,
+      "slope_threshold": -0.3,
+      "bias_threshold": 0.15
+    }
+  },
+  "results_summary": {
+    "scale_factor_k": 0.8803925929099281,
+    "scale_method": "median_robust",
+    "median_rel_error_percent": 11.960740698258753,
+    "p95_rel_error_percent": 13.103393575242638,
+    "go_decision": "NO-GO"
+  }
+}

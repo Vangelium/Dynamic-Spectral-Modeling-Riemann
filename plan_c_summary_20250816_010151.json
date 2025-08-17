@@ -1,0 +1,59 @@
+{
+  "timestamp": "20250816_010151",
+  "plan": "C - Consistencia Aritmética",
+  "auditoria_definicion": {
+    "funcion_lambda": {
+      "descripcion": "Función Λ(n) de von Mangoldt",
+      "definicion_correcta": "Λ(n) = log(p) si n = p^k (p primo), 0 en otro caso",
+      "incluye_potencias_primos": true,
+      "verificado": true
+    },
+    "normalizacion_kernel": {
+      "descripcion": "Normalización del kernel de Fejér",
+      "formula_teorica": "∫_{-∞}^{∞} K(t) dt = 1",
+      "implementacion_actual": "Kernel sin normalización explícita",
+      "problema_identificado": "Falta normalización en dominio efectivo",
+      "verificado": false
+    },
+    "terminos_constantes": {
+      "descripcion": "Términos constantes en la fórmula explícita",
+      "termino_log_2pi": {
+        "teorico": "-log(2π)",
+        "incluido": false,
+        "impacto": "Factor multiplicativo ~0.159"
+      },
+      "factor_2": {
+        "teorico": "Factor 2 en suma sobre ceros",
+        "incluido": false,
+        "impacto": "Factor multiplicativo 2"
+      },
+      "verificado": false
+    },
+    "suma_sobre_ceros": {
+      "descripcion": "Suma sobre ceros no triviales de ζ(s)",
+      "formula_teorica": "∑_{ρ} x^ρ/ρ donde ρ = 1/2 + iγ",
+      "implementacion_actual": "∑_{γ} cos(γ log x) * K(γ)",
+      "problema_identificado": "Falta factor 1/ρ y parte real",
+      "verificado": false
+    },
+    "convergencia_serie": {
+      "descripcion": "Convergencia de la serie espectral",
+      "criterio_teorico": "Convergencia condicional para x > 1",
+      "implementacion_actual": "Truncamiento por bandwidth",
+      "verificado": true
+    },
+    "impacto_estimado": {
+      "factor_correccion_total": 0.3183098861837907,
+      "factor_log_2pi": 0.15915494309189535,
+      "factor_2": 2.0,
+      "mejora_k_esperada": "k debería acercarse a 1 ± 0.5% (actual: ~0.88)"
+    }
+  },
+  "comparacion_implementaciones": {
+    "implementacion_anterior": {
+      "metricas": {
+        "median_rel_pct": 99.99865758883462,
+        "p95_rel_pct": 100.05157085929288
+      },
+      "k_empirico": 2841.717555840666,
+      "psi_values": 

@@ -1,0 +1,144 @@
+{
+  "timestamp": "20250817_012759",
+  "configuracion": {
+    "Tc_canonico": 9877.782654004,
+    "referencia_corregida": "psi_ref_corrected_20250817_004936.csv",
+    "n_puntos": 988,
+    "n_zeros": 2001052
+  },
+  "implementaciones": [
+    {
+      "nombre": "Fejér Puro",
+      "k_empirico": 0.9998937193044473,
+      "mediana_pct": 0.09421605312007361,
+      "p95_pct": 0.33784057223073755,
+      "sesgo": 2.7545735278216542e-05,
+      "pendiente": -0.41709028816168303,
+      "criterios": {
+        "mediana_ok": true,
+        "p95_ok": false,
+        "k_ok": true,
+        "sesgo_ok": true,
+        "pendiente_ok": false
+      },
+      "spec_plus_count": 3,
+      "spec_plus_pass": false,
+      "n_puntos": 988
+    },
+    {
+      "nombre": "Híbrido Low-X",
+      "k_empirico": 0.9998937193044473,
+      "mediana_pct": 0.09421605312007361,
+      "p95_pct": 0.33784057223073755,
+      "sesgo": 2.7545735278216542e-05,
+      "pendiente": -0.41709028816168303,
+      "criterios": {
+        "mediana_ok": true,
+        "p95_ok": false,
+        "k_ok": true,
+        "sesgo_ok": true,
+        "pendiente_ok": false
+      },
+      "spec_plus_count": 3,
+      "spec_plus_pass": false,
+      "n_puntos": 988
+    },
+    {
+      "nombre": "Híbrido+BW Adaptativo",
+      "k_empirico": 0.9998976044480175,
+      "mediana_pct": 0.09455554078148565,
+      "p95_pct": 0.3366440608338145,
+      "sesgo": 2.758904350433834e-05,
+      "pendiente": -0.42175757816792186,
+      "criterios": {
+        "mediana_ok": true,
+        "p95_ok": false,
+        "k_ok": true,
+        "sesgo_ok": true,
+        "pendiente_ok": false
+      },
+      "spec_plus_count": 3,
+      "spec_plus_pass": false,
+      "n_puntos": 988
+    }
+  ],
+  "analisis_bandas": [
+    {
+      "implementacion": "Fejér Puro",
+      "banda": "High-X",
+      "x_min": 100,
+      "x_max": 1000,
+      "k_banda": 1.000860577167824,
+      "mediana_banda": 0.3580444642638705,
+      "p95_banda": 0.8270334361676888,
+      "n_puntos_banda": 40
+    },
+    {
+      "implementacion": "Híbrido Low-X",
+      "banda": "High-X",
+      "x_min": 100,
+      "x_max": 1000,
+      "k_banda": 1.000860577167824,
+      "mediana_banda": 0.3580444642638705,
+      "p95_banda": 0.8270334361676888,
+      "n_puntos_banda": 40
+    },
+    {
+      "implementacion": "Híbrido+BW Adaptativo",
+      "banda": "High-X",
+      "x_min": 100,
+      "x_max": 1000,
+      "k_banda": 1.0008589033576478,
+      "mediana_banda": 0.35792587891531863,
+      "p95_banda": 0.8271091357176804,
+      "n_puntos_banda": 40
+    },
+    {
+      "implementacion": "Fejér Puro",
+      "banda": "Ultra-X",
+      "x_min": 1000,
+      "x_max": 19735.79006745945,
+      "k_banda": 0.9998716229196246,
+      "mediana_banda": 0.09289687523300252,
+      "p95_banda": 0.27656790343393073,
+      "n_puntos_banda": 947
+    },
+    {
+      "implementacion": "Híbrido Low-X",
+      "banda": "Ultra-X",
+      "x_min": 1000,
+      "x_max": 19735.79006745945,
+      "k_banda": 0.9998716229196246,
+      "mediana_banda": 0.09289687523300252,
+      "p95_banda": 0.27656790343393073,
+      "n_puntos_banda": 947
+    },
+    {
+      "implementacion": "Híbrido+BW Adaptativo",
+      "banda": "Ultra-X",
+      "x_min": 1000,
+      "x_max": 19735.79006745945,
+      "k_banda": 0.9998700160035275,
+      "mediana_banda": 0.0929674263843478,
+      "p95_banda": 0.27550162517548743,
+      "n_puntos_banda": 947
+    }
+  ],
+  "mejor_implementacion": {
+    "nombre": "Fejér Puro",
+    "spec_plus_count": 3,
+    "k_empirico": 0.9998937193044473,
+    "mediana_pct": 0.09421605312007361,
+    "p95_pct": 0.33784057223073755
+  },
+  "conclusiones": {
+    "linea_base_corregida": true,
+    "k_factor_resuelto": true,
+    "spec_plus_alcanzado": false,
+    "mejor_enfoque": "Fejér Puro"
+  },
+  "archivos_generados": {
+    "grafico": "pipeline_ab_testing_20250817_012759.png",
+    "resumen": "pipeline_ab_summary_20250817_012759.json"
+  }
+}

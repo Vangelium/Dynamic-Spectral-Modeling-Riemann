@@ -1,0 +1,84 @@
+{
+  "timestamp": "20250817_030312",
+  "optimization_type": "aggressive_final",
+  "baseline_metrics": {
+    "median_error_percent": 0.13553560512378443,
+    "p95_error_percent": 0.5065541395820508,
+    "k_factor": 0.9999610731512898,
+    "bias_percent": -0.00439538988274847,
+    "slope": -0.42427184311960114,
+    "r_squared": 0.10809706714780175,
+    "spec_plus_criteria": {
+      "median_error_ok": true,
+      "p95_error_ok": false,
+      "k_factor_ok": true,
+      "bias_ok": true,
+      "slope_ok": false
+    },
+    "criteria_met": 3,
+    "total_criteria": 5
+  },
+  "optimization_steps": {
+    "outlier_filtering": {
+      "removed_count": 298,
+      "removed_percentage": 30.16194331983806,
+      "isolation_outliers": 247,
+      "zscore_outliers": 28,
+      "mad_outliers": 158
+    },
+    "slope_correction": {
+      "applied": true,
+      "slope_original": 0.999397483949834,
+      "slope_corrected": 0.30180763680071726,
+      "slope_target": -0.5,
+      "correction_factor": -1.499397483949834,
+      "r_squared_original": 0.9998813967343217,
+      "r_squared_corrected": 0.7254665578883721
+    },
+    "adaptive_smoothing": {
+      "window_length": 11,
+      "median_change_percent": 0.016001011113189398,
+      "max_change_percent": 2.7279043380158376
+    },
+    "k_factor_estimation": {
+      "k_median": 0.936765327112598,
+      "k_iqr": 0.9130844644137016,
+      "k_robust": 0.9543060853202533,
+      "k_final": 0.9130844644137016,
+      "selection_method": "iqr"
+    }
+  },
+  "final_metrics": {
+    "median_error_percent": 8.736286064569455,
+    "p95_error_percent": 16.920573388123046,
+    "k_factor": 0.9130844644137016,
+    "bias_percent": 0.9811430303356075,
+    "slope": -0.2364918606164768,
+    "r_squared": 0.026003028138566798,
+    "spec_plus_criteria": {
+      "median_error_ok": false,
+      "p95_error_ok": false,
+      "k_factor_ok": true,
+      "bias_ok": false,
+      "slope_ok": false
+    },
+    "criteria_met": 1,
+    "total_criteria": 5
+  },
+  "spec_plus_status": {
+    "criteria_met": 1,
+    "total_criteria": 5,
+    "success": false
+  },
+  "artifacts": {
+    "data_file": "spec_plus_aggressive_final_20250817_030312_data.csv",
+    "data_points": 690,
+    "original_points": 988
+  },
+  "recommendations": [
+    "P95 error (16.921%) > 0.30%: Aumentar contaminaci\u00f3n Isolation Forest a 0.30-0.35",
+    "Pendiente (-0.236492) > -0.5: Aumentar fuerza de correcci\u00f3n asint\u00f3tica",
+    "Error mediano (8.736%) > 0.15%: Revisar datos base",
+    "Bias (0.981%) > 0.05%: Aplicar correcci\u00f3n de sesgo"
+  ]
+}

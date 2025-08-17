@@ -1,0 +1,63 @@
+{
+  "timestamp": "20250817_021239",
+  "module": "inverse_spectral_riemann_zeros",
+  "objective": "Estimación espectral inversa: ψ(x) → {γ}",
+  "input_files": {
+    "psi_data": {
+      "pattern": "psi_ref_corrected_*.csv",
+      "md5": "78c9a23b52e7eb70db23ff10befa2ffc"
+    },
+    "zeros_reference": {
+      "file": "data/zeros_ref.csv",
+      "md5": "d0712470cc3fba922f0890061a7272b2"
+    },
+    "config": {
+      "file": "config_operativa.json",
+      "md5": "202e69dce4487d9f5b17050b34544711"
+    }
+  },
+  "parameters": {
+    "x_range": [
+      100,
+      50000
+    ],
+    "M_samples": 15000,
+    "topk_peaks": 15,
+    "esprit_rank": 15,
+    "window": "fejer"
+  },
+  "results_summary": {
+    "methods_executed": [
+      "fft_peaks",
+      "esprit"
+    ],
+    "best_method": "fft_peaks",
+    "gamma_estimates_count": {
+      "fft_peaks": 15,
+      "esprit": 7
+    }
+  },
+  "performance_metrics": {
+    "fft_peaks": {
+      "mean_abs_error": 3.5517370252248166,
+      "median_abs_error": 2.966373930869043,
+      "max_abs_error": 8.48014601034982,
+      "std_abs_error": 2.724879296807678,
+      "mean_rel_error_pct": 10.477240994332353,
+      "median_rel_error_pct": 6.851968307269667
+    },
+    "esprit": {
+      "mean_abs_error": 3.8726698274495033,
+      "median_abs_error": 3.5640749793494493,
+      "max_abs_error": 8.638996683894177,
+      "std_abs_error": 2.600263223668676,
+      "mean_rel_error_pct": 11.75545644585506,
+      "median_rel_error_pct": 9.220810940467562
+    }
+  },
+  "output_files": {
+    "evaluation_json": "inverse_spectral_20250817_021153_evaluation.json",
+    "diagnostics_plot": "inverse_spectral_20250817_021153_diagnostics.png",
+    "provenance": "inverse_spectral_20250817_021153_provenance.json"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "dc_gain_analysis": {
+    "theoretical_dc_gain": 9877.782654004,
+    "effective_dc_gain": 9678.017758851052,
+    "correction_factor": 1.0206410961552796,
+    "integration_domain": [
+      -49388.91327002,
+      49388.91327002
+    ],
+    "relative_error": 0.02022365769224256
+  },
+  "symmetry_factor_check": {
+    "positive_zeros_count": 2001052,
+    "total_zeros_expected": 4002104,
+    "symmetry_factor_applied": true,
+    "correction_needed": false
+  },
+  "constant_terms_verification": {
+    "log_2pi_value": 1.8378770664093453,
+    "log_2pi_present": true,
+    "factor_2_present": true,
+    "kernel_normalization": 1.0206410961552796
+  },
+  "effective_domain_integration": {
+    "range_9877.8": {
+      "integral_value": 8917.892664069363,
+      "coverage_fraction": 0.9028233335802806,
+      "range_in_Tc": 1.0
+    },
+    "range_19755.6": {
+      "integral_value": 9383.294332709549,
+      "coverage_fraction": 0.9499393397673102,
+      "range_in_Tc": 2.0
+    },
+    "range_29633.3": {
+      "integral_value": 9545.992231446955,
+      "coverage_fraction": 0.9664104349954944,
+      "range_in_Tc": 3.0
+    },
+    "range_49388.9": {
+      "integral_value": 9678.017758851052,
+      "coverage_fraction": 0.9797763423077575,
+      "range_in_Tc": 5.0
+    },
+    "range_98777.8": {
+      "integral_value": 9777.75034058575,
+      "coverage_fraction": 0.989872999141391,
+      "range_in_Tc": 10.0
+    }
+  },
+  "recommended_domain": {
+    "optimal_range_in_Tc": 5.0,
+    "dc_correction_factor": 1.0206410961552796
+  }
+}

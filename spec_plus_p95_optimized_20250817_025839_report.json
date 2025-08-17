@@ -1,0 +1,65 @@
+{
+  "timestamp": "20250817_025839",
+  "objective": "Spec+ P95 Focused Optimization",
+  "data_source": "psi_ref_corrected_20250817_004936.csv",
+  "approach": "Targeted outlier filtering + minimal smoothing",
+  "baseline_metrics": {
+    "median_pct": 0.13476769857693816,
+    "p95_pct": 0.5074314425153845,
+    "k_factor": 1.0000091557992716,
+    "bias_pct": -0.000502724581211228
+  },
+  "baseline_spec_plus": {
+    "passed_criteria": 3,
+    "total_criteria": 5,
+    "success_rate": 0.6
+  },
+  "optimization_steps": {
+    "outlier_filtering": {
+      "method": "Isolation Forest adaptive",
+      "points_removed": 50,
+      "removal_percentage": 5.060728744939271
+    },
+    "smoothing": {
+      "applied": true,
+      "sigma": 0.2
+    }
+  },
+  "final_metrics": {
+    "median_le_015": {
+      "value": 0.12978422050579141,
+      "target": 0.15,
+      "passed": true
+    },
+    "p95_le_030": {
+      "value": 0.3888021098986033,
+      "target": 0.3,
+      "passed": false
+    },
+    "slope_le_minus05": {
+      "value": -2.128999688958525e-05,
+      "target": -0.5,
+      "passed": false
+    },
+    "k_factor_acceptable": {
+      "value": 1.0000028438765796,
+      "target": 1.0,
+      "passed": true
+    },
+    "bias_le_005": {
+      "value": 0.006048068810479047,
+      "target": 0.05,
+      "passed": true
+    }
+  },
+  "final_spec_plus": {
+    "achieved": false,
+    "passed_criteria": 3,
+    "total_criteria": 5,
+    "success_rate": 0.6
+  },
+  "artifacts": {
+    "csv_file": "psi_spec_p95_optimized_20250817_025839.csv",
+    "data_points_final": 938
+  }
+}

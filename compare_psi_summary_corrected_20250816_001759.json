@@ -1,0 +1,52 @@
+{
+  "timestamp": "20250816_001759",
+  "analysis_type": "corrected_scale_analysis",
+  "input_files": {
+    "comparison_base": "compare_psi_table_20250816_000240.csv",
+    "operational_data": "psi_fejer_operativo.csv"
+  },
+  "scale_correction": {
+    "k_original_incorrect": 0.8799040892066872,
+    "k_corrected": 1.1364875017499658,
+    "correction_method": "inverse_ratio",
+    "conceptual_verification": {
+      "psi_spec_mean": 9976.708768565735,
+      "psi_ref_mean": 8798.889867886543,
+      "expected_ratio": 1.1338599435114989
+    }
+  },
+  "residual_metrics": {
+    "median_abs": 1152.3944198111867,
+    "median_rel": 0.13648750188871606,
+    "p95_abs": 2035.926317493307,
+    "p95_rel": 0.1939309856851815,
+    "max_abs": 2127.511506355935,
+    "max_rel": 0.34051176824508883,
+    "iqr_rel": 0.020278667591589528,
+    "bias": 1.0,
+    "convergence_slope": -0.15832249961090641,
+    "convergence_r2": 0.9048347159984742,
+    "convergence_p_value": 0.0
+  },
+  "go_evaluation": {
+    "criteria": {
+      "median_rel_threshold": 0.002,
+      "p95_rel_threshold": 0.006,
+      "slope_threshold": -0.3,
+      "bias_threshold": 0.15
+    },
+    "results": {
+      "median_rel_pass": false,
+      "p95_rel_pass": false,
+      "slope_pass": false,
+      "bias_pass": false
+    },
+    "decision": "NO-GO",
+    "passed_tests": 0,
+    "total_tests": 4
+  },
+  "output_files": {
+    "corrected_operational": "psi_fejer_operativo_corrected_20250816_001759.csv",
+    "comparison_table": "compare_psi_table_corrected_20250816_001759.csv"
+  }
+}

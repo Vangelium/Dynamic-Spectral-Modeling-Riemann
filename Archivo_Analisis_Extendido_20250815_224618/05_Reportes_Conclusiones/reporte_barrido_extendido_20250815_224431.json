@@ -1,0 +1,55 @@
+{
+  "timestamp_reporte": "2025-08-15 22:44:31",
+  "titulo": "Análisis del Barrido Extendido - Primera Transición Real",
+  "resumen_ejecutivo": {
+    "primera_transicion_escalon": 25000,
+    "primer_fallo_zero": 10002.0,
+    "limite_practico_certificacion": 10001,
+    "total_escalones_evaluados": 8,
+    "total_configuraciones_probadas": 24,
+    "total_evaluaciones_realizadas": 192
+  },
+  "hallazgos_clave": [
+    "La primera transición real ocurre en 25,000 ceros, no en escalones superiores",
+    "Todas las configuraciones fallan exactamente en el zero n°10,002",
+    "El límite práctico de certificación es 10,001 ceros",
+    "El barrido hasta 2,000,000 ceros confirma que no hay transiciones adicionales",
+    "Todas las configuraciones (K, Λ) muestran el mismo comportamiento de transición"
+  ],
+  "implicaciones_tecnicas": [
+    "La fórmula Riemann-Siegel tiene un límite práctico bien definido",
+    "No se requieren evaluaciones más allá de ~25,000 ceros para detectar transiciones",
+    "El comportamiento es consistente independientemente de los parámetros K y Λ",
+    "Los recursos computacionales pueden optimizarse enfocándose en el rango 10K-25K"
+  ],
+  "archivos_generados": {
+    "resultados_completos": "resultados_barrido_extendido_20250815_223454.csv",
+    "resumen_json": "resumen_barrido_extendido_20250815_223454.json",
+    "visualizacion": "analisis_barrido_extendido_20250815_224430.png",
+    "checkpoints": [
+      "checkpoint_barrido_extendido_10000_20250815_223454.json",
+      "checkpoint_barrido_extendido_25000_20250815_223454.json",
+      "checkpoint_barrido_extendido_50000_20250815_223454.json",
+      "checkpoint_barrido_extendido_100000_20250815_223454.json",
+      "checkpoint_barrido_extendido_250000_20250815_223454.json",
+      "checkpoint_barrido_extendido_500000_20250815_223454.json",
+      "checkpoint_barrido_extendido_1000000_20250815_223454.json",
+      "checkpoint_barrido_extendido_2000000_20250815_223454.json"
+    ]
+  },
+  "estadisticas_computacionales": {
+    "escalones_evaluados": [
+      10000,
+      25000,
+      50000,
+      100000,
+      250000,
+      500000,
+      1000000,
+      2000000
+    ],
+    "tiempo_total_estimado": "~8 minutos",
+    "ceros_maximos_procesados": 2000000,
+    "configuraciones_por_escalon": 24
+  }
+}

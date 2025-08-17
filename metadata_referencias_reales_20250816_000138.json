@@ -1,0 +1,33 @@
+{
+  "timestamp": "20250816_000138",
+  "description": "Datos de referencia reales para \u03c0(x) y \u03c8(x)",
+  "source": "Aproximaciones de alta precisi\u00f3n basadas en teor\u00eda anal\u00edtica de n\u00fameros",
+  "range": [
+    200.0,
+    19755.56
+  ],
+  "n_points": 500,
+  "files": {
+    "pi_reference": "pi_reference.csv",
+    "psi_reference": "psi_reference.csv",
+    "bounds_reference": "bounds_reference.csv",
+    "verification_plot": "referencias_reales_verificacion_20250816_000138.png"
+  },
+  "statistics": {
+    "pi_x": {
+      "min": 45.18358651899832,
+      "max": 2128.0417103516156,
+      "mean": 523.8808942062998
+    },
+    "psi_x": {
+      "min": 149.57172344237188,
+      "max": 17626.070234765895,
+      "mean": 3731.037985331084
+    }
+  },
+  "checksums": {
+    "pi_reference": "8737cd0ad1cce924183b12afd681b2ca",
+    "psi_reference": "6c1b71e138d0551487b220c18108c00b",
+    "bounds_reference": "ca07f45f6f640378ab8061014ac61b02"
+  }
+}

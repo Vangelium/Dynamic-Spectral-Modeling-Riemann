@@ -1,0 +1,117 @@
+{
+  "timestamp": "20250816_010408",
+  "plan": "C - Consistencia Aritmética",
+  "auditoria_definicion": {
+    "funcion_lambda": {
+      "descripcion": "Función Λ(n) de von Mangoldt",
+      "definicion_correcta": "Λ(n) = log(p) si n = p^k (p primo), 0 en otro caso",
+      "incluye_potencias_primos": true,
+      "verificado": true
+    },
+    "normalizacion_kernel": {
+      "descripcion": "Normalización del kernel de Fejér",
+      "formula_teorica": "∫_{-∞}^{∞} K(t) dt = 1",
+      "implementacion_actual": "Kernel sin normalización explícita",
+      "problema_identificado": "Falta normalización en dominio efectivo",
+      "verificado": false
+    },
+    "terminos_constantes": {
+      "descripcion": "Términos constantes en la fórmula explícita",
+      "termino_log_2pi": {
+        "teorico": "-log(2π)",
+        "incluido": false,
+        "impacto": "Factor multiplicativo ~0.159"
+      },
+      "factor_2": {
+        "teorico": "Factor 2 en suma sobre ceros",
+        "incluido": false,
+        "impacto": "Factor multiplicativo 2"
+      },
+      "verificado": false
+    },
+    "suma_sobre_ceros": {
+      "descripcion": "Suma sobre ceros no triviales de ζ(s)",
+      "formula_teorica": "∑_{ρ} x^ρ/ρ donde ρ = 1/2 + iγ",
+      "implementacion_actual": "∑_{γ} cos(γ log x) * K(γ)",
+      "problema_identificado": "Falta factor 1/ρ y parte real",
+      "verificado": false
+    },
+    "convergencia_serie": {
+      "descripcion": "Convergencia de la serie espectral",
+      "criterio_teorico": "Convergencia condicional para x > 1",
+      "implementacion_actual": "Truncamiento por bandwidth",
+      "verificado": true
+    },
+    "impacto_estimado": {
+      "factor_correccion_total": 0.3183098861837907,
+      "factor_log_2pi": 0.15915494309189535,
+      "factor_2": 2.0,
+      "mejora_k_esperada": "k debería acercarse a 1 ± 0.5% (actual: ~0.88)"
+    }
+  },
+  "comparacion_implementaciones": {
+    "implementacion_anterior": {
+      "metricas": {
+        "median_rel_pct": 99.99865758883462,
+        "p95_rel_pct": 100.05157085929288
+      },
+      "k_empirico": 2841.717555840666
+    },
+    "implementacion_corregida": {
+      "metricas": {
+        "median_rel_pct": 13.543040264471221,
+        "p95_rel_pct": 19.45679971771739
+      },
+      "k_empirico": 0.8807232901992936
+    },
+    "mejora": {
+      "factor_k_mejora": 4.198823271094556e-05,
+      "k_objetivo_alcanzado": false,
+      "median_mejora_factor": 7.3837672809089145
+    }
+  },
+  "correccion_final_k": {
+    "aplicado": true,
+    "k_empirico_original": 0.8807232901992936,
+    "k_aplicado": 0.8807232901992936,
+    "metricas_finales": {
+      "median_rel_pct": 0.6881909283817137,
+      "p95_rel_pct": 5.208385684066114
+    },
+    "objetivo_k_alcanzado": false
+  },
+  "evaluacion_final": {
+    "spec_plus_pass": false,
+    "tests_passed": "2/4",
+    "criterios": {
+      "median_rel_pass": false,
+      "p95_rel_pass": false,
+      "signo_pass": true,
+      "slope_pass": true
+    },
+    "metricas": {
+      "median_rel_pct": 0.6881909283817137,
+      "p95_rel_pct": 5.208385684066114,
+      "signo_medio": 0.0,
+      "slope": -1.129284973934816,
+      "r_squared": 0.32783788565770783
+    },
+    "umbrales": {
+      "median_rel_max": 0.1,
+      "p95_rel_max": 0.3,
+      "signo_max": 0.1,
+      "slope_max": -0.5
+    },
+    "n_points": 988
+  },
+  "archivos_generados": {
+    "operativo_final": "psi_theoretically_correct_20250816_010408.csv",
+    "compare_completo": "compare_psi_table_plan_c_20250816_010408.csv",
+    "auditoria": "psi_definition_audit_20250816_010408.json"
+  },
+  "provenance": {
+    "input_compare": "compare_psi_table_plan_a_20250816_003209.csv",
+    "md5_compare": "d0616840f91aa00193a947f16e5d97d9",
+    "md5_operativo_final": "e1346d675fc469d3d5a1a1930a7faba1"
+  }
+}

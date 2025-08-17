@@ -1,0 +1,43 @@
+{
+  "experiment_info": {
+    "timestamp": "20250816_234631",
+    "model": "Fej\u00e9r Puro Corregido",
+    "n_configurations": 30,
+    "x_range": [
+      200,
+      50000
+    ],
+    "n_samples": 1000
+  },
+  "optimization_results": {
+    "N_c": null,
+    "T_c_optimal": null,
+    "n_passed_spec": 0,
+    "best_metrics": null
+  },
+  "scan_ranges": {
+    "N_values": [
+      2000,
+      4000,
+      8000,
+      16000,
+      32000,
+      64000
+    ],
+    "T_c_values": [
+      8000,
+      10000,
+      12000,
+      15000,
+      20000
+    ]
+  },
+  "spec_plus_criteria": {
+    "median_threshold": 0.001,
+    "p95_threshold": 0.003,
+    "bias_threshold": 0.001,
+    "slope_threshold": -0.5,
+    "k_factor_min": 0.995,
+    "k_factor_max": 1.005
+  }
+}

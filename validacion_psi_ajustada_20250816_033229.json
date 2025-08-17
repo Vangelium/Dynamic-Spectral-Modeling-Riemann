@@ -1,0 +1,47 @@
+{
+  "timestamp_utc": "2025-08-16T03:32:29.505453Z",
+  "validacion_tipo": "psi_fejer_ajustada",
+  "parametros": {
+    "Tc_ref": 9877.782654004,
+    "umbral_x_min": 197.55565308008002,
+    "puntos_originales": 1000,
+    "puntos_filtrados": 990,
+    "porcentaje_filtrado": 99.0
+  },
+  "controles_calidad_ajustados": {
+    "monotonia": {
+      "passed": true,
+      "min_diff": 19.775121457875287
+    },
+    "escalado": {
+      "passed": true,
+      "stats": {
+        "mean": 3.807687836702757e-07,
+        "std": 1.7678229710810442e-06,
+        "max_abs": 2.2430286295581e-05,
+        "q25": -5.9132665822546145e-08,
+        "q75": 7.389638398348315e-08
+      }
+    },
+    "suavidad": {
+      "passed": true,
+      "second_diff_std": 6.638646206475712e-07
+    },
+    "estabilidad_bw": {
+      "passed": true,
+      "max_diff_rel": 9.868917025034936e-06,
+      "mean_diff_rel": 1.7752823955458566e-07,
+      "q75_diff_rel": 2.9147699132817798e-08
+    }
+  },
+  "decision_final": "ACEPTADO",
+  "controles_pasados": "4/4",
+  "archivos_entrada": {
+    "config_operativa.json": "218e32f4cee6f914ca21c5b375f2a63a",
+    "psi_fejer.csv": "9f4629374e59ada5f6aa8a30fdac6684",
+    "psi_run_report.json": "188fcbbac5bf9d45a8573329832449a0"
+  },
+  "archivos_salida": {
+    "validacion_psi_ajustada.png": "27288700d262a728258f892370f0c86d"
+  }
+}

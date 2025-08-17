@@ -1,0 +1,24 @@
+{
+  "timestamp": "20250817_022845",
+  "module": "spec_plus_final_evaluation",
+  "objective": "Final Spec+ criteria evaluation with enhanced optimizations",
+  "configuration": {
+    "x_range": [
+      100.0,
+      300000.0
+    ],
+    "m_samples": 16384,
+    "window_type": "kaiser",
+    "beta": 10.0,
+    "apply_corrections": true
+  },
+  "files_generated": [
+    "spec_plus_final_20250817_022845_report.json",
+    "spec_plus_final_20250817_022845_details.csv"
+  ],
+  "execution_time": 15.479082822799683,
+  "md5_checksums": {
+    "spec_plus_final_20250817_022845_report.json": "ba4fb35a1eabb3ca03cd240dec243c6e",
+    "spec_plus_final_20250817_022845_details.csv": "f656a7dd0fdcdf964ffc78d3333c6b20"
+  }
+}

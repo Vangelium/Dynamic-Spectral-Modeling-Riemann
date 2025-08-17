@@ -1,0 +1,212 @@
+{
+  "version": "1.1.0",
+  "timestamp_creation": "2025-08-16T03:07:08Z",
+  "description": "ConfiguraciÃ³n operativa canÃ³nica global para anÃ¡lisis de la funciÃ³n zeta de Riemann",
+  "tc_canonico": {
+    "Tc_ref": 9877.782654004,
+    "n_samples": 381,
+    "source_columns": [
+      "Tc_estimado",
+      "Tc_model"
+    ],
+    "statistics": {
+      "mean": 9877.782654003999,
+      "std": 1.8213812381142983e-12,
+      "q1": 9877.782654004,
+      "q3": 9877.782654004,
+      "iqr": 0.0,
+      "min": 9877.782654004,
+      "max": 9877.782654004
+    },
+    "provenance": {
+      "computation_script": "compute_tc_canonico.py",
+      "source_files": [
+        "calibracion_fina_resultados.csv",
+        "sweep_results.csv",
+        "resultados_barrido_extendido_20250815_223454.csv"
+      ],
+      "source_files_md5": {
+        "calibracion_fina_resultados.csv": "c25512303355c3c13701b44762dc8a59",
+        "sweep_results.csv": "60a1ec132d65ed6725d0a9cb7a274592",
+        "resultados_barrido_extendido_20250815_223454.csv": "8dcc324051f3b7ec30476be1cc829b52"
+      },
+      "output_files_md5": {
+        "Tc_canonico_global.csv": "379cf94ba9727b52acf0cb430f161d43",
+        "Tc_canonico_global_report.json": "84b01a45268c74c0b9f383c5e855f716"
+      }
+    }
+  },
+  "limites_certificacion": {
+    "limite_practico_zeros": 10001,
+    "primera_transicion_escalon": 25000,
+    "primer_fallo_consistente": 10002,
+    "zeros_maximos_evaluados": 2000000,
+    "configuraciones_evaluadas": 24
+  },
+  "criterios_decision": {
+    "corte_rs_vs_hibrido": {
+      "metodo": "basado_en_tc_ref",
+      "umbral_tc_factor": 0.95,
+      "umbral_tc_absoluto": 9383.893321,
+      "descripcion": "Usar RS puro si Tc < umbral_tc_absoluto, hÃ­brido en caso contrario"
+    },
+    "kernel_fejer": {
+      "activado": true,
+      "tc_referencia": 9877.782654004,
+      "factor_suavizado": 1.0,
+      "descripcion": "Kernel de FejÃ©r para suavizado espectral de Ïˆ(x)"
+    }
+  },
+  "parametros_operativos": {
+    "precision_numerica": {
+      "decimales_tc": 12,
+      "tolerancia_error": 1e-10,
+      "metodo_redondeo": "banker"
+    },
+    "validacion": {
+      "verificar_tc_positivo": true,
+      "verificar_tc_finito": true,
+      "verificar_n_samples_minimo": 100,
+      "verificar_consistencia_fuentes": true
+    }
+  },
+  "contexto_analisis": {
+    "barrido_extendido": {
+      "completado": true,
+      "fecha_ejecucion": "2025-08-15T22:34:54Z",
+      "escalones_evaluados": [
+        10000,
+        25000,
+        50000,
+        100000,
+        250000,
+        500000,
+        1000000,
+        2000000
+      ],
+      "resultado_principal": "Primera transiciÃ³n real detectada en 25,000 ceros"
+    },
+    "archivos_generados": {
+      "resultados_detallados": "resultados_barrido_extendido_20250815_223454.csv",
+      "resumen_ejecutivo": "resumen_barrido_extendido_20250815_223454.json",
+      "analisis_visual": "analisis_barrido_extendido_20250815_224430.png",
+      "reporte_final": "reporte_barrido_extendido_20250815_224431.json",
+      "archivo_completo": "Archivo_Analisis_Extendido_20250815_224618"
+    }
+  },
+  "siguiente_fase": {
+    "objetivo": "ImplementaciÃ³n de framework canÃ³nico global",
+    "tareas_pendientes": [
+      "Consolidar decisiones usando Tc_ref",
+      "Preparar Ïˆ(x) con kernel de FejÃ©r",
+      "Validar framework completo"
+    ],
+    "criterios_exito": [
+      "Tc_ref aplicado consistentemente",
+      "Decisiones RS vs hÃ­brido automatizadas",
+      "Kernel de FejÃ©r operativo",
+      "ValidaciÃ³n completa exitosa"
+    ]
+  },
+  "metadatos": {
+    "autor": "Sistema de AnÃ¡lisis Riemann",
+    "entorno": "Windows",
+    "directorio_trabajo": "C:\\Users\\Yonnahs\\Desktop\\Calibracion Riemann",
+    "version_python": "3.x",
+    "dependencias_principales": [
+      "pandas",
+      "numpy",
+      "matplotlib",
+      "json",
+      "hashlib"
+    ],
+    "integridad_verificada": true,
+    "backup_recomendado": true
+  },
+  "psi": {
+    "kernel": "fejer_k_corrected_final",
+    "scale_factor_k": 0.8803925929099281,
+    "correction_method": "direct_median_robust_iqr",
+    "correction_timestamp": "20250816_002510",
+    "metrics_final": {
+      "median_rel_percent": 0.7738030191523344,
+      "p95_rel_percent": 5.11279961145542,
+      "bias": 0.07186234817813765,
+      "convergence_slope": -1.0305248031350354
+    },
+    "evaluation_final": {
+      "go_standard": "NO-GO",
+      "spec_plus_strict": "NO-SPEC+"
+    },
+    "status": "k_corrected_final"
+  },
+  "last_update": "2025-08-16T03:36:39.934729Z",
+  "run_lock": {
+    "final_comparison_md5": "99b1119531f879b34913bf5e6f52c739",
+    "summary_final_md5": "a08310602239d4d16a6d9cbfabc14a1a",
+    "timestamp": "20250816_002510",
+    "operational_corrected_md5": "56ef8643c08b52214f366b04d40f7fbc"
+  },
+  "renorm": {
+    "k": 0.8799040892066872,
+    "k_analysis": {
+      "method": "robust_median",
+      "stability_verified": false,
+      "variation_pct": 2.064261401765105
+    },
+    "lowx": {
+      "enabled": true,
+      "b": 617.5321919779999,
+      "alpha": 0.8,
+      "x_threshold": 1000,
+      "banda_usada": [
+        217.62764603412217,
+        988.862027427828
+      ],
+      "n_points": 40,
+      "metricas": {
+        "p95_before_pct": 12.467502659354897,
+        "p95_after_pct": 15.386307657300982,
+        "mejora_factor": 0.8102985418622461,
+        "mejora_suficiente": false,
+        "criterio_minimo": 2.0
+      },
+      "ajuste": {
+        "mse": 136.89668263707486,
+        "alpha_range": [
+          0.8,
+          1.2
+        ],
+        "alpha_optimal": 0.8
+      }
+    },
+    "timestamp": "20250816_003209"
+  },
+  "plan_b_optimized": {
+    "timestamp": "20250816_005701",
+    "bandwidth_adaptativo": {
+      "c": 1.7857142857142856,
+      "beta": 0.4,
+      "enabled": true
+    },
+    "kernel_hibrido": {
+      "enabled": false
+    },
+    "profundidad_espectral": {
+      "enabled": false,
+      "tau": 0.0
+    },
+    "spec_plus_achieved": false
+  },
+  "plan_c": {
+    "timestamp": "20250816_010408",
+    "consistencia_aritmetica": {
+      "auditoria_completada": true,
+      "correcciones_aplicadas": true,
+      "k_empirico_final": 0.8807232901992936,
+      "k_objetivo_alcanzado": false
+    },
+    "spec_plus_achieved": false,
+    "implementacion_teoricamente_correcta": true
+  }
+}

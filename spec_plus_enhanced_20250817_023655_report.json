@@ -1,0 +1,84 @@
+{
+  "timestamp": "20250817_023655",
+  "objective": "Enhanced Spec+ Evaluation with Full Optimization Pipeline",
+  "data_source": "A/B Testing Pipeline (psi_spec_adaptive_bw_20250816_231009.csv)",
+  "execution_time": 3.7855634689331055,
+  "k_factor": 163.06661421006888,
+  "spec_plus_status": {
+    "achieved": false,
+    "passed_criteria": 1,
+    "total_criteria": 5,
+    "success_rate": 0.2
+  },
+  "criteria_details": {
+    "median_le_015": {
+      "value": 38.779606330619536,
+      "target": 0.15,
+      "passed": "False",
+      "description": "Median |error| <= 0.15%"
+    },
+    "p95_le_030": {
+      "value": 161.93714512323763,
+      "target": 0.3,
+      "passed": "False",
+      "description": "P95 |error| <= 0.30%"
+    },
+    "slope_le_minus05": {
+      "value": -1.00382899632616,
+      "target": -0.5,
+      "passed": "True",
+      "description": "Slope <= -0.5"
+    },
+    "k_factor_acceptable": {
+      "value": 163.06661421006888,
+      "target": 1.0,
+      "tolerance": 0.05,
+      "passed": "False",
+      "description": "K-factor = 1.0 +/- 0.05"
+    },
+    "bias_le_005": {
+      "value": 2692.1380535982444,
+      "target": 0.05,
+      "passed": "False",
+      "description": "|Bias| <= 0.05%"
+    }
+  },
+  "optimization_pipeline": {
+    "windowing": "Kaiser (β=10.0) + DC/MAD",
+    "asymptotic_correction": "Multi-method robust (strength=0.3)",
+    "smoothing": "Gaussian (σ=0.8)",
+    "k_factor_method": "Multi-estimator robust median"
+  },
+  "advanced_analysis": {
+    "p95_analysis": {
+      "p50": 38.779606330619536,
+      "p50_clean": 35.8431994478976,
+      "p95": 924.6030983875429,
+      "p95_clean": 161.93714512323763,
+      "p99": 60783.47115959278,
+      "outlier_fraction": 0.09919028340080972,
+      "n_outlier_methods": 3
+    },
+    "slope_analysis": {
+      "slope": -1.00382899632616,
+      "r_squared": 0.5325589465744897,
+      "confidence_interval": [
+        -4.565917609500418,
+        2.5582596168480984
+      ],
+      "n_estimators": 3
+    },
+    "summary_stats": {
+      "median_error": 38.779606330619536,
+      "bias": -2692.1380535982444,
+      "bias_correction": -727.7506360831669
+    }
+  },
+  "recommendations": [
+    "⚠️  Spec+ incompleto: 4/5 criterios fallidos",
+    "  📈 Mediana crítica: 38.780% >> 0.15% - Revisar modelo base espectral",
+    "  📊 P95 crítico: 161.937% >> 0.30% - Filtrado agresivo de outliers",
+    "  ⚖️  K-factor crítico: 163.067 ≠ 1.0±0.05 - Revisar escalas de datos",
+    "  ⚖️  Sesgo crítico: 2692.138% >> 0.05% - Corrección sistemática"
+  ]
+}

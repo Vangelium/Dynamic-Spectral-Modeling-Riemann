@@ -1,0 +1,24 @@
+{
+  "timestamp": "20250817_025745",
+  "objective": "Spec+ P95 Focused Optimization",
+  "data_source": "psi_ref_corrected_20250817_004936.csv",
+  "approach": "Targeted outlier filtering + minimal smoothing",
+  "baseline_metrics": {
+    "median_pct": 0.13476769857693816,
+    "p95_pct": 0.5074314425153845,
+    "k_factor": 1.0000091557992716,
+    "bias_pct": -0.000502724581211228
+  },
+  "baseline_spec_plus": {
+    "passed_criteria": 3,
+    "total_criteria": 5,
+    "success_rate": 0.6
+  },
+  "optimization_steps": {
+    "outlier_filtering": {
+      "method": "Isolation Forest adaptive",
+      "points_removed": 50,
+      "removal_percentage": 5.060728744939271
+    },
+    "smoothing": {
+      "applied": 

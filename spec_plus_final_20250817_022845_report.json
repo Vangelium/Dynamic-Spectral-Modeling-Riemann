@@ -1,0 +1,101 @@
+{
+  "timestamp": "20250817_022845",
+  "objective": "Final Spec+ Criteria Evaluation",
+  "configuration": {
+    "x_range": [
+      100.0,
+      300000.0
+    ],
+    "m_samples": 16384,
+    "window_type": "kaiser",
+    "beta": 10.0,
+    "apply_corrections": true
+  },
+  "k_factor": 0.8870083977634324,
+  "spec_plus_status": {
+    "achieved": false,
+    "passed_criteria": 0,
+    "total_criteria": 5,
+    "success_rate": 0.0
+  },
+  "criteria_details": {
+    "median_le_015": {
+      "value": 11.870522361055057,
+      "target": 0.15,
+      "passed": "False",
+      "description": "Median |error| \u2264 0.15%"
+    },
+    "p95_le_030": {
+      "value": 12.136443599741892,
+      "target": 0.3,
+      "passed": "False",
+      "description": "P95 |error| \u2264 0.30%"
+    },
+    "slope_le_minus05": {
+      "value": -0.39725120239711975,
+      "target": -0.5,
+      "passed": "False",
+      "description": "Slope \u2264 -0.5"
+    },
+    "k_factor_acceptable": {
+      "value": 0.8870083977634324,
+      "target": 1.0,
+      "tolerance": 0.05,
+      "passed": "False",
+      "description": "K-factor = 1.0 \u00b1 0.05"
+    },
+    "bias_le_005": {
+      "value": 87.10633797343826,
+      "target": 0.05,
+      "passed": "False",
+      "description": "|Bias| \u2264 0.05%"
+    }
+  },
+  "advanced_analysis": {
+    "p95_analysis": {
+      "p50": 11.870522361055057,
+      "p95": 470.0399271796692,
+      "p95_clean": 12.136443599741892,
+      "p99": 503.656499815615,
+      "mad": 0.9253753290640958,
+      "iqr": 117.92336298959307,
+      "outlier_fraction": 0.43255615234375,
+      "n_outliers": 7087,
+      "n_total": 16384
+    },
+    "slope_analysis": {
+      "slope": -0.39725120239711975,
+      "method": "theil_sen",
+      "all_methods": {
+        "ols": {
+          "slope": -0.505146471570419,
+          "r_squared": 0.5638533042768374,
+          "p_value": 0.0,
+          "std_err": 0.0034710997267484614
+        },
+        "theil_sen": {
+          "slope": -0.39725120239711975,
+          "confidence_interval": [
+            -0.4109415367896782,
+            -0.3830747753731216
+          ]
+        },
+        "winsorized": {
+          "slope": -0.55225612574606,
+          "r_squared": 0.5484496044519448
+        }
+      }
+    }
+  },
+  "recommendations": [
+    "\u274c Spec+ incomplete: 5 criteria failed",
+    "  - median_le_015: 11.871 (target: 0.15)",
+    "  - p95_le_030: 12.136 (target: 0.3)",
+    "  - slope_le_minus05: -0.397 (target: -0.5)",
+    "  - k_factor_acceptable: 0.887 (target: 1.0)",
+    "  - bias_le_005: 87.106 (target: 0.05)",
+    "P95 optimization needed: 12.136% > 0.30%. Try higher \u03b2 or better outlier filtering.",
+    "Slope improvement needed: -0.397 > -0.5. Apply stronger asymptotic correction."
+  ],
+  "execution_time": 15.479082822799683
+}

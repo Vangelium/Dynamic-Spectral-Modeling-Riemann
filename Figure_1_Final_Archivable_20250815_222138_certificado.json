@@ -1,0 +1,61 @@
+{
+  "certificado_integridad": {
+    "version": "1.0",
+    "generado_en": "2025-08-15T22:21:39.431645",
+    "grafico_final": {
+      "nombre_archivo": "Figure_1_Final_Archivable_20250815_222138.png",
+      "md5_hash": "612ed723ef90976d08dc88c170c4a870",
+      "tamaño_bytes": 186841
+    },
+    "archivos_fuente": {
+      "configuracion_ajuste_fino.csv": {
+        "existe": true,
+        "tamaño_bytes": 196,
+        "tamaño_kb": 0.19,
+        "fecha_modificacion": "2025-08-15T22:18:32.900558",
+        "fecha_acceso": "2025-08-15T22:18:40.105562",
+        "timestamp_modificacion": 1755310712.9005575,
+        "md5_hash": "c76bb0e93fd462dad794b250db837f61"
+      },
+      "puntos_transicion_riemann_siegel.csv": {
+        "existe": true,
+        "tamaño_bytes": 1070,
+        "tamaño_kb": 1.04,
+        "fecha_modificacion": "2025-08-15T22:18:32.900558",
+        "fecha_acceso": "2025-08-15T22:18:38.230464",
+        "timestamp_modificacion": 1755310712.9005575,
+        "md5_hash": "2db53a01b5f33b68279f680cdf58d4ae"
+      },
+      "calibracion_fina_resultados.csv": {
+        "existe": true,
+        "tamaño_bytes": 12011,
+        "tamaño_kb": 11.73,
+        "fecha_modificacion": "2025-08-15T22:18:32.900558",
+        "fecha_acceso": "2025-08-15T22:18:40.074619",
+        "timestamp_modificacion": 1755310712.9005575,
+        "md5_hash": "c25512303355c3c13701b44762dc8a59"
+      },
+      "Figure_1.png": {
+        "existe": true,
+        "tamaño_bytes": 51838,
+        "tamaño_kb": 50.62,
+        "fecha_modificacion": "2025-08-15T22:18:09.548345",
+        "fecha_acceso": "2025-08-15T22:18:10.641352",
+        "timestamp_modificacion": 1755310689.5483446,
+        "md5_hash": "bce5814c1827514d3d72341fb3a30d03"
+      }
+    },
+    "estado_sincronizacion": {
+      "diferencia_maxima_segundos": 23.4,
+      "dentro_rango_60s": true,
+      "tiempo_minimo": "2025-08-15T22:18:09.548345",
+      "tiempo_maximo": "2025-08-15T22:18:32.900558",
+      "estado": "SINCRONIZADO"
+    },
+    "verificacion": {
+      "integridad_verificada": true,
+      "timestamp_verificacion": "2025-08-15T22:21:39.431746",
+      "metodo_verificacion": "MD5"
+    }
+  }
+}

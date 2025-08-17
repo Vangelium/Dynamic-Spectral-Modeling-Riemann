@@ -1,0 +1,7 @@
+Mejor configuración encontrada (sobre el barrido dado):
+N: 30.0
+Gamma: 0.0
+median: 0.2922451215109842
+p95: 1.177780105863408
+bias: 0.21
+slope: -0.4394411039026525

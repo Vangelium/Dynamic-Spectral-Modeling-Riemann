@@ -1,0 +1,24 @@
+{
+  "timestamp": "20250817_024133",
+  "module": "spec_plus_final_corrected",
+  "objective": "Final Spec+ evaluation targeting remaining P95 and slope criteria",
+  "data_source": "psi_ref_corrected_20250817_004936.csv",
+  "baseline_status": "3/5 Spec+ criteria (from A/B testing pipeline)",
+  "optimization_pipeline": {
+    "windowing": "Enhanced Kaiser (β=12.0)",
+    "normalization": "Robust DC/MAD with trimming",
+    "asymptotic_correction": "Advanced multi-method (target slope -0.5)",
+    "smoothing": "Adaptive Gaussian (σ=0.6)",
+    "outlier_filtering": "Aggressive consensus-based",
+    "k_factor_method": "Trimmed mean (10% trim)"
+  },
+  "files_generated": [
+    "spec_plus_final_20250817_024133_report.json",
+    "spec_plus_final_20250817_024133_details.csv"
+  ],
+  "execution_time": 1.1807880401611328,
+  "md5_checksums": {
+    "spec_plus_final_20250817_024133_report.json": "6c030107272bb884c090738ab833cc9a",
+    "spec_plus_final_20250817_024133_details.csv": "9dd37e1c37595f416f1e22b9e175497b"
+  }
+}

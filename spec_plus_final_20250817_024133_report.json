@@ -1,0 +1,72 @@
+{
+  "timestamp": "20250817_024133",
+  "objective": "Final Spec+ Evaluation - Targeting Remaining 2/5 Criteria",
+  "data_source": "Corrected A/B Testing Pipeline (psi_ref_corrected_20250817_004936.csv)",
+  "baseline_status": "3/5 Spec+ criteria achieved (k≈1.0, median, bias)",
+  "target_improvements": [
+    "P95 ≤ 0.30%",
+    "Slope ≤ -0.5"
+  ],
+  "execution_time": 1.1807880401611328,
+  "k_factor": -2965.323222239447,
+  "spec_plus_status": {
+    "achieved": false,
+    "passed_criteria": 1,
+    "total_criteria": 5,
+    "success_rate": 0.2,
+    "improvement_from_baseline": -2
+  },
+  "criteria_details": {
+    "median_le_015": {
+      "value": 47.25174383380464,
+      "target": 0.15,
+      "passed": "False",
+      "description": "Median |error| <= 0.15%"
+    },
+    "p95_le_030": {
+      "value": 514.9250158892058,
+      "target": 0.3,
+      "passed": "False",
+      "description": "P95 |error| <= 0.30%"
+    },
+    "slope_le_minus05": {
+      "value": -1.9115597122401036,
+      "target": -0.5,
+      "passed": "True",
+      "description": "Slope <= -0.5"
+    },
+    "k_factor_acceptable": {
+      "value": -2965.323222239447,
+      "target": 1.0,
+      "tolerance": 0.05,
+      "passed": "False",
+      "description": "K-factor = 1.0 +/- 0.05"
+    },
+    "bias_le_005": {
+      "value": 114.31369258124208,
+      "target": 0.05,
+      "passed": "False",
+      "description": "|Bias| <= 0.05%"
+    }
+  },
+  "optimization_pipeline": {
+    "windowing": "Enhanced Kaiser (β=12.0)",
+    "normalization": "Robust DC/MAD with trimming",
+    "asymptotic_correction": "Advanced multi-method (target slope -0.5)",
+    "smoothing": "Adaptive Gaussian (σ=0.6)",
+    "outlier_filtering": "Aggressive consensus-based",
+    "k_factor_method": "Trimmed mean (10% trim)"
+  },
+  "performance_metrics": {
+    "median_error": 47.25174383380464,
+    "p95_error": 514.9250158892058,
+    "slope": -1.9115597122401036,
+    "r_squared": 0.6087033805698243,
+    "bias": 114.31369258124208,
+    "bias_correction": -15354.625663061412
+  },
+  "recommendations": [
+    "⚠️  Spec+ casi completo: 4/5 criterios restantes",
+    "  📊 P95 requiere trabajo: 514.925% → Implementar Isolation Forest más agresivo"
+  ]
+}

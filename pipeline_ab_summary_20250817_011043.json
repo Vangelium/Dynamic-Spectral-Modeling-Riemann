@@ -1,0 +1,18 @@
+{
+  "timestamp": "20250817_011043",
+  "configuracion": {
+    "Tc_canonico": 9877.782654004,
+    "referencia_corregida": "psi_ref_corrected_20250817_004936.csv",
+    "n_puntos": 988,
+    "n_zeros": 2001052
+  },
+  "implementaciones": [
+    {
+      "nombre": "Fejér Puro",
+      "k_empirico": 0.9998937193044473,
+      "mediana_pct": 0.09421605312007361,
+      "p95_pct": 0.33784057223073755,
+      "sesgo": 2.7545735278216542e-05,
+      "pendiente": -0.41709028816168303,
+      "criterios": {
+        "mediana_ok": 

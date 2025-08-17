@@ -1,0 +1,16 @@
+{
+  "timestamp": "20250817_031141",
+  "method": "spec_plus_multi_technique_optimization",
+  "artifacts": {
+    "report": {
+      "file": "spec_plus_multi_technique_20250817_031141_report.json",
+      "md5": "e80809ff9573b8d03c2f40461dc1d5b0"
+    },
+    "data": {
+      "file": "spec_plus_multi_technique_20250817_031141_data.csv",
+      "md5": "9a4e3babd3d0e12c57b4bf0a7aa8e1dc"
+    }
+  },
+  "input_data": "psi_ref_corrected_20250817_004936.csv",
+  "optimization_goal": "Reduce P95 from 0.397% to \u22640.30% while preserving median\u22640.15% and k\u22481.0"
+}

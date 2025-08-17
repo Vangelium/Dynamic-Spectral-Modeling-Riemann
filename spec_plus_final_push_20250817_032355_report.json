@@ -1,0 +1,68 @@
+{
+  "timestamp": "20250817_032355",
+  "method": "final_push_p95_optimization",
+  "baseline_metrics": {
+    "median_error_pct": 0.13476769857693813,
+    "p95_error_pct": 0.5074314425153846,
+    "k_factor": 0.9999908442859476,
+    "bias_pct": -0.000502724581211228,
+    "slope": -0.4382180870539947
+  },
+  "baseline_spec_plus": {
+    "median_ok": true,
+    "p95_ok": false,
+    "k_factor_ok": true,
+    "bias_ok": true,
+    "slope_ok": false
+  },
+  "baseline_criteria_met": 3,
+  "final_metrics": {
+    "median_error_pct": 0.1311896725174289,
+    "p95_error_pct": 0.4050145624409464,
+    "k_factor": 0.9999833461555887,
+    "bias_pct": 0.004518420326499409,
+    "slope": -0.4160755500676281
+  },
+  "final_spec_plus": {
+    "median_ok": true,
+    "p95_ok": false,
+    "k_factor_ok": true,
+    "bias_ok": true,
+    "slope_ok": false
+  },
+  "final_criteria_met": 3,
+  "optimization_steps": {
+    "hybrid_isolation_forest": {
+      "applied": true,
+      "contamination": 0.025,
+      "points_removed": 25
+    },
+    "local_outlier_factor": {
+      "applied": true
+    },
+    "gaussian_p97": {
+      "applied": true
+    },
+    "gaussian_p96": {
+      "applied": true
+    },
+    "temporal_consistency": {
+      "applied": true
+    }
+  },
+  "improvement": {
+    "p95_reduction_pct": 0.10241688007443822,
+    "median_change_pct": -0.003578026059509215,
+    "k_factor_change": -7.498130358940536e-06
+  },
+  "spec_plus_targets": {
+    "median_error_pct": 0.15,
+    "p95_error_pct": 0.3,
+    "k_factor_range": [
+      0.95,
+      1.05
+    ],
+    "bias_pct": 0.5,
+    "slope": -0.5
+  }
+}

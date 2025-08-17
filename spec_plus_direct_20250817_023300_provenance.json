@@ -1,0 +1,33 @@
+{
+  "timestamp": "20250817_023300",
+  "module": "spec_plus_direct_evaluation",
+  "objective": "Direct Spec+ evaluation using existing artifacts with enhanced optimizations",
+  "configuration": {
+    "method": "direct_evaluation",
+    "artifacts_used": {
+      "reference": "psi_reference_real.csv",
+      "spectral": "psi_spectral_optimized_20250816_005701.csv",
+      "config": "config_operativa.json"
+    },
+    "optimizations": [
+      "asymptotic_correction",
+      "adaptive_smoothing",
+      "robust_k_factor",
+      "bias_correction"
+    ],
+    "data_points": 448,
+    "x_range": [
+      200.0,
+      19755.56
+    ]
+  },
+  "files_generated": [
+    "spec_plus_direct_20250817_023300_report.json",
+    "spec_plus_direct_20250817_023300_details.csv"
+  ],
+  "execution_time": 0.021727323532104492,
+  "md5_checksums": {
+    "spec_plus_direct_20250817_023300_report.json": "c9e6bd9059e653dd13cd71e2cad6cb13",
+    "spec_plus_direct_20250817_023300_details.csv": "1d278cc629717e7a8be9098d156d0105"
+  }
+}

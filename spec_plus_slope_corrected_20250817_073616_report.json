@@ -1,0 +1,13 @@
+{
+  "timestamp": "20250817_073616",
+  "method": "slope_correction_final",
+  "baseline_metrics": {
+    "median_error_pct": 0.04009915976921673,
+    "p95_error_pct": 0.04080899698491166,
+    "k_factor": 1.0004009915976921,
+    "bias_pct": 0.04013582343148041,
+    "slope": 0,
+    "valid_points": 4
+  },
+  "baseline_spec_plus": {
+    "median_ok": 

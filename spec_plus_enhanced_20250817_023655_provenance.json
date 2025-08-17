@@ -1,0 +1,21 @@
+{
+  "timestamp": "20250817_023655",
+  "module": "spec_plus_enhanced_final",
+  "objective": "Enhanced Spec+ evaluation with full optimization pipeline",
+  "data_source": "psi_spec_adaptive_bw_20250816_231009.csv",
+  "optimization_pipeline": {
+    "windowing": "Kaiser (β=10.0) + DC/MAD",
+    "asymptotic_correction": "Multi-method robust (strength=0.3)",
+    "smoothing": "Gaussian (σ=0.8)",
+    "k_factor_method": "Multi-estimator robust median"
+  },
+  "files_generated": [
+    "spec_plus_enhanced_20250817_023655_report.json",
+    "spec_plus_enhanced_20250817_023655_details.csv"
+  ],
+  "execution_time": 3.7855634689331055,
+  "md5_checksums": {
+    "spec_plus_enhanced_20250817_023655_report.json": "3d99b3ecea633613575baeba7409a55e",
+    "spec_plus_enhanced_20250817_023655_details.csv": "ab8afcbf3b0a17626b34b27de32cf7c7"
+  }
+}

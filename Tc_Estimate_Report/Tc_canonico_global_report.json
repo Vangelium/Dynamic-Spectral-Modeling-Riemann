@@ -1,0 +1,32 @@
+{
+  "title": "Tc canonical global (computed)",
+  "timestamp_utc": "2025-08-16T03:02:45Z",
+  "inputs": [
+    {
+      "path": "/mnt/data/calibracion_fina_resultados.csv",
+      "bytes": 12011,
+      "md5": "c25512303355c3c13701b44762dc8a59"
+    },
+    {
+      "path": "/mnt/data/sweep_results.csv",
+      "bytes": 1594,
+      "md5": "60a1ec132d65ed6725d0a9cb7a274592"
+    },
+    {
+      "path": "/mnt/data/puntos_transicion_riemann_siegel.csv",
+      "bytes": 1070,
+      "md5": "2db53a01b5f33b68279f680cdf58d4ae"
+    }
+  ],
+  "tc_column_used": "Tc_model",
+  "stats": {
+    "canonical_Tc_global": 9877.782654004,
+    "mean": 9877.782654003999,
+    "std": 1.823820725212113e-12,
+    "q1": 9877.782654004,
+    "q3": 9877.782654004,
+    "iqr": 0.0,
+    "n_samples": 189,
+    "tc_column_used": "Tc_model"
+  }
+}

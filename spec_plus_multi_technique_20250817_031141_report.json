@@ -1,0 +1,69 @@
+{
+  "timestamp": "20250817_031141",
+  "method": "multi_technique_p95_optimization",
+  "baseline_metrics": {
+    "median_error_pct": 0.13476769857693813,
+    "p95_error_pct": 0.5074314425153846,
+    "k_factor": 0.9999908442859476,
+    "bias_pct": -0.000502724581211228,
+    "slope": -0.4382180870539947
+  },
+  "baseline_spec_plus": {
+    "median_ok": true,
+    "p95_ok": false,
+    "k_factor_ok": true,
+    "bias_ok": true,
+    "slope_ok": false
+  },
+  "baseline_criteria_met": 3,
+  "final_metrics": {
+    "median_error_pct": 0.14170810001366993,
+    "p95_error_pct": 0.7258099901224936,
+    "k_factor": 1.0000250754767563,
+    "bias_pct": 1.541932532189488,
+    "slope": -0.8068309287324545
+  },
+  "final_spec_plus": {
+    "median_ok": true,
+    "p95_ok": false,
+    "k_factor_ok": true,
+    "bias_ok": false,
+    "slope_ok": true
+  },
+  "final_criteria_met": 3,
+  "optimization_steps": {
+    "isolation_forest": {
+      "applied": true,
+      "contamination": 0.05
+    },
+    "winsorization": {
+      "applied": true,
+      "percentiles": [
+        2.5,
+        97.5
+      ]
+    },
+    "statistical_filters": {
+      "applied": true
+    },
+    "kaiser_smoothing": {
+      "applied": true,
+      "beta": 6
+    }
+  },
+  "improvement": {
+    "p95_reduction_pct": -0.21837854760710895,
+    "median_change_pct": 0.006940401436731802,
+    "k_factor_change": 3.423119080869785e-05
+  },
+  "spec_plus_targets": {
+    "median_error_pct": 0.15,
+    "p95_error_pct": 0.3,
+    "k_factor_range": [
+      0.95,
+      1.05
+    ],
+    "bias_pct": 0.5,
+    "slope": -0.5
+  }
+}

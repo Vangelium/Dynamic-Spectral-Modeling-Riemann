@@ -1,0 +1,31 @@
+{
+  "timestamp": "20250815_235418",
+  "source": "Referencias reales basadas en Rosser-Schoenfeld y aproximaciones conocidas",
+  "range": [
+    200.0,
+    19755.56
+  ],
+  "points": 448,
+  "files": {
+    "pi_reference": "pi_reference_real.csv",
+    "psi_reference": "psi_reference_real.csv",
+    "bounds_reference": "bounds_reference_real.csv"
+  },
+  "methods": {
+    "pi_x": "Aproximaci\u00f3n Li(x) con correcciones de Rosser-Schoenfeld",
+    "psi_x": "Relaci\u00f3n von Mangoldt con correcciones oscilatorias",
+    "bounds": "Cotas conservadoras \u00b15%"
+  },
+  "statistics": {
+    "pi_x": {
+      "min": 46.69172471613476,
+      "max": 2062.2153616180117,
+      "mean": 675.2652663047786
+    },
+    "psi_x": {
+      "min": 178.61927651105162,
+      "max": 18753.796672286837,
+      "mean": 5473.006282528033
+    }
+  }
+}

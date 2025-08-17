@@ -1,0 +1,69 @@
+{
+  "timestamp": "20250816_231009",
+  "baseline_file": "psi_theoretically_correct_20250816_010408.csv",
+  "adaptive_bw_implementation": {
+    "beta_optimal": 0.45,
+    "c_factor": 0.1,
+    "transition_type": "logistic",
+    "max_zeros": 50000
+  },
+  "k_factor_analysis": {
+    "k_median": 0.876592310167853,
+    "k_mean": 0.8771776638012584,
+    "k_std": 0.0017027214866135445,
+    "k_samples": 494,
+    "k_in_target": false
+  },
+  "error_metrics": {
+    "global": {
+      "median_abs": 0.14078116862478715,
+      "p95_abs": 0.14430637668461704,
+      "mean_sign": 0.9736842105263158,
+      "std": 0.031106230791565635,
+      "samples": 988
+    },
+    "bands": {
+      "band_1_200_400": {
+        "median": 0.24226106144254417,
+        "p95": 0.26027377384031847,
+        "mean_sign": 1.0,
+        "samples": 10
+      },
+      "band_2_400_800": {
+        "median": 0.056955010877110634,
+        "p95": 0.22236824066503047,
+        "mean_sign": -0.3,
+        "samples": 20
+      },
+      "band_3_800_1600": {
+        "median": 0.05658963274099327,
+        "p95": 0.08042467978101038,
+        "mean_sign": 1.0,
+        "samples": 40
+      },
+      "band_4_1600_3200": {
+        "median": 0.10974335853786357,
+        "p95": 0.12239821803898653,
+        "mean_sign": 1.0,
+        "samples": 81
+      },
+      "band_5_3200_plus": {
+        "median": 0.1413344625185712,
+        "p95": 0.1441946075479564,
+        "mean_sign": 1.0,
+        "samples": 837
+      }
+    }
+  },
+  "acceptance_criteria": {
+    "max_diff_pct": 26.030578246958168,
+    "threshold_pct": 0.15,
+    "acceptance_passed": false
+  },
+  "spec_plus_evaluation": {
+    "median_le_0001": false,
+    "p95_le_0003": false,
+    "mean_sign_le_010": false,
+    "k_in_range_0995_1005": false
+  }
+}

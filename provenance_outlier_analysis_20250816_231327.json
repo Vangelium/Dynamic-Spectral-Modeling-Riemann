@@ -1,0 +1,24 @@
+{
+  "timestamp": "20250816_231327",
+  "script": "plan_g_outliers_analysis.py",
+  "input_files": [
+    "psi_theoretically_correct_20250816_010408.csv",
+    "psi_spec_adaptive_bw_20250816_231009.csv",
+    "config_operativa.json"
+  ],
+  "output_files": [
+    "psi_spec_outlier_corrected_20250816_231327.csv",
+    "compare_summary_outlier_corrected_20250816_231327.json",
+    "compare_outlier_analysis_20250816_231327.png"
+  ],
+  "parameters": {
+    "outlier_threshold": 0.3,
+    "winsorize_percentile": 0.05,
+    "max_zeros": 50000,
+    "k_correction_target": 1.0
+  },
+  "checksums": {
+    "psi_spec_outlier_corrected_20250816_231327.csv": "a4953f34529e7d8de83c825ec5841f95",
+    "compare_summary_outlier_corrected_20250816_231327.json": "325f3f3a0e1ef01cfa404f77b17b6a76"
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "timestamp_generacion": "2025-08-15T22:46:18.221939",
+  "tipo_archivo": "Análisis Extendido - Primera Transición Real",
+  "version_analisis": "1.0",
+  "hallazgos_principales": {
+    "primera_transicion_escalon": 25000,
+    "primer_fallo_zero": 10002,
+    "limite_practico_certificacion": 10001,
+    "escalones_evaluados": [
+      10000,
+      25000,
+      50000,
+      100000,
+      250000,
+      500000,
+      1000000,
+      2000000
+    ],
+    "configuraciones_probadas": 24,
+    "total_evaluaciones": 192
+  },
+  "estadisticas_archivo": {
+    "total_archivos": 17,
+    "tamaño_total_bytes": 1067249,
+    "categorias_incluidas": [
+      "scripts_utilizados",
+      "checkpoints_progreso",
+      "resultados_barrido",
+      "resumenes_analisis",
+      "visualizaciones_finales",
+      "reportes_conclusiones"
+    ]
+  },
+  "archivos_incluidos": [
+    {
+      "nombre": "resultados_barrido_extendido_20250815_223454.csv",
+      "categoria": "resultados_barrido",
+      "ruta_original": "resultados_barrido_extendido_20250815_223454.csv",
+      "ruta_archivo": "Archivo_Analisis_Extendido_20250815_224618/01_Resultados_Barrido\\resultados_barrido_extendido_20250815_223454.csv",
+      "tamaño_bytes": 26051,
+      "md5": "8dcc324051f3b7ec30476be1cc829b52",
+      "timestamp_copia": "2025-08-15T22:46:18.024068"
+    },
+    {
+      "nombre": "resumen_barrido_extendido_20250815_223454.json",
+      "categoria": "resumenes_analisis",
+      "ruta_original": "resumen_barrido_extendido_20250815_223454.json",
+      "ruta_archivo": "Archivo_Analisis_Extendido_20250815_224618/02_Resumenes_Analisis\\resumen_barrido_extendido_20250815_223454.json",
+      "tamaño_bytes": 5061,
+      "md5": "6963981b55f9a5a1250b67cdce6a12b0",
+      "timestamp_copia": "2025-08-15T22:46:18.025562"
+    },
+    {
+      "nombre": "checkpoint_barrido_extendido_1000000_20250815_223454.json",
+      "categoria": "checkpoints_progreso",
+      "ruta_original": "checkpoint_barrido_extendido_1000000_20250815_223454.json",
+      "ruta_archivo": "Archivo_Analisis_Extendido_20250815_224618/03_Checkpoints_Progreso\\checkpoint_barrido_extendido_1000000_20250815_223454.json",
+      "tamaño_bytes": 10519,
+      "md5": "d9860b173cc9bec23fc59f45aa94e0b4",
+      "timestamp_copia": "2025-08-15T22:46:18.029216"
+    },
+    {
+      "nombre": "checkpoint_barrido_extendido_100000_20250815_223454.json",
+      "categoria": "checkpoints_progreso",
+      "ruta_original": "checkpoint_barrido_extendido_100000_20250815_223454.json",
+      "ruta_archivo": "Archivo_Analisis_Extendido_20250815_224618/03_Checkpoints_Progreso\\checkpoint_barrido_extendido_100000_20250815_223454.json",
+      "tamaño_bytes": 10500,
+      "md5": "aff339c7d1e8efde324728cd979bd9f3",
+      "timestamp_copia": "2025-08-15T22:46:18.033726"
+    },
+    {
+      "nombre": "checkpoint_barrido_extendido_10000_20250815_223454.json",
+      "categoria": "checkpoints_progreso",
+      "ruta_original": "checkpoint_barrido_extendido_10000_20250815_223454.json",
+      "ruta_archivo": "Archivo_Analisis_Extendido_20250815_224618/03_Checkpoints_Progreso\\checkpoint_barrido_extendido_10000_20250815_223454.json",
+      "tamaño_bytes": 9600,
+      "md5": "196ef9d420402626c1eb22153ffb3c22",
+      "timestamp_copia": "2025-08-15T22:46:18.036767"
+    },
+    {
+      "nombre": "checkpoint_barrido_extendido_2000000_20250815_223454.json",
+      "categoria": "checkpoints_progreso",
+      "ruta_original": "checkpoint_barrido_extendido_2000000_20250815_223454.json",
+      "ruta_archivo": "Archivo_Analisis_Extendido_20250815_224618/03_Checkpoints_Progreso\\checkpoint_barrido_extendido_2000000_20250815_223454.json",
+      "tamaño_bytes": 10525,
+      "md5": "021739d11a3ddbb332f5e90f4f25698f",
+      "timestamp_copia": "2025-08-15T22:46:18.039637"
+    },
+    {
+      "nombre": "checkpoint_barrido_extendido_250000_20250815_223454.json",
+      "categoria": "checkpoints_progreso",
+      "ruta_original": "checkpoint_barrido_extendido_250000_20250815_223454.json",
+      "ruta_archivo": "Archivo_Analisis_Extendido_20250815_224618/03_Checkpoints_Progreso\\checkpoint_barrido_extendido_250000_20250815_223454.json",
+      "tamaño_bytes": 10488,
+      "md5": "13f9d129c26a87b06090cddd6e7aa4c6",
+      "timestamp_copia": "2025-08-15T22:46:18.041019"
+    },
+    {
+      "nombre": "checkpoint_barrido_extendido_25000_20250815_223454.json",
+      "categoria": "checkpoints_progreso",
+      "ruta_original": "checkpoint_barrido_extendido_25000_20250815_223454.json",
+      "ruta_archivo": "Archivo_Analisis_Extendido_20250815_224618/03_Checkpoints_Progreso\\checkpoint_barrido_extendido_25000_20250815_223454.json",
+      "tamaño_bytes": 10487,
+      "md5": "b4b8f1d93e5c42817cd8f84153d43aba",
+      "timestamp_copia": "2025-08-15T22:46:18.042243"
+    },
+    {
+      "nombre": "checkpoint_barrido_extendido_500000_20250815_223454.json",
+      "categoria": "checkpoints_progreso",
+      "ruta_original": "checkpoint_barrido_extendido_500000_20250815_223454.json",
+      "ruta_archivo": "Archivo_Analisis_Extendido_20250815_224618/03_Checkpoints_Progreso\\checkpoint_barrido_extendido_500000_20250815_223454.json",
+      "tamaño_bytes": 10494,
+      "md5": "fd1deed7745eb2ee96ba1577725ccdbf",
+      "timestamp_copia": "2025-08-15T22:46:18.045013"
+    },
+    {
+      "nombre": "checkpoint_barrido_extendido_50000_20250815_223454.json",
+      "categoria": "checkpoints_progreso",
+      "ruta_original": "checkpoint_barrido_extendido_50000_20250815_223454.json",
+      "ruta_archivo": "Archivo_Analisis_Extendido_20250815_224618/03_Checkpoints_Progreso\\checkpoint_barrido_extendido_50000_20250815_223454.json",
+      "tamaño_bytes": 10469,
+      "md5": "dccd59098a6ac2acf2c5e2945bc2f91b",
+      "timestamp_copia": "2025-08-15T22:46:18.046614"
+    },
+    {
+      "nombre": "analisis_barrido_extendido_20250815_224409.png",
+      "categoria": "visualizaciones_finales",
+      "ruta_original": "analisis_barrido_extendido_20250815_224409.png",
+      "ruta_archivo": "Archivo_Analisis_Extendido_20250815_224618/04_Visualizaciones_Finales\\analisis_barrido_extendido_20250815_224409.png",
+      "tamaño_bytes": 451595,
+      "md5": "cc78c8fa379f0aaa9be40c199861d7a7",
+      "timestamp_copia": "2025-08-15T22:46:18.081761"
+    },
+    {
+      "nombre": "analisis_barrido_extendido_20250815_224430.png",
+      "categoria": "visualizaciones_finales",
+      "ruta_original": "analisis_barrido_extendido_20250815_224430.png",
+      "ruta_archivo": "Archivo_Analisis_Extendido_20250815_224618/04_Visualizaciones_Finales\\analisis_barrido_extendido_20250815_224430.png",
+      "tamaño_bytes": 451595,
+      "md5": "cc78c8fa379f0aaa9be40c199861d7a7",
+      "timestamp_copia": "2025-08-15T22:46:18.107284"
+    },
+    {
+      "nombre": "reporte_barrido_extendido_20250815_224410.json",
+      "categoria": "reportes_conclusiones",
+      "ruta_original": "reporte_barrido_extendido_20250815_224410.json",
+      "ruta_archivo": "Archivo_Analisis_Extendido_20250815_224618/05_Reportes_Conclusiones\\reporte_barrido_extendido_20250815_224410.json",
+      "tamaño_bytes": 265,
+      "md5": "29adeaa310612817d7b7119e866975d2",
+      "timestamp_copia": "2025-08-15T22:46:18.127883"
+    },
+    {
+      "nombre": "reporte_barrido_extendido_20250815_224431.json",
+      "categoria": "reportes_conclusiones",
+      "ruta_original": "reporte_barrido_extendido_20250815_224431.json",
+      "ruta_archivo": "Archivo_Analisis_Extendido_20250815_224618/05_Reportes_Conclusiones\\reporte_barrido_extendido_20250815_224431.json",
+      "tamaño_bytes": 2353,
+      "md5": "6b88bdb7e7458e113f00163443d1420b",
+      "timestamp_copia": "2025-08-15T22:46:18.177910"
+    },
+    {
+      "nombre": "analizar_resultados_extendidos.py",
+      "categoria": "scripts_utilizados",
+      "ruta_original": "analizar_resultados_extendidos.py",
+      "ruta_archivo": "Archivo_Analisis_Extendido_20250815_224618/06_Scripts_Utilizados\\analizar_resultados_extendidos.py",
+      "tamaño_bytes": 12891,
+      "md5": "0f539c6f19d47e771c02c10df2dd08a4",
+      "timestamp_copia": "2025-08-15T22:46:18.215033"
+    },
+    {
+      "nombre": "archivar_analisis_extendido.py",
+      "categoria": "scripts_utilizados",
+      "ruta_original": "archivar_analisis_extendido.py",
+      "ruta_archivo": "Archivo_Analisis_Extendido_20250815_224618/06_Scripts_Utilizados\\archivar_analisis_extendido.py",
+      "tamaño_bytes": 18702,
+      "md5": "b878cf74702bd87c83078ea706b1314e",
+      "timestamp_copia": "2025-08-15T22:46:18.218188"
+    },
+    {
+      "nombre": "barrido_extendido_completo.py",
+      "categoria": "scripts_utilizados",
+      "ruta_original": "barrido_extendido_completo.py",
+      "ruta_archivo": "Archivo_Analisis_Extendido_20250815_224618/06_Scripts_Utilizados\\barrido_extendido_completo.py",
+      "tamaño_bytes": 15654,
+      "md5": "7a4d7ba1141e259c15d483f1bd1b33fc",
+      "timestamp_copia": "2025-08-15T22:46:18.220854"
+    }
+  ],
+  "verificacion_integridad": {
+    "metodo_hash": "MD5",
+    "archivos_con_hash": 17,
+    "archivos_sin_hash": 0
+  }
+}

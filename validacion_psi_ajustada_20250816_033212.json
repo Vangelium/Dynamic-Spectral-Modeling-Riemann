@@ -1,0 +1,13 @@
+{
+  "timestamp_utc": "2025-08-16T03:32:12.499378Z",
+  "validacion_tipo": "psi_fejer_ajustada",
+  "parametros": {
+    "Tc_ref": 9877.782654004,
+    "umbral_x_min": 197.55565308008002,
+    "puntos_originales": 1000,
+    "puntos_filtrados": 990,
+    "porcentaje_filtrado": 99.0
+  },
+  "controles_calidad_ajustados": {
+    "monotonia": {
+      "passed": 

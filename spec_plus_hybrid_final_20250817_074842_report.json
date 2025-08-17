@@ -1,0 +1,36 @@
+{
+  "timestamp": "20250817_074842",
+  "method": "hybrid_best_of_both_final",
+  "baseline_metrics": {
+    "median_error_pct": 0.04009915976921673,
+    "p95_error_pct": 0.04080899698491166,
+    "k_factor": 1.0004013649043586,
+    "bias_pct": 0.04013582343148041,
+    "slope": 0.0,
+    "valid_points": 4
+  },
+  "baseline_spec_plus": {
+    "median_ok": true,
+    "p95_ok": true,
+    "k_factor_ok": true,
+    "bias_ok": true,
+    "slope_ok": false
+  },
+  "baseline_criteria_met": 4,
+  "final_metrics": {
+    "median_error_pct": 0.06623742107323483,
+    "p95_error_pct": 0.14917688520057,
+    "k_factor": 0.9994004175708625,
+    "bias_pct": -0.059865805658970185,
+    "slope": 0.0,
+    "valid_points": 4
+  },
+  "final_spec_plus": {
+    "median_ok": true,
+    "p95_ok": true,
+    "k_factor_ok": true,
+    "bias_ok": true,
+    "slope_ok": false
+  },
+  "final_criteria_met": 4,
+  "spec_plus_complete": 

@@ -1,0 +1,62 @@
+{
+  "timestamp_utc": "2025-08-16T03:10:33Z",
+  "framework_canonico_version": "1.0.0",
+  "validacion_general": {
+    "total_validaciones": 25,
+    "validaciones_exitosas": 25,
+    "porcentaje_exito": 100.0,
+    "framework_operativo": true
+  },
+  "validaciones_detalladas": {
+    "config_operativa": {
+      "tc_ref_presente": true,
+      "tc_ref_positivo": true,
+      "tc_ref_finito": true,
+      "n_samples_suficiente": true,
+      "criterios_decision_presente": true,
+      "limites_certificacion_presente": true,
+      "provenance_completa": true
+    },
+    "tc_canonico": {
+      "csv_existe": true,
+      "tc_ref_csv_valido": true,
+      "report_existe": true,
+      "provenance_existe": true
+    },
+    "decisiones_canonicas": {
+      "resumen_existe": true,
+      "kernel_existe": true,
+      "provenance_existe": true,
+      "configuraciones_clasificadas": true,
+      "decisiones_coherentes": true,
+      "tc_ref_coherente": true,
+      "kernel_tc_coherente": true,
+      "kernel_parametros_validos": true,
+      "kernel_resolucion_adecuada": true
+    },
+    "integridad": {
+      "config_operativa.json_integro": true,
+      "Tc_canonico_global.csv_integro": true,
+      "Tc_canonico_global_report.json_integro": true
+    },
+    "consistencia": {
+      "tc_ref_consistente": true,
+      "tc_ref_decisiones_consistente": true
+    }
+  },
+  "integridad_archivos": {
+    "config_operativa.json": "218e32f4cee6f914ca21c5b375f2a63a",
+    "Tc_canonico_global.csv": "379cf94ba9727b52acf0cb430f161d43",
+    "Tc_canonico_global_report.json": "84b01a45268c74c0b9f383c5e855f716"
+  },
+  "componentes_framework": {
+    "config_operativa": true,
+    "tc_canonico": true,
+    "decisiones_canonicas": true,
+    "kernel_fejer": true,
+    "provenance_completa": true
+  },
+  "recomendaciones": [
+    "Framework can\u00f3nico listo para uso operativo"
+  ]
+}

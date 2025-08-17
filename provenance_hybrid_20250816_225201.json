@@ -1,0 +1,28 @@
+{
+  "timestamp": "20250816_225201",
+  "plan": "E_hybrid_lowx",
+  "description": "Kernel h\u00edbrido Fej\u00e9r\u2192Jackson para reducir P95 en x<200",
+  "inputs": {
+    "baseline_file": "psi_theoretically_correct_20250816_010408.csv",
+    "config_file": "config_operativa.json",
+    "reference_file": "psi_reference_real.csv"
+  },
+  "outputs": {
+    "csv_file": {
+      "name": "psi_spec_hybrid_20250816_225201.csv",
+      "md5": "f51581e2b866adbf187f614371947e40"
+    },
+    "profile_file": "hybrid_profile_20250816_225201.json",
+    "summary_file": "compare_summary_hybrid_20250816_225201.json"
+  },
+  "parameters": {
+    "type": "logistic",
+    "x0": 120,
+    "w": 25
+  },
+  "results_summary": {
+    "k_median": 14998.227493853734,
+    "acceptance_passed": false,
+    "spec_plus_achieved": false
+  }
+}

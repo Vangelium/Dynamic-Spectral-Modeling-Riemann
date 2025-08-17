@@ -1,0 +1,38 @@
+{
+  "timestamp_generacion": "2025-08-15T22:46:18.258302",
+  "proposito": "Índice completo de archivos en el archivo de análisis extendido",
+  "estructura_directorios": {
+    "resultados_barrido": "Archivo_Analisis_Extendido_20250815_224618/01_Resultados_Barrido",
+    "resumenes_analisis": "Archivo_Analisis_Extendido_20250815_224618/02_Resumenes_Analisis",
+    "checkpoints_progreso": "Archivo_Analisis_Extendido_20250815_224618/03_Checkpoints_Progreso",
+    "visualizaciones_finales": "Archivo_Analisis_Extendido_20250815_224618/04_Visualizaciones_Finales",
+    "reportes_conclusiones": "Archivo_Analisis_Extendido_20250815_224618/05_Reportes_Conclusiones",
+    "scripts_utilizados": "Archivo_Analisis_Extendido_20250815_224618/06_Scripts_Utilizados",
+    "datos_fuente_zeros": "Archivo_Analisis_Extendido_20250815_224618/07_Datos_Fuente_Zeros",
+    "certificados_integridad": "Archivo_Analisis_Extendido_20250815_224618/08_Certificados_Integridad",
+    "documentacion": "Archivo_Analisis_Extendido_20250815_224618/09_Documentacion"
+  },
+  "resumen_contenido": {
+    "resultados_barrido": "Datos completos del barrido extendido en formato CSV",
+    "resumenes_analisis": "Resúmenes estadísticos y ejecutivos en JSON",
+    "checkpoints_progreso": "Puntos de control del proceso de barrido",
+    "visualizaciones_finales": "Gráficos y análisis visual en PNG",
+    "reportes_conclusiones": "Reportes finales con conclusiones técnicas",
+    "scripts_utilizados": "Código fuente Python utilizado",
+    "datos_fuente_zeros": "Datos originales de ceros de Riemann",
+    "certificados_integridad": "Verificación de integridad MD5",
+    "documentacion": "Documentación y guías de uso"
+  },
+  "estadisticas_generales": {
+    "total_archivos": 17,
+    "tamaño_total_bytes": 1067249,
+    "categorias_incluidas": [
+      "scripts_utilizados",
+      "checkpoints_progreso",
+      "resultados_barrido",
+      "resumenes_analisis",
+      "visualizaciones_finales",
+      "reportes_conclusiones"
+    ]
+  }
+}

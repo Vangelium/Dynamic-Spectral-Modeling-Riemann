@@ -1,0 +1,88 @@
+{
+  "timestamp": "20250817_023300",
+  "objective": "Spec+ Direct Evaluation with Enhanced Optimizations",
+  "configuration": {
+    "method": "direct_evaluation",
+    "artifacts_used": {
+      "reference": "psi_reference_real.csv",
+      "spectral": "psi_spectral_optimized_20250816_005701.csv",
+      "config": "config_operativa.json"
+    },
+    "optimizations": [
+      "asymptotic_correction",
+      "adaptive_smoothing",
+      "robust_k_factor",
+      "bias_correction"
+    ],
+    "data_points": 448,
+    "x_range": [
+      200.0,
+      19755.56
+    ]
+  },
+  "k_factor": 11.604323883555868,
+  "spec_plus_status": {
+    "achieved": false,
+    "passed_criteria": 1,
+    "total_criteria": 5,
+    "success_rate": 0.2
+  },
+  "criteria_details": {
+    "median_le_015": {
+      "value": 83.99145578862714,
+      "target": 0.15,
+      "passed": "False",
+      "description": "Median |error| <= 0.15%"
+    },
+    "p95_le_030": {
+      "value": 252.9129488184708,
+      "target": 0.3,
+      "passed": "False",
+      "description": "P95 |error| <= 0.30%"
+    },
+    "slope_le_minus05": {
+      "value": -0.979133443463025,
+      "target": -0.5,
+      "passed": "True",
+      "description": "Slope <= -0.5"
+    },
+    "k_factor_acceptable": {
+      "value": 11.604323883555868,
+      "target": 1.0,
+      "tolerance": 0.05,
+      "passed": "False",
+      "description": "K-factor = 1.0 +/- 0.05"
+    },
+    "bias_le_005": {
+      "value": 1751.7849923521921,
+      "target": 0.05,
+      "passed": "False",
+      "description": "|Bias| <= 0.05%"
+    }
+  },
+  "advanced_analysis": {
+    "p95_analysis": {
+      "p50": 83.99145578862714,
+      "p95": 8349.063524184374,
+      "p95_clean": 252.9129488184708,
+      "p99": 46551.826925785266,
+      "outlier_fraction": 0.140625
+    },
+    "slope_analysis": {
+      "slope": -0.979133443463025,
+      "r_squared": 0.5687749272850635,
+      "confidence_interval": [
+        -1.0888167893021103,
+        -0.871876179248255
+      ]
+    }
+  },
+  "recommendations": [
+    "\u26a0\ufe0f  Spec+ incomplete: 4/5 criteria failed",
+    "  Median: 83.991% > 0.15% - Improve base spectral model",
+    "  P95 critical: 252.913% >> 0.30% - Apply stronger outlier filtering",
+    "  K-factor: 11.604 \u2260 1.0\u00b10.05 - Review normalization constants",
+    "  Bias: 1751.785% > 0.05% - Apply systematic bias correction"
+  ],
+  "execution_time": 0.021727323532104492
+}

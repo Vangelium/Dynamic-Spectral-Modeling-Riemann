@@ -1,0 +1,12 @@
+{
+  "timestamp": "20250817_030222",
+  "optimization_type": "aggressive_final",
+  "baseline_metrics": {
+    "median_error_percent": 0.13553560512378443,
+    "p95_error_percent": 0.5065541395820508,
+    "k_factor": 0.9999610731512898,
+    "bias_percent": -0.00439538988274847,
+    "slope": -0.42427184311960114,
+    "r_squared": 0.10809706714780175,
+    "spec_plus_criteria": {
+      "median_error_ok": 

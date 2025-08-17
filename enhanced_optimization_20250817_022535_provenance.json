@@ -1,0 +1,18 @@
+{
+  "timestamp": "20250817_022535",
+  "module": "test_enhanced_optimization",
+  "objective": "Spec+ criteria optimization and inverse estimation improvement",
+  "configuration": {
+    "x_range": [
+      100.0,
+      300000.0
+    ],
+    "m_samples": 16384
+  },
+  "files_generated": [
+    "enhanced_optimization_20250817_022535_report.json"
+  ],
+  "md5_checksums": {
+    "enhanced_optimization_20250817_022535_report.json": "67fe7a4140829b12e7f86ce81ab2b907"
+  }
+}

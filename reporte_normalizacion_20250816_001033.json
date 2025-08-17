@@ -1,0 +1,24 @@
+{
+  "timestamp": "20250816_001033",
+  "factor_normalizacion": {
+    "k_optimo": 0.8799040892066872,
+    "metodo": "mediana",
+    "estadisticas_razones": {
+      "mediana": 0.8799040892066872,
+      "media": 0.8738894439734505,
+      "std_dev": 0.01790892532938046,
+      "min": 0.7459837532282333,
+      "max": 0.8922003314383882,
+      "n_puntos": 988
+    }
+  },
+  "archivos": {
+    "original": "psi_fejer_operativo.csv",
+    "normalizado": "psi_fejer_operativo_normalizado_20250816_001033.csv"
+  },
+  "diagnostico": {
+    "problema_identificado": "Factor de escala constante",
+    "solucion_aplicada": "Normalización por mediana de razones psi_ref/psi_spec",
+    "expectativa": "Reducción significativa de residuales relativos"
+  }
+}

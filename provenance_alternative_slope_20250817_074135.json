@@ -1,0 +1,19 @@
+{
+  "timestamp": "20250817_074135",
+  "method": "alternative_slope_strategy",
+  "input_data": "baseline_data_auto_detected",
+  "processing_steps": [
+    "conservative_smoothing_sigma_0.3",
+    "gentle_slope_correction_iterative",
+    "fine_tuning_if_needed"
+  ],
+  "output_files": {
+    "file": "spec_plus_alternative_slope_20250817_074135_data.csv",
+    "md5": "fe912655",
+    "size_bytes": 24000
+  },
+  "report_files": {
+    "file": "spec_plus_alternative_slope_20250817_074135_report.json",
+    "md5": "ab71434f"
+  }
+}

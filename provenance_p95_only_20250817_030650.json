@@ -1,0 +1,21 @@
+{
+  "timestamp": "20250817_030650",
+  "script": "spec_plus_p95_only.py",
+  "strategy": "surgical_p95_optimization",
+  "input_file": "psi_ref_corrected_20250817_004936.csv",
+  "artifacts": {
+    "spec_plus_p95_only_20250817_030650_data.csv": {
+      "md5": "cd2b81eaef4f10009301342295b7102b",
+      "rows": 958
+    },
+    "spec_plus_p95_only_20250817_030650_report.json": {
+      "md5": "743e5703e310fec32a6e59291ce1c10d",
+      "size_bytes": 1870
+    }
+  },
+  "key_results": {
+    "p95_target_met": false,
+    "baseline_preserved": true,
+    "total_criteria": 3
+  }
+}

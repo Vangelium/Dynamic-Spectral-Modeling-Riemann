@@ -1,0 +1,51 @@
+{
+  "timestamp": "20250817_025627",
+  "objective": "Data Quality Diagnosis",
+  "data_source": "psi_ref_corrected_20250817_004936.csv",
+  "data_points": 988,
+  "x_range": [
+    217.62764603412217,
+    19735.79006745945
+  ],
+  "psi_ref_range": [
+    215.06945681134607,
+    19712.74645244387
+  ],
+  "psi_spec_range": [
+    211.58597955537903,
+    19695.062717142355
+  ],
+  "error_statistics": {
+    "median_pct": 0.13476769857693816,
+    "mean_pct": 0.18189019683097687,
+    "p95_pct": 0.5074314425153845,
+    "p99_pct": 0.8907367140846495,
+    "max_pct": 1.6196987278498922,
+    "std_pct": 0.1796784818863899
+  },
+  "outlier_analysis": {
+    "q25_pct": 0.06232577446512357,
+    "q75_pct": 0.24385092689608437,
+    "iqr_pct": 0.1815251524309608,
+    "outlier_threshold_pct": 0.5161386555425256,
+    "outliers_count": 48,
+    "outliers_percentage": 4.8582995951417
+  },
+  "k_factor_analysis": {
+    "k_median": 1.0000091557992716,
+    "k_mean": 1.0000115712189757
+  },
+  "trend_analysis": {
+    "slope": -1.2873890631419499e-05,
+    "r_squared": 0.16330641302419024,
+    "p_value": 4.1823580365180485e-40
+  },
+  "spec_plus_comparison": {
+    "median_target": 0.15,
+    "median_actual": 0.13476769857693816,
+    "median_ratio": 0.8984513238462544,
+    "p95_target": 0.3,
+    "p95_actual": 0.5074314425153845,
+    "p95_ratio": 1.6914381417179485
+  }
+}

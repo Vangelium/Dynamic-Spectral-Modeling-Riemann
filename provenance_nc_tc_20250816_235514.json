@@ -1,0 +1,39 @@
+{
+  "files_generated": {
+    "csv_table": {
+      "file": "nc_tc_scan_psi_20250816_235514.csv",
+      "md5": "6d13e3f40ca974835493e5f26c296fe5"
+    },
+    "summary": {
+      "file": "nc_tc_summary_psi_20250816_235514.json",
+      "md5": "6d6aca63bae22ebe4bd694dae68f91ab"
+    }
+  },
+  "experiment_config": {
+    "N_range": [
+      2000,
+      4000,
+      8000,
+      16000,
+      32000,
+      64000
+    ],
+    "T_c_range": [
+      8000,
+      10000,
+      12000,
+      15000,
+      20000
+    ],
+    "spec_criteria": {
+      "median_threshold": 0.001,
+      "p95_threshold": 0.003,
+      "bias_threshold": 0.001,
+      "slope_threshold": -0.5,
+      "k_factor_min": 0.995,
+      "k_factor_max": 1.005
+    }
+  },
+  "timestamp": "20250816_235514",
+  "model_version": "Fej\u00e9r Puro Corregido v1.0 (sellado)"
+}

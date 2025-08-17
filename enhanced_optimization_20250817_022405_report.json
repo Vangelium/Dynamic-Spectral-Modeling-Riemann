@@ -1,0 +1,197 @@
+{
+  "timestamp": "20250817_022405",
+  "objective": "Enhanced Inverse Spectral Optimization",
+  "best_configuration": {
+    "window_name": "kaiser_10",
+    "method": "enhanced_fft",
+    "metrics": {
+      "estimates": 15,
+      "matched": 15,
+      "hit_rate": 1.0,
+      "median_rel_error": 0.7112402600765371,
+      "execution_time": 0.021555423736572266
+    },
+    "window_params": {
+      "window_type": "kaiser",
+      "beta": 10.0
+    }
+  },
+  "window_comparison": {
+    "fejer": {
+      "window_params": {
+        "window_type": "triangular",
+        "beta": null
+      },
+      "signal_params": {
+        "x_range": [
+          100.0,
+          300000.0
+        ],
+        "m_samples": 16384,
+        "window_type": "triangular",
+        "beta": 8.0,
+        "dt": 0.0004886997233504392,
+        "delta_t": 8.006367567650246
+      },
+      "methods": {
+        "enhanced_fft": {
+          "estimates": 15,
+          "execution_time": 0.03170967102050781
+        },
+        "enhanced_esprit": {
+          "estimates": 2,
+          "matched": 1,
+          "hit_rate": 0.5,
+          "median_rel_error": 5.701553647662996,
+          "execution_time": 0.0238034725189209
+        }
+      }
+    },
+    "hann": {
+      "window_params": {
+        "window_type": "hann",
+        "beta": null
+      },
+      "signal_params": {
+        "x_range": [
+          100.0,
+          300000.0
+        ],
+        "m_samples": 16384,
+        "window_type": "hann",
+        "beta": 8.0,
+        "dt": 0.0004886997233504392,
+        "delta_t": 8.006367567650246
+      },
+      "methods": {
+        "enhanced_fft": {
+          "estimates": 15,
+          "matched": 15,
+          "hit_rate": 1.0,
+          "median_rel_error": 2.1123591037130454,
+          "execution_time": 0.017270326614379883
+        },
+        "enhanced_esprit": {
+          "estimates": 7,
+          "execution_time": 0.03429079055786133
+        }
+      }
+    },
+    "kaiser_6": {
+      "window_params": {
+        "window_type": "kaiser",
+        "beta": 6.0
+      },
+      "signal_params": {
+        "x_range": [
+          100.0,
+          300000.0
+        ],
+        "m_samples": 16384,
+        "window_type": "kaiser",
+        "beta": 6.0,
+        "dt": 0.0004886997233504392,
+        "delta_t": 8.006367567650246
+      },
+      "methods": {
+        "enhanced_fft": {
+          "estimates": 15,
+          "execution_time": 0.01842474937438965
+        },
+        "enhanced_esprit": {
+          "estimates": 1,
+          "execution_time": 0.018546104431152344
+        }
+      }
+    },
+    "kaiser_8": {
+      "window_params": {
+        "window_type": "kaiser",
+        "beta": 8.0
+      },
+      "signal_params": {
+        "x_range": [
+          100.0,
+          300000.0
+        ],
+        "m_samples": 16384,
+        "window_type": "kaiser",
+        "beta": 8.0,
+        "dt": 0.0004886997233504392,
+        "delta_t": 8.006367567650246
+      },
+      "methods": {
+        "enhanced_fft": {
+          "estimates": 15,
+          "matched": 4,
+          "hit_rate": 0.26666666666666666,
+          "median_rel_error": 0.2019016373247231,
+          "execution_time": 0.017110109329223633
+        },
+        "enhanced_esprit": {
+          "estimates": 1,
+          "execution_time": 0.027658939361572266
+        }
+      }
+    },
+    "kaiser_10": {
+      "window_params": {
+        "window_type": "kaiser",
+        "beta": 10.0
+      },
+      "signal_params": {
+        "x_range": [
+          100.0,
+          300000.0
+        ],
+        "m_samples": 16384,
+        "window_type": "kaiser",
+        "beta": 10.0,
+        "dt": 0.0004886997233504392,
+        "delta_t": 8.006367567650246
+      },
+      "methods": {
+        "enhanced_fft": {
+          "estimates": 15,
+          "matched": 15,
+          "hit_rate": 1.0,
+          "median_rel_error": 0.7112402600765371,
+          "execution_time": 0.021555423736572266
+        },
+        "enhanced_esprit": {
+          "estimates": 2,
+          "matched": 1,
+          "hit_rate": 0.5,
+          "median_rel_error": 0.8026965872500504,
+          "execution_time": 0.04857921600341797
+        }
+      }
+    }
+  },
+  "stability_analysis": {
+    "stability_summary": {
+      "jaccard_scores": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "jaccard_mean": 0.25,
+      "jaccard_min": 0.0,
+      "peak_count_variation": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "peak_variation_mean": 0.0,
+      "stability_passed": 

@@ -1,0 +1,13 @@
+# Checksums MD5 - Paquete ψ(x) Operativo
+# Generado: 2025-08-16T03:36:39.985358Z
+# Tc_ref: 9877.782654004
+# Kernel: Fejér, BW = 0.10 * Tc_ref
+#
+de9535f453bca64947e5851111e79649  psi_fejer_operativo.csv
+1a3c49747ceb7c09a915e505b8d95d49  psi_run_report.json
+18754aabb8462f866dda33f69dcb6315  provenance_psi.json
+1faf1e3166e1924792c0ba60ebdcba55  config_operativa.json
+d5b0982266dd78fa30ea1ece47d68bc8  psi_vs_x.png
+8998a007f6dfa14992effa03066d0251  psi_residual_scaled.png
+46e2b1248675ab4037032bcfa1b3b2fa  psi_bw_sensitivity.png
+27288700d262a728258f892370f0c86d  validacion_psi_ajustada.png

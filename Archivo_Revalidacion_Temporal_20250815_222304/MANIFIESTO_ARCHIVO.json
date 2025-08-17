@@ -1,0 +1,117 @@
+{
+  "manifiesto_archivo": {
+    "version": "1.0",
+    "generado_en": "2025-08-15T22:23:04.965203",
+    "directorio_archivo": "Archivo_Revalidacion_Temporal_20250815_222304",
+    "proposito": "Archivo completo de revalidación temporal de Figure_1.png con verificación de integridad",
+    "descripcion": "Contiene todos los archivos, scripts, datos y certificados generados durante el proceso de revalidación temporal estricta"
+  },
+  "estructura_archivo": {
+    "datos_fuente": {
+      "archivos": [
+        "calibracion_fina_resultados.csv",
+        "configuracion_ajuste_fino.csv",
+        "puntos_transicion_riemann_siegel.csv"
+      ],
+      "total_archivos": 3
+    },
+    "figuras_finales": {
+      "archivos": [
+        "Figure_1.png",
+        "Figure_1_Final_Archivable_20250815_222138.png"
+      ],
+      "total_archivos": 2
+    },
+    "tablas_consolidadas": {
+      "archivos": [
+        "tabla_transicion_consolidada_20250815_222024.csv",
+        "tabla_transicion_simple_20250815_222024.csv"
+      ],
+      "total_archivos": 2
+    },
+    "certificados_integridad": {
+      "archivos": [
+        "Figure_1_Final_Archivable_20250815_222138_certificado.json",
+        "provenance.json"
+      ],
+      "total_archivos": 2
+    },
+    "scripts_generacion": {
+      "archivos": [
+        "archivar_resultados_finales.py",
+        "crear_provenance.py",
+        "exportar_tabla_consolidada.py",
+        "generar_grafico_final.py",
+        "regenerar_figure1_temporal.py",
+        "sincronizar_timestamps.py"
+      ],
+      "total_archivos": 6
+    },
+    "logs_validacion": {
+      "archivos": [
+        "validacion_figure1_log.json",
+        "validacion_Figure_1.log"
+      ],
+      "total_archivos": 2
+    },
+    "respaldos": {
+      "archivos": [
+        "calibracion_fina_resultados.csv.backup_1755310712",
+        "configuracion_ajuste_fino.csv.backup_1755310712",
+        "puntos_transicion_riemann_siegel.csv.backup_1755310712",
+        "referencia_estructura_figure1.png",
+        "referencia_figure1.png"
+      ],
+      "total_archivos": 5
+    }
+  },
+  "resumen_contenido": {
+    "datos_fuente": {
+      "archivos_encontrados": 3,
+      "archivos_copiados": 3,
+      "porcentaje_exito": 100.0
+    },
+    "figuras_finales": {
+      "archivos_encontrados": 2,
+      "archivos_copiados": 2,
+      "porcentaje_exito": 100.0
+    },
+    "tablas_consolidadas": {
+      "archivos_encontrados": 2,
+      "archivos_copiados": 2,
+      "porcentaje_exito": 100.0
+    },
+    "certificados_integridad": {
+      "archivos_encontrados": 2,
+      "archivos_copiados": 2,
+      "porcentaje_exito": 100.0
+    },
+    "scripts_generacion": {
+      "archivos_encontrados": 6,
+      "archivos_copiados": 6,
+      "porcentaje_exito": 100.0
+    },
+    "logs_validacion": {
+      "archivos_encontrados": 2,
+      "archivos_copiados": 2,
+      "porcentaje_exito": 100.0
+    },
+    "respaldos": {
+      "archivos_encontrados": 5,
+      "archivos_copiados": 5,
+      "porcentaje_exito": 100.0
+    }
+  },
+  "estadisticas_generales": {
+    "total_archivos_archivados": 22,
+    "total_archivos_encontrados": 22,
+    "porcentaje_completitud": 100.0,
+    "categorias_archivadas": 7,
+    "tamaño_archivo_mb": 0.42
+  },
+  "verificacion_integridad": {
+    "metodo": "MD5",
+    "archivo_procedencia": "certificados_integridad/provenance.json",
+    "certificados_disponibles": 1
+  }
+}

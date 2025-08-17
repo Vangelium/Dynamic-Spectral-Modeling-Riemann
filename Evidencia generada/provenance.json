@@ -1,0 +1,47 @@
+{
+  "generated_at": "2025-08-16T02:30:32.799534Z",
+  "provenance": {
+    "configuracion_ajuste_fino.csv": {
+      "path": "/mnt/data/configuracion_ajuste_fino.csv",
+      "size_bytes": 196,
+      "mtime": "2025-08-16T02:10:35.531309",
+      "ctime": "2025-08-16T02:10:35.531309",
+      "md5": "c76bb0e93fd462dad794b250db837f61"
+    },
+    "puntos_transicion_riemann_siegel.csv": {
+      "path": "/mnt/data/puntos_transicion_riemann_siegel.csv",
+      "size_bytes": 1070,
+      "mtime": "2025-08-16T02:10:35.595999",
+      "ctime": "2025-08-16T02:10:35.595999",
+      "md5": "2db53a01b5f33b68279f680cdf58d4ae"
+    },
+    "calibracion_fina_resultados.csv": {
+      "path": "/mnt/data/calibracion_fina_resultados.csv",
+      "size_bytes": 12011,
+      "mtime": "2025-08-16T02:10:35.025947",
+      "ctime": "2025-08-16T02:10:35.025947",
+      "md5": "c25512303355c3c13701b44762dc8a59"
+    },
+    "Figure_1.png": {
+      "path": "/mnt/data/Figure_1.png",
+      "size_bytes": 118196,
+      "mtime": "2025-08-16T02:14:22.782013",
+      "ctime": "2025-08-16T02:14:22.782013",
+      "md5": "e0aec8aed596c5bf1426f1091c1dfcaa"
+    },
+    "sweep_results.csv": {
+      "path": "/mnt/data/sweep_results.csv",
+      "size_bytes": 1594,
+      "mtime": "2025-08-16T02:10:35.447625",
+      "ctime": "2025-08-16T02:10:35.447625",
+      "md5": "60a1ec132d65ed6725d0a9cb7a274592"
+    },
+    "parametros_semilla_top.csv": {
+      "path": "/mnt/data/parametros_semilla_top.csv",
+      "size_bytes": 503,
+      "mtime": "2025-08-16T02:10:35.518840",
+      "ctime": "2025-08-16T02:10:35.518840",
+      "md5": "e924ec8ff1dd314a78fda6f0d2a9659e"
+    }
+  }
+}
