@@ -202,6 +202,21 @@ Thumbs.db
 *.sublime-project
 *.sublime-workspace
 
+# Archivos de datos grandes
+*.csv
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.tiff
+
+# Archivos ejecutables grandes
+*.exe
+*.msi
+*.dmg
+*.pkg
+
 # Project specific
 # Keep essential config and small reference data
 # Ignore large computational results
