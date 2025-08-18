@@ -127,9 +127,9 @@ if ($doPush -eq "y" -or $doPush -eq "Y") {
 Write-Host ""
 Write-Host "=== Estado del Proyecto ===" -ForegroundColor Cyan
 Write-Host "Criterios Spec+ cumplidos: 4/5" -ForegroundColor Green
-Write-Host "- Mediana: ✓ 0.040% (≤0.15%)" -ForegroundColor Green
-Write-Host "- P95: ✓ 0.041% (≤0.30%)" -ForegroundColor Green
-Write-Host "- K-factor: ✓ 1.0004 ([0.5,1.5])" -ForegroundColor Green
-Write-Host "- Bias: ✓ 0.006 ([-0.1,0.1])" -ForegroundColor Green
-Write-Host "- Slope: ✗ 10.56 (≤-0.5) - PENDIENTE" -ForegroundColor Red
+Write-Host "- Mediana: OK 0.040% (menor o igual a 0.15%)" -ForegroundColor Green
+Write-Host "- P95: OK 0.041% (menor o igual a 0.30%)" -ForegroundColor Green
+Write-Host "- K-factor: OK 1.0004 (0.5-1.5)" -ForegroundColor Green
+Write-Host "- Bias: OK 0.006 (rango -0.1 a 0.1)" -ForegroundColor Green
+Write-Host "- Slope: FAIL 10.56 (debe ser menor o igual a -0.5) - PENDIENTE" -ForegroundColor Red
 Write-Host ""
