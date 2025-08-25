@@ -163,8 +163,7 @@ class SpectralModel:
 
     def calculate_metrics(self) -> Dict[str, float]:
         """
-        Calcula métricas de calidad del modelo.
-        La pendiente se calcula con datos completos para evitar sesgo por filtrado.
+        Calcula métricas de calidad del modelo, incluida la pendiente del error log-log.
         """
         if self.psi_spectral is None or self.psi_data is None:
             raise ValueError("Spectral data not computed.")
@@ -181,39 +180,32 @@ class SpectralModel:
         k_est = np.median(psi_spec_opt / safe_psi_ref_opt)
         bias_est = np.mean((psi_spec_opt - psi_ref_opt) / safe_psi_ref_opt)
 
+        # Slope calculation using optimized data
         try:
-            full_data_path = 'bounds_reference_real.csv'
-            df_full = pd.read_csv(full_data_path)
-
-            x_full = df_full['x'].values
-            psi_ref_full = (df_full['lower'].values + df_full['upper'].values) / 2.0
-            psi_spec_full = self.fejer_kernel(psi_ref_full, self.config.get('bandwidth', 1.0))
-
-            safe_psi_ref_full = np.where(psi_ref_full == 0, 1, psi_ref_full)
-            errors_full = np.abs(psi_spec_full - psi_ref_full) / safe_psi_ref_full * 100
-            errors_full = np.nan_to_num(errors_full)
-
-            log_x_full = np.log10(x_full[x_full > 1])
-            log_errors_full = np.log10(errors_full[x_full > 1] + 1e-12)
-
-            valid_indices = np.isfinite(log_x_full) & np.isfinite(log_errors_full)
-            log_x_full = log_x_full[valid_indices]
-            log_errors_full = log_errors_full[valid_indices]
-
-            if len(log_x_full) > 20:
-                slope, _, _, _ = stats.theilslopes(log_errors_full, log_x_full, 0.90)
-            else:
-                slope = np.polyfit(log_x_full, log_errors_full, 1)[0] if len(log_x_full) > 1 else 0.0
-
-        except FileNotFoundError:
-            print(f"ADVERTENCIA: No se encontró '{full_data_path}'.")
             x_values = self.psi_data['x'].values
-            log_x = np.log10(x_values[x_values > 0])
-            log_errors = np.log10(errors_opt[x_values > 0] + 1e-10)
-            slope = np.polyfit(log_x, log_errors, 1)[0] if len(log_x) > 1 else 0.0
+
+            # Filter out non-positive values for log transform
+            valid_mask = x_values > 1
+            log_x = np.log10(x_values[valid_mask])
+            log_errors = np.log10(errors_opt[valid_mask] + 1e-12) # Use errors from optimized data
+
+            # Ensure data is finite
+            valid_indices = np.isfinite(log_x) & np.isfinite(log_errors)
+            log_x_clean = log_x[valid_indices]
+            log_errors_clean = log_errors[valid_indices]
+
+            if len(log_x_clean) > 20:
+                # Use Theil-Sen for robustness
+                slope, _, _, _ = stats.theilslopes(log_errors_clean, log_x_clean, 0.90)
+            elif len(log_x_clean) > 1:
+                # Fallback to polyfit for smaller samples
+                slope = np.polyfit(log_x_clean, log_errors_clean, 1)[0]
+            else:
+                # Not enough data to calculate slope
+                slope = 0.0
         except Exception as e:
-            print(f"Error inesperado al calcular la pendiente: {e}")
-            slope = 0.0
+            print(f"Error calculating slope: {e}")
+            slope = 0.0 # Default value in case of error
 
         self.metrics = {
             'median_error': median_error,
